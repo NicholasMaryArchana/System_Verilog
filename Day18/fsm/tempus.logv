@@ -1,0 +1,538 @@
+[06/22 13:41:49      0s] 
+[06/22 13:41:49      0s] Cadence Tempus(TM) Timing Solution.
+[06/22 13:41:49      0s] Copyright 2024 Cadence Design Systems, Inc. All rights reserved worldwide.
+[06/22 13:41:49      0s] 
+[06/22 13:41:49      0s] Version:	v23.13-s084_1, built Fri Nov 22 17:27:06 PST 2024
+[06/22 13:41:49      0s] Options:	
+[06/22 13:41:49      0s] Date:		Mon Jun 22 13:41:49 2026
+[06/22 13:41:49      0s] Host:		cadence (x86_64 w/Linux 4.18.0-425.3.1.el8.x86_64) (8cores*16cpus*Intel(R) Core(TM) i7-10875H CPU @ 2.30GHz 16384KB)
+[06/22 13:41:49      0s] OS:		Red Hat Enterprise Linux 8.7 (Ootpa)
+[06/22 13:41:49      0s] 
+[06/22 13:41:49      0s] License:
+[06/22 13:41:49      0s] 		[13:41:49.094129] Configured Lic search path (23.02-s006): 5280@cadence
+
+[06/22 13:41:49      0s] 		tpsxl	Tempus Timing Signoff Solution XL	23.1	checkout succeeded
+[06/22 13:41:49      0s] 		16 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+[06/22 13:41:50      0s] **ERROR: (IMPOAX-8053):	Could not open shared library libtempusoax22.so : liboaPrivateCDS.so: cannot open shared object file: No such file or directory.
+**ERROR: (IMPOAX-8053):	Could not open shared library libcdsSkillPcell.so : /home/install/SSV231/tools.lnx86/ssv/bin/64bit/../../../lib/64bit/libcdsSkillPcell.so: undefined symbol: _ZTIN12OpenAccess_413oaFSComponentE.
+**ERROR: (IMPOAX-8033):	OpenAccess features will be disabled in this session.
+Memory management switch to non-aggressive memory release mode.
+[06/22 13:42:07     17s] 
+[06/22 13:42:07     17s] OS Mmap count monitoring thread starts. Limit of OS Mmap count is 65530
+[06/22 13:42:07     17s] 
+[06/22 13:42:07     18s] Reset Parastics called with the command setExtractRCMode -reset@(#)CDS: Tempus Timing Solution v23.13-s084_1 (64bit) 11/22/2024 17:27 (Linux 3.10.0-693.el7.x86_64)
+[06/22 13:42:10     20s] @(#)CDS: NanoRoute 23.13-s084_1 NR241029-2256/23_13-UB (database version 18.20.652) {superthreading v2.20}
+[06/22 13:42:10     20s] @(#)CDS: AAE 23.13-s022 (64bit) 11/22/2024 (Linux 3.10.0-693.el7.x86_64)
+[06/22 13:42:10     20s] @(#)CDS: CTE 23.13-s030_1 () Nov 21 2024 17:17:38 ( )
+[06/22 13:42:10     20s] @(#)CDS: SYNTECH 23.13-s009_1 () Oct 30 2024 09:17:13 ( )
+[06/22 13:42:10     20s] @(#)CDS: CPE v23.13-s064
+[06/22 13:42:10     20s] @(#)CDS: OA 22.61-p018 Fri Oct 18 10:45:49 2024
+[06/22 13:42:10     20s] @(#)CDS: SGN 23.10-d005 (03-Oct-2023) (64 bit executable, TkQt5.15.9)
+[06/22 13:42:10     20s] @(#)CDS: RCDB 11.15.0
+[06/22 13:42:10     20s] @(#)CDS: STYLUS 23.14-s002_1 (09/11/2024 13:54 PDT)
+[06/22 13:42:10     20s] Change the soft stacksize limit to 0.2%RAM (63 mbytes). Set global soft_stack_size_limit to change the value.
+[06/22 13:42:10     20s] **INFO: (TMPDIR-1001): The environment variable TMPDIR is not set.
+Create and set the environment variable TMPDIR to '/tmp/ssv_tmpdir_30100_198fe8c2-b5d1-4f1f-87d4-76847303bc0c_eKuP5m'.
+environment variable TMPDIR is '/tmp/ssv_tmpdir_30100_198fe8c2-b5d1-4f1f-87d4-76847303bc0c_eKuP5m'.
+[06/22 13:42:11     21s] <CMD> ::stop_gui -keepDgui
+[06/22 13:42:11     22s] Has not load the powerDB, will keep enalbed
+[06/22 13:42:11     22s] Has not load the powerDB, will keep enalbed
+[06/22 13:49:38     40s] <CMD> read_design -physical_data mealy_routing.enc.dat/ mealy_1001_1100
+[06/22 13:49:39     41s] # Tempus Timing Solution 23.13-s084_1
+[06/22 13:49:39     41s] # read_design
+[06/22 13:49:39     41s] #  -physical_data 1
+[06/22 13:49:39     41s] #  dir mealy_routing.enc.dat/ mealy_1001_1100
+[06/22 13:49:39     41s] Set Default Input Pin Transition as 0.1 ps.
+[06/22 13:49:39     41s] Loading design 'mealy_1001_1100' saved by 'Innovus' '21.15-s110_1' on 'Mon Jun 22 12:10:48 2026'.
+[06/22 13:49:39     41s] **ERROR: (IMPOAX-820):	The OpenAccess (OA) features are disabled in the current session of Tempus Timing Solution because the oax shared library could not be loaded properly. This could be because your installation was not properly configured. To enable OA features, exit the current session and re-launch Tempus Timing Solution either after fixing your installation by running the Configure Installation phase, or after setting the OA_HOME variable to point to a proper OA installation. Check the "OpenAccess Installation and Configuration Guide" manual for more information.
+
+**ERROR: (IMPOAX-850):	oaxCreateCdsLibArray command cannot be run as OpenAccess features are disabled in this session.
+#% Begin Load MMMC data ... (date=06/22 13:49:39, mem=1740.2M)
+[06/22 13:49:39     41s] **WARN: (UI-638):	The option '-cap_table' to the command 'create_rc_corner' is ignored since it is related to the RC extraction mode which Tempus does not support. Tempus only supports the signoff QRC extraction.
+[06/22 13:49:39     41s] Number of views requested 1 are allowed with the current licenses... continuing with set_analysis_view.
+[06/22 13:49:39     41s] #% End Load MMMC data ... (date=06/22 13:49:39, total cpu=0:00:00.0, real=0:00:00.0, peak res=1740.5M, current mem=1740.5M)
+[06/22 13:49:39     41s] 
+[06/22 13:49:39     41s] Loading LEF file /home/vlsi20/System_Verilog/Day18/fsm/mealy_routing.enc.dat/libs/lef/gsclib090_translated.lef ...
+[06/22 13:49:39     41s] **WARN: (IMPLF-105):	The layer 'Oxide' specified in SAMENET spacing
+[06/22 13:49:39     41s] rule is neither a routing layer nor a cut layer. The rule is ignored.
+[06/22 13:49:39     41s] **WARN: (IMPLF-105):	The layer 'Poly' specified in SAMENET spacing
+[06/22 13:49:39     41s] rule is neither a routing layer nor a cut layer. The rule is ignored.
+[06/22 13:49:39     41s] Set DBUPerIGU to M2 pitch 580.
+[06/22 13:49:40     42s] **WARN: (IMPLF-200):	Pin 'A' in macro 'ANTENNA' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[06/22 13:49:40     42s] 
+##  Check design process and node:  
+##  Both design process and tech node are not set.
+
+[06/22 13:49:40     42s] Loading view definition file from /home/vlsi20/System_Verilog/Day18/fsm/mealy_routing.enc.dat/viewDefinition.tcl
+[06/22 13:49:40     42s] Reading slow timing library '/home/install/FOUNDRY/digital/90nm/dig/lib/slow.lib' ...
+[06/22 13:49:41     43s] Read 479 cells in library 'slow' 
+[06/22 13:49:41     43s] Reading fast timing library '/home/install/FOUNDRY/digital/90nm/dig/lib/fast.lib' ...
+[06/22 13:49:42     44s] Read 479 cells in library 'fast' 
+[06/22 13:49:42     44s] Ending "PreSetAnalysisView" (total cpu=0:00:02.2, real=0:00:02.0, peak res=1878.3M, current mem=1810.8M)
+[06/22 13:49:42     44s] *** End library_loading (cpu=0.04min, real=0.03min, mem=84.0M, fe_cpu=0.74min, fe_real=7.88min, fe_mem=1874.9M) ***
+[06/22 13:49:42     44s] #% Begin Load netlist data ... (date=06/22 13:49:42, mem=1810.0M)
+[06/22 13:49:42     44s] *** Begin netlist parsing (mem=1874.9M) ***
+[06/22 13:49:42     44s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3XL' is defined in LEF but not in the timing library.
+[06/22 13:49:42     44s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3XL' is defined in LEF but not in the timing library.
+[06/22 13:49:42     44s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3X1' is defined in LEF but not in the timing library.
+[06/22 13:49:42     44s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3X1' is defined in LEF but not in the timing library.
+[06/22 13:49:42     44s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+[06/22 13:49:42     44s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+[06/22 13:49:42     44s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+[06/22 13:49:42     44s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+[06/22 13:49:42     44s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+[06/22 13:49:42     44s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+[06/22 13:49:42     44s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+[06/22 13:49:42     44s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+[06/22 13:49:42     44s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3XL' is defined in LEF but not in the timing library.
+[06/22 13:49:42     44s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3XL' is defined in LEF but not in the timing library.
+[06/22 13:49:42     44s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3X1' is defined in LEF but not in the timing library.
+[06/22 13:49:42     44s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3X1' is defined in LEF but not in the timing library.
+[06/22 13:49:42     44s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR2XL' is defined in LEF but not in the timing library.
+[06/22 13:49:42     44s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR2XL' is defined in LEF but not in the timing library.
+[06/22 13:49:42     44s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR2X4' is defined in LEF but not in the timing library.
+[06/22 13:49:42     44s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR2X4' is defined in LEF but not in the timing library.
+[06/22 13:49:42     44s] **WARN: (EMS-62):	Message <IMPVL-159> has exceeded the default message display limit of 20.
+[06/22 13:49:42     44s] To avoid this warning, increase the display limit per unique message by
+[06/22 13:49:42     44s] using the set_message -limit <number> command.
+[06/22 13:49:42     44s] The message limit can be removed by using the set_message -no_limit command.
+[06/22 13:49:42     44s] Note that setting a very large number using the set_message -limit command
+[06/22 13:49:42     44s] or removing the message limit using the set_message -no_limit command can
+[06/22 13:49:42     44s] significantly increase the log file size.
+[06/22 13:49:42     44s] To suppress a message, use the set_message -suppress command.
+[06/22 13:49:42     44s] Reading verilogBinary netlist '/home/vlsi20/System_Verilog/Day18/fsm/mealy_routing.enc.dat/mealy_1001_1100.v.bin'
+[06/22 13:49:42     44s] 
+[06/22 13:49:42     44s] *** Memory Usage v#3 (Current mem = 2078.883M, initial mem = 843.133M) ***
+[06/22 13:49:42     44s] *** End netlist parsing (cpu=0:00:00.0, real=0:00:00.0, mem=2078.9M) ***
+[06/22 13:49:42     44s] #% End Load netlist data ... (date=06/22 13:49:42, total cpu=0:00:00.6, real=0:00:00.0, peak res=1925.6M, current mem=1917.4M)
+[06/22 13:49:42     44s] Top level cell is mealy_1001_1100.
+[06/22 13:49:42     44s] Has not load the powerDB, will keep enalbed
+[06/22 13:49:42     44s] Has not load the powerDB, will keep enalbed
+[06/22 13:49:43     45s] Ending "BindLib:" (total cpu=0:00:00.1, real=0:00:00.0, peak res=1956.8M, current mem=1956.8M)
+[06/22 13:49:43     45s] *** Estimate the number of flat objects and h-objects before Flatten ***
+[06/22 13:49:43     45s] 	flat insts : 24
+[06/22 13:49:43     45s] 	flat terms : 83
+[06/22 13:49:43     45s] 	HNets : 0
+[06/22 13:49:43     45s] 	HInsts : 0
+[06/22 13:49:43     45s] 	HTerms : 0
+[06/22 13:49:43     45s] Building hierarchical netlist for Cell mealy_1001_1100 ...
+[06/22 13:49:43     45s] ***** UseNewTieNetMode *****.
+[06/22 13:49:43     45s] *** Netlist is unique.
+[06/22 13:49:43     45s] Setting Std. cell height to 5220 DBU (smallest netlist inst).
+[06/22 13:49:43     45s] ** info: there are 967 modules.
+[06/22 13:49:43     45s] ** info: there are 24 stdCell insts.
+[06/22 13:49:43     45s] ** info: there are 24 stdCell insts with at least one signal pin.
+[06/22 13:49:43     45s] 
+[06/22 13:49:43     45s] *** Memory Usage v#3 (Current mem = 2561.930M, initial mem = 843.133M) ***
+[06/22 13:49:43     45s] *info: set bottom ioPad orient R0
+[06/22 13:49:43     45s] **WARN: (IMPFP-3961):	The techSite 'pad' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[06/22 13:49:43     45s] **WARN: (IMPFP-3961):	The techSite 'corner' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[06/22 13:49:43     45s] Horizontal Layer M1 offset = 290 (derived)
+[06/22 13:49:43     45s] Vertical Layer M2 offset = 290 (derived)
+[06/22 13:49:43     45s] Start create_tracks
+[06/22 13:49:43     45s] Generated pitch 0.29 in Metal8 is different from 0.87 defined in technology file in unpreferred direction.
+[06/22 13:49:43     45s] Set Default Input Pin Transition as 0.1 ps.
+[06/22 13:49:43     45s] Has not load the powerDB, will keep enalbed
+[06/22 13:49:43     45s] Has not load the powerDB, will keep enalbed
+[06/22 13:49:43     45s] Has not load the powerDB, will keep enalbed
+[06/22 13:49:43     45s] Has not load the powerDB, will keep enalbed
+[06/22 13:49:43     45s] Has not load the powerDB, will keep enalbed
+[06/22 13:49:43     45s] Has not load the powerDB, will keep enalbed
+[06/22 13:49:43     45s] Loading preference file /home/vlsi20/System_Verilog/Day18/fsm/mealy_routing.enc.dat/gui.pref.tcl ...
+[06/22 13:49:43     45s] **WARN: (UI-156):	preference name 'MinFPModuleSize' is not supported in Tempus Timing Solution.
+[06/22 13:49:43     45s] **WARN: (UI-156):	preference name 'MinFlightLineWidth' is not supported in Tempus Timing Solution.
+[06/22 13:49:43     45s] **WARN: (UI-156):	preference name 'MaxFlightLineNetTerms' is not supported in Tempus Timing Solution.
+[06/22 13:49:43     45s] **WARN: (UI-156):	preference name 'LevelFlight' is not supported in Tempus Timing Solution.
+[06/22 13:49:43     45s] **WARN: (UI-156):	preference name 'DirectionSink' is not supported in Tempus Timing Solution.
+[06/22 13:49:43     45s] **WARN: (UI-156):	preference name 'DirectionSource' is not supported in Tempus Timing Solution.
+[06/22 13:49:43     45s] **WARN: (UI-156):	preference name 'ShowNumberBlockConnection' is not supported in Tempus Timing Solution.
+[06/22 13:49:43     45s] **WARN: (UI-156):	preference name 'StrecthRestriction' is not supported in Tempus Timing Solution.
+[06/22 13:49:43     45s] **WARN: (UI-156):	preference name 'StretchRectilinear' is not supported in Tempus Timing Solution.
+[06/22 13:49:43     45s] **WARN: (UI-156):	preference name 'MoveRestriction' is not supported in Tempus Timing Solution.
+[06/22 13:49:43     45s] **WARN: (UI-156):	preference name 'DisplayRelFPlan' is not supported in Tempus Timing Solution.
+[06/22 13:49:43     45s] **WARN: (UI-156):	preference name 'LegalizeMacro' is not supported in Tempus Timing Solution.
+[06/22 13:49:43     45s] **WARN: (UI-156):	preference name 'DisplayFPlanFlightLine' is not supported in Tempus Timing Solution.
+[06/22 13:49:43     45s] **WARN: (UI-156):	preference name 'DisplayPinName' is not supported in Tempus Timing Solution.
+[06/22 13:49:43     45s] **WARN: (UI-156):	preference name 'ExclusiveFlight' is not supported in Tempus Timing Solution.
+[06/22 13:49:43     45s] **WARN: (UI-156):	preference name 'ShowToUnplace' is not supported in Tempus Timing Solution.
+[06/22 13:49:43     45s] **WARN: (UI-156):	preference name 'FlightLineInMove' is not supported in Tempus Timing Solution.
+[06/22 13:49:43     45s] **WARN: (UI-156):	preference name 'ShowConnectionInOutNumber' is not supported in Tempus Timing Solution.
+[06/22 13:49:43     45s] **WARN: (UI-156):	preference name 'ConnectionColorType' is not supported in Tempus Timing Solution.
+[06/22 13:49:43     45s] **WARN: (UI-156):	preference name 'OnlyBundleNetFlight' is not supported in Tempus Timing Solution.
+[06/22 13:49:43     45s] **WARN: (EMS-27):	Message (UI-156) has exceeded the current message display limit of 20.
+[06/22 13:49:43     45s] To increase the message display limit, refer to the product command reference manual.
+[06/22 13:49:43     45s] **WARN: (IMPEXT-7000):	The option '-engine preRoute' for setExtractRCMode is ignored because only Quantus QRC extraction mode, that is, '-engine postRoute -effortLevel signoff' is supported in Tempus Timing Solution. To avoid this message, remove this option from your scripts.
+[06/22 13:49:43     45s] Has not load the powerDB, will keep enalbed
+[06/22 13:49:43     45s] Has not load the powerDB, will keep enalbed
+[06/22 13:49:43     45s] addRing command will ignore shorts while creating rings.
+[06/22 13:49:43     45s] addRing command will disallow rings to go over rows.
+[06/22 13:49:43     45s] addRing command will consider rows while creating rings.
+[06/22 13:49:43     45s] The ring targets are set to core/block ring wires.
+[06/22 13:49:43     45s] addStripe will allow jog to connect padcore ring and block ring.
+[06/22 13:49:43     45s] 
+[06/22 13:49:43     45s] Stripes will not extend to closest target.
+[06/22 13:49:43     45s] When breaking rings, the power planner will consider the existence of blocks.
+[06/22 13:49:43     45s] addStripe will break automatically at non-default domains when generating global stripes over the core area or default domain.
+[06/22 13:49:43     45s] The entire stripe set will break at the domain if one of the nets is not in the domain.
+[06/22 13:49:43     45s] Stripes will not be created over regions without power planning wires.
+[06/22 13:49:43     45s] Offset for stripe breaking is set to 0.
+[06/22 13:49:43     45s] Stripes will stop at the boundary of the specified area.
+[06/22 13:49:43     45s] The power planner will set stripe antenna targets to none (no trimming allowed).
+[06/22 13:49:43     45s] Change floorplan default-technical-site to 'gsclib090site'.
+[06/22 13:49:44     46s] Extraction setup Delayed 
+[06/22 13:49:44     46s] Ending "SetAnalysisView" (total cpu=0:00:00.1, real=0:00:00.0, peak res=2507.6M, current mem=2226.9M)
+[06/22 13:49:44     46s] Tech dependent Parameter, Build TLibAnalyzer for: cellAreaConsiderPadding
+[06/22 13:49:44     46s] 
+[06/22 13:49:44     46s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign Begin ...
+[06/22 13:49:44     46s] SB Latch Setting to complicate: TLATSRXL complicate code: 8
+[06/22 13:49:44     46s] SB Latch Setting to complicate: TLATSRX4 complicate code: 8
+[06/22 13:49:44     46s] SB Latch Setting to complicate: TLATSRX2 complicate code: 8
+[06/22 13:49:44     46s] SB Latch Setting to complicate: TLATSRX1 complicate code: 8
+[06/22 13:49:44     46s] SB Latch Setting to complicate: TLATNSRXL complicate code: 8
+[06/22 13:49:44     46s] SB Latch Setting to complicate: TLATNSRX4 complicate code: 8
+[06/22 13:49:44     46s] SB Latch Setting to complicate: TLATNSRX2 complicate code: 8
+[06/22 13:49:44     46s] SB Latch Setting to complicate: TLATNSRX1 complicate code: 8
+[06/22 13:49:44     46s] SBFF Setting to complicate: SEDFFTRXL complicate code: 30.05
+[06/22 13:49:44     46s] SBFF Setting to complicate: SEDFFTRX4 complicate code: 30.05
+[06/22 13:49:44     46s] SBFF Setting to complicate: SEDFFTRX2 complicate code: 30.05
+[06/22 13:49:44     46s] SBFF Setting to complicate: SEDFFTRX1 complicate code: 30.05
+[06/22 13:49:44     46s] SBFF Setting to complicate: EDFFTRXL complicate code: 30.05
+[06/22 13:49:44     46s] SBFF Setting to complicate: EDFFTRX4 complicate code: 30.05
+[06/22 13:49:44     46s] SBFF Setting to complicate: EDFFTRX2 complicate code: 30.05
+[06/22 13:49:44     46s] SBFF Setting to complicate: EDFFTRX1 complicate code: 30.05
+[06/22 13:49:44     46s] Summary for sequential cells identification: 
+[06/22 13:49:44     46s]   Identified SBFF number: 112
+[06/22 13:49:44     46s]   Identified MBFF number: 0
+[06/22 13:49:44     46s]   Identified SB Latch number: 8
+[06/22 13:49:44     46s]   Identified MB Latch number: 0
+[06/22 13:49:44     46s]   Not identified SBFF number: 8
+[06/22 13:49:44     46s]   Not identified MBFF number: 0
+[06/22 13:49:44     46s]   Not identified SB Latch number: 8
+[06/22 13:49:44     46s]   Not identified MB Latch number: 0
+[06/22 13:49:44     46s]   Number of sequential cells which are not FFs: 16
+[06/22 13:49:44     46s] Total number of combinational cells: 317
+[06/22 13:49:44     46s] Total number of sequential cells: 152
+[06/22 13:49:44     46s] Total number of tristate cells: 10
+[06/22 13:49:44     46s] Total number of level shifter cells: 0
+[06/22 13:49:44     46s] Total number of power gating cells: 0
+[06/22 13:49:44     46s] Total number of isolation cells: 0
+[06/22 13:49:44     46s] Total number of power switch cells: 0
+[06/22 13:49:44     46s] Total number of pulse generator cells: 0
+[06/22 13:49:44     46s] Total number of always on buffers: 0
+[06/22 13:49:44     46s] Total number of retention cells: 0
+[06/22 13:49:44     46s] Total number of physical cells: 0
+[06/22 13:49:44     46s] List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+[06/22 13:49:44     46s] Total number of usable buffers: 16
+[06/22 13:49:44     46s] List of unusable buffers:
+[06/22 13:49:44     46s] Total number of unusable buffers: 0
+[06/22 13:49:44     46s] List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX3 CLKINVX4 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+[06/22 13:49:44     46s] Total number of usable inverters: 19
+[06/22 13:49:44     46s] List of unusable inverters:
+[06/22 13:49:44     46s] Total number of unusable inverters: 0
+[06/22 13:49:44     46s] List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+[06/22 13:49:44     46s] Total number of identified usable delay cells: 8
+[06/22 13:49:44     46s] List of identified unusable delay cells:
+[06/22 13:49:44     46s] Total number of identified unusable delay cells: 0
+[06/22 13:49:44     46s] 
+[06/22 13:49:44     46s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign End ...
+[06/22 13:49:44     46s] 
+[06/22 13:49:44     46s] TimeStamp Deleting Cell Server Begin ...
+[06/22 13:49:44     46s] 
+[06/22 13:49:44     46s] TimeStamp Deleting Cell Server End ...
+[06/22 13:49:44     46s] Ending "Cell type marking" (total cpu=0:00:00.1, real=0:00:00.0, peak res=2489.3M, current mem=2489.3M)
+[06/22 13:49:44     46s] 
+[06/22 13:49:44     46s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign Begin ...
+[06/22 13:49:44     46s] SB Latch Setting to complicate: TLATSRXL complicate code: 8
+[06/22 13:49:44     46s] SB Latch Setting to complicate: TLATSRX4 complicate code: 8
+[06/22 13:49:44     46s] SB Latch Setting to complicate: TLATSRX2 complicate code: 8
+[06/22 13:49:44     46s] SB Latch Setting to complicate: TLATSRX1 complicate code: 8
+[06/22 13:49:44     46s] SB Latch Setting to complicate: TLATNSRXL complicate code: 8
+[06/22 13:49:44     46s] SB Latch Setting to complicate: TLATNSRX4 complicate code: 8
+[06/22 13:49:44     46s] SB Latch Setting to complicate: TLATNSRX2 complicate code: 8
+[06/22 13:49:44     46s] SB Latch Setting to complicate: TLATNSRX1 complicate code: 8
+[06/22 13:49:44     46s] SBFF Setting to complicate: SEDFFTRXL complicate code: 30.05
+[06/22 13:49:44     46s] SBFF Setting to complicate: SEDFFTRX4 complicate code: 30.05
+[06/22 13:49:44     46s] SBFF Setting to complicate: SEDFFTRX2 complicate code: 30.05
+[06/22 13:49:44     46s] SBFF Setting to complicate: SEDFFTRX1 complicate code: 30.05
+[06/22 13:49:44     46s] SBFF Setting to complicate: EDFFTRXL complicate code: 30.05
+[06/22 13:49:44     46s] SBFF Setting to complicate: EDFFTRX4 complicate code: 30.05
+[06/22 13:49:44     46s] SBFF Setting to complicate: EDFFTRX2 complicate code: 30.05
+[06/22 13:49:44     46s] SBFF Setting to complicate: EDFFTRX1 complicate code: 30.05
+[06/22 13:49:44     46s] Summary for sequential cells identification: 
+[06/22 13:49:44     46s]   Identified SBFF number: 112
+[06/22 13:49:44     46s]   Identified MBFF number: 0
+[06/22 13:49:44     46s]   Identified SB Latch number: 8
+[06/22 13:49:44     46s]   Identified MB Latch number: 0
+[06/22 13:49:44     46s]   Not identified SBFF number: 8
+[06/22 13:49:44     46s]   Not identified MBFF number: 0
+[06/22 13:49:44     46s]   Not identified SB Latch number: 8
+[06/22 13:49:44     46s]   Not identified MB Latch number: 0
+[06/22 13:49:44     46s]   Number of sequential cells which are not FFs: 16
+[06/22 13:49:44     46s]  Visiting view : worst_case
+[06/22 13:49:44     46s]    : PowerDomain = none : Weighted F : unweighted  = 35.90 (1.000) with rcCorner = 0
+[06/22 13:49:44     46s]    : PowerDomain = none : Weighted F : unweighted  = 33.00 (1.000) with rcCorner = -1
+[06/22 13:49:44     46s]  Visiting view : best_case
+[06/22 13:49:44     46s]    : PowerDomain = none : Weighted F : unweighted  = 12.10 (1.000) with rcCorner = 0
+[06/22 13:49:44     46s]    : PowerDomain = none : Weighted F : unweighted  = 11.00 (1.000) with rcCorner = -1
+[06/22 13:49:44     46s] 
+[06/22 13:49:44     46s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign End ...
+[06/22 13:49:44     46s] 
+[06/22 13:49:44     46s] TimeStamp Deleting Cell Server Begin ...
+[06/22 13:49:44     46s] 
+[06/22 13:49:44     46s] TimeStamp Deleting Cell Server End ...
+[06/22 13:49:44     46s] Reading floorplan file - /home/vlsi20/System_Verilog/Day18/fsm/mealy_routing.enc.dat/mealy_1001_1100.fp.gz (mem = 2807.2M).
+[06/22 13:49:44     46s] #% Begin Load floorplan data ... (date=06/22 13:49:44, mem=2492.1M)
+[06/22 13:49:44     46s] *info: reset 32 existing net BottomPreferredLayer and AvoidDetour
+[06/22 13:49:44     46s] Deleting old partition specification.
+[06/22 13:49:44     46s] Set FPlanBox to (0 0 75400 63800)
+[06/22 13:49:44     46s] **WARN: (IMPFP-3961):	The techSite 'pad' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[06/22 13:49:44     46s] **WARN: (IMPFP-3961):	The techSite 'corner' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[06/22 13:49:44     46s]  ... processed partition successfully.
+[06/22 13:49:44     46s] Reading binary special route file /home/vlsi20/System_Verilog/Day18/fsm/mealy_routing.enc.dat/mealy_1001_1100.fp.spr.gz (Created by Innovus v21.15-s110_1 on Mon Jun 22 12:10:47 2026, version: 1)
+[06/22 13:49:44     46s] Convert 0 swires and 0 svias from compressed groups
+[06/22 13:49:44     46s] 41 swires and 148 svias were compressed
+[06/22 13:49:44     46s] 27 swires and 14 svias were decompressed from small or sparse groups
+[06/22 13:49:44     46s] Ending "Read special route file" (total cpu=0:00:00.0, real=0:00:00.0, peak res=2495.5M, current mem=2495.5M)
+[06/22 13:49:44     46s] Extracting standard cell pins and blockage ...... 
+[06/22 13:49:44     46s] Pin and blockage extraction finished
+[06/22 13:49:44     46s] #% End Load floorplan data ... (date=06/22 13:49:44, total cpu=0:00:00.1, real=0:00:00.0, peak res=2506.4M, current mem=2506.4M)
+[06/22 13:49:44     46s] #% Begin Load SymbolTable ... (date=06/22 13:49:44, mem=2506.4M)
+[06/22 13:49:44     46s] #% End Load SymbolTable ... (date=06/22 13:49:44, total cpu=0:00:00.0, real=0:00:00.0, peak res=2506.4M, current mem=2506.4M)
+[06/22 13:49:44     46s] Loading place ...
+[06/22 13:49:45     46s] #% Begin Load placement data ... (date=06/22 13:49:44, mem=2506.4M)
+[06/22 13:49:45     46s] Reading placement file - /home/vlsi20/System_Verilog/Day18/fsm/mealy_routing.enc.dat/mealy_1001_1100.place.gz.
+[06/22 13:49:45     46s] ** Reading stdCellPlacement_binary (Created by Innovus v21.15-s110_1 on Mon Jun 22 12:10:47 2026, version# 2) ...
+[06/22 13:49:45     46s] Read Views for adaptive view pruning ...
+[06/22 13:49:45     46s] Read 0 views from Binary DB for adaptive view pruning
+[06/22 13:49:45     46s] *** applyConnectGlobalNets disabled.
+[06/22 13:49:45     46s] *** Completed restorePlace (cpu=0:00:00.0 real=0:00:00.0 mem=2824.2M) ***
+[06/22 13:49:45     46s] Has not load the powerDB, will keep enalbed
+[06/22 13:49:45     46s] Has not load the powerDB, will keep enalbed
+[06/22 13:49:45     46s] Total net length = 3.173e+02 (1.540e+02 1.633e+02) (ext = 1.009e+02)
+[06/22 13:49:45     46s] #% End Load placement data ... (date=06/22 13:49:45, total cpu=0:00:00.0, real=0:00:00.0, peak res=2509.6M, current mem=2507.6M)
+[06/22 13:49:45     46s] Reading PG file /home/vlsi20/System_Verilog/Day18/fsm/mealy_routing.enc.dat/mealy_1001_1100.pg.gz, version#2, (Created by Innovus v21.15-s110_1 on       Mon Jun 22 12:10:47 2026)
+[06/22 13:49:45     46s] *** Completed restorePGFile (cpu=0:00:00.0 real=0:00:00.0 mem=2840.2M) ***
+[06/22 13:49:45     46s] #% Begin Load routing data ... (date=06/22 13:49:45, mem=2508.1M)
+[06/22 13:49:45     46s] Reading routing file - /home/vlsi20/System_Verilog/Day18/fsm/mealy_routing.enc.dat/mealy_1001_1100.route.gz.
+[06/22 13:49:45     46s] Reading Innovus routing data (Created by Innovus v21.15-s110_1 on Mon Jun 22 12:10:47 2026 Format: 20.1) ...
+[06/22 13:49:45     46s] *** Total 32 nets are successfully restored.
+[06/22 13:49:45     46s] *** Completed restoreRoute (cpu=0:00:00.0 real=0:00:00.0 mem=2840.2M) ***
+[06/22 13:49:45     46s] Has not load the powerDB, will keep enalbed
+[06/22 13:49:45     46s] Has not load the powerDB, will keep enalbed
+[06/22 13:49:45     46s] #% End Load routing data ... (date=06/22 13:49:45, total cpu=0:00:00.0, real=0:00:00.0, peak res=2508.7M, current mem=2508.7M)
+[06/22 13:49:45     46s] Reading property file /home/vlsi20/System_Verilog/Day18/fsm/mealy_routing.enc.dat/mealy_1001_1100.prop
+[06/22 13:49:45     46s] *** Completed restoreProperty (cpu=0:00:00.0 real=0:00:00.0 mem=2840.2M) ***
+[06/22 13:49:45     46s] Set Default Input Pin Transition as 0.1 ps.
+[06/22 13:49:46     47s] eee: Design meta data file: /home/vlsi20/System_Verilog/Day18/fsm/mealy_routing.enc.dat/extraction/extractionMetaData.gz doesn't exist
+[06/22 13:49:46     47s] Extraction setup Started for TopCell mealy_1001_1100 
+[06/22 13:49:46     47s] Summary of Active RC-Corners : 
+[06/22 13:49:46     47s]  
+[06/22 13:49:46     47s]  Analysis View: worst_case
+[06/22 13:49:46     47s]     RC-Corner Name        : rc_corner
+[06/22 13:49:46     47s]     RC-Corner Index       : 0
+[06/22 13:49:46     47s]     RC-Corner Temperature : 125 Celsius
+[06/22 13:49:46     47s]     RC-Corner Cap Table   : ''
+[06/22 13:49:46     47s]     RC-Corner PostRoute Res Factor        : 1
+[06/22 13:49:46     47s]     RC-Corner PostRoute Cap Factor        : 1
+[06/22 13:49:46     47s]     RC-Corner PostRoute XCap Factor       : 1
+[06/22 13:49:46     47s]     RC-Corner Technology file: '/home/vlsi20/System_Verilog/Day18/fsm/mealy_routing.enc.dat/libs/mmmc/rc_corner/gpdk090_9l.tch'
+[06/22 13:49:46     47s]  
+[06/22 13:49:46     47s]  Analysis View: best_case
+[06/22 13:49:46     47s]     RC-Corner Name        : rc_corner
+[06/22 13:49:46     47s]     RC-Corner Index       : 0
+[06/22 13:49:46     47s]     RC-Corner Temperature : 125 Celsius
+[06/22 13:49:46     47s]     RC-Corner Cap Table   : ''
+[06/22 13:49:46     47s]     RC-Corner PostRoute Res Factor        : 1
+[06/22 13:49:46     47s]     RC-Corner PostRoute Cap Factor        : 1
+[06/22 13:49:46     47s]     RC-Corner PostRoute XCap Factor       : 1
+[06/22 13:49:46     47s]     RC-Corner Technology file: '/home/vlsi20/System_Verilog/Day18/fsm/mealy_routing.enc.dat/libs/mmmc/rc_corner/gpdk090_9l.tch'
+[06/22 13:49:46     47s] eee: RC Grid memory allocated = 972 (3 X 3 X 9 X 12b)
+[06/22 13:49:46     47s] eee: Grid density data restore started
+[06/22 13:49:46     47s] eee: readRCGridDensityData file read failed: extractionRCGridDensityData.gz
+[06/22 13:49:46     47s] eee: Grid density data restore failedeee: pegSigSF=1.070000
+[06/22 13:49:46     47s] Initializing multi-corner resistance tables ...
+[06/22 13:49:46     47s] Loading rc congestion map /home/vlsi20/System_Verilog/Day18/fsm/mealy_routing.enc.dat/mealy_1001_1100.congmap.gz ...
+[06/22 13:49:46     47s] eee: Grid unit RC data computation started
+[06/22 13:49:46     47s] eee: Grid unit RC data computation completed
+[06/22 13:49:46     47s] eee: l=1 avDens=0.046266 usedTrk=8.327950 availTrk=180.000000 sigTrk=8.327950
+[06/22 13:49:46     47s] eee: l=2 avDens=0.027366 usedTrk=7.388889 availTrk=270.000000 sigTrk=7.388889
+[06/22 13:49:46     47s] eee: l=3 avDens=0.037099 usedTrk=6.677778 availTrk=180.000000 sigTrk=6.677778
+[06/22 13:49:46     47s] eee: l=4 avDens=0.000123 usedTrk=0.011111 availTrk=90.000000 sigTrk=0.011111
+[06/22 13:49:46     47s] eee: l=5 avDens=0.000000 usedTrk=0.000000 availTrk=0.000000 sigTrk=0.000000
+[06/22 13:49:46     47s] eee: l=6 avDens=0.000000 usedTrk=0.000000 availTrk=0.000000 sigTrk=0.000000
+[06/22 13:49:46     47s] eee: l=7 avDens=0.000000 usedTrk=0.000000 availTrk=0.000000 sigTrk=0.000000
+[06/22 13:49:46     47s] eee: l=8 avDens=0.089106 usedTrk=10.692720 availTrk=120.000000 sigTrk=10.692720
+[06/22 13:49:46     47s] eee: l=9 avDens=0.109476 usedTrk=13.137165 availTrk=120.000000 sigTrk=13.137165
+[06/22 13:49:46     47s] eee: LAM-FP: thresh=1 ; dimX=130.000000 ; dimY=110.000000 ; multX=1.000000 ; multY=1.000000 ; minP=580 ; fpMult=1.000000 ;
+[06/22 13:49:46     47s] eee: LAM: n=40 LLS=2-3 HLS=3-5 rDens=0.232912 uaWl=0.000000 uaWlH=0.000800 aWlH=0.000000 lMod=0 pMax=0.805500 pMod=83 pModAss=50 wcR=0.700000 crit=0.000000 siPrev=0 newSi=0.001600 wHLS=1.750000 viaL=0.000000 shortMod=0.000000 fModUnas=0.000000 fModAs=0.000000 pDens=0.500000 
+[06/22 13:49:46     47s] eee: uC 0.000131 of RC Grid (0 0 8) is <  min uC 0.000150 of layer.
+[06/22 13:49:46     47s] eee: uR 0.000166 of RC Grid (0 0 8) is > max uR 0.000025 of layer.
+[06/22 13:49:46     47s] eee: uC 0.000123 of RC Grid (0 1 8) is <  min uC 0.000150 of layer.
+[06/22 13:49:46     47s] eee: uR 0.000166 of RC Grid (0 1 8) is > max uR 0.000025 of layer.
+[06/22 13:49:46     47s] eee: uC 0.000128 of RC Grid (1 0 8) is <  min uC 0.000150 of layer.
+[06/22 13:49:46     47s] eee: uR 0.000166 of RC Grid (1 0 8) is > max uR 0.000025 of layer.
+[06/22 13:49:46     47s] eee: uC 0.000123 of RC Grid (1 1 8) is <  min uC 0.000150 of layer.
+[06/22 13:49:46     47s] eee: uR 0.000166 of RC Grid (1 1 8) is > max uR 0.000025 of layer.
+[06/22 13:49:46     47s] eee: uR 0.000166 of RC Grid (0 0 9) is > max uR 0.000027 of layer.
+[06/22 13:49:46     47s] eee: uR 0.000166 of RC Grid (0 1 9) is > max uR 0.000027 of layer.
+[06/22 13:49:46     47s] eee: uR 0.000166 of RC Grid (1 0 9) is > max uR 0.000027 of layer.
+[06/22 13:49:46     47s] eee: uR 0.000166 of RC Grid (1 1 9) is > max uR 0.000027 of layer.
+[06/22 13:49:46     47s] eee: dbu = 2000, Design = [ll(0.000000, 0.000000) ur(37.700000, 31.900000)], Layers = [f(9) b(0)], Grid size = 26.100000 um, Grid Dim = (2 X 2)
+[06/22 13:49:46     47s] eee: Metal Layers Info:
+[06/22 13:49:46     47s] eee: +----------+-----+---------+---------+---------+--------+--------+---+---+----+
+[06/22 13:49:46     47s] eee: |   Layer  |  Id |    W    |    S    |    P    |   uC   |   uR   | D | T | wS |
+[06/22 13:49:46     47s] eee: +----------+-----+---------+---------+---------+--------+--------+---+---+----+
+[06/22 13:49:46     47s] eee: |   Metal1 |   1 |   0.120 |   0.120 |   0.290 |  0.000 |   0.67 | H | 0 |  1 |
+[06/22 13:49:46     47s] eee: |   Metal2 |   2 |   0.140 |   0.140 |   0.290 |  0.000 |   0.43 | V | 0 |  1 |
+[06/22 13:49:46     47s] eee: |   Metal3 |   3 |   0.140 |   0.140 |   0.290 |  0.000 |   0.43 | H | 0 |  1 |
+[06/22 13:49:46     47s] eee: |   Metal4 |   4 |   0.140 |   0.140 |   0.290 |  0.000 |   0.43 | V | 0 |  1 |
+[06/22 13:49:46     47s] eee: |   Metal5 |   5 |   0.140 |   0.140 |   0.290 |  0.000 |   0.43 | H | 0 |  1 |
+[06/22 13:49:46     47s] eee: |   Metal6 |   6 |   0.140 |   0.140 |   0.290 |  0.000 |   0.43 | V | 0 |  1 |
+[06/22 13:49:46     47s] eee: |   Metal7 |   7 |   0.140 |   0.140 |   0.290 |  0.000 |   0.43 | H | 0 |  1 |
+[06/22 13:49:46     47s] eee: |   Metal8 |   8 |   0.440 |   0.400 |   0.870 |  0.000 |   0.05 | V | 0 |  1 |
+[06/22 13:49:46     47s] eee: |   Metal9 |   9 |   0.440 |   0.400 |   0.870 |  0.000 |   0.05 | H | 0 |  1 |
+[06/22 13:49:46     47s] eee: +----------+-----+---------+---------+---------+--------+--------+---+---+----+
+[06/22 13:49:46     47s] eee: uC/uR for corner rc_corner, min-width/min-spacing, 30 perc over/under densities.
+[06/22 13:49:46     47s] eee: +-----------------------NDR Info-----------------------+
+[06/22 13:49:46     47s] eee: NDR Count = 1, Fake NDR = 0
+[06/22 13:49:46     47s] eee: +----------------------------------------------------+
+[06/22 13:49:46     47s] eee: | NDR Name = LEFDefaultRouteSpec_gpdk090  | Id = 1  | isHard = 0 
+[06/22 13:49:46     47s] eee: +----------------------------------------------------+
+[06/22 13:49:46     47s] eee: LAM-FP: thresh=1 ; dimX=130.000000 ; dimY=110.000000 ; multX=1.000000 ; multY=1.000000 ; minP=580 ; fpMult=1.000000 ;
+[06/22 13:49:46     47s] eee: LAM: n=40 LLS=2-3 HLS=3-5 rDens=0.232912 uaWl=0.000000 uaWlH=0.000800 aWlH=0.000000 lMod=0 pMax=0.805500 pMod=83 pModAss=50 wcR=0.700000 crit=0.000000 siPrev=0 newSi=0.001600 wHLS=1.750000 viaL=0.000000 shortMod=0.000000 fModUnas=0.000000 fModAs=0.000000 pDens=0.500000 
+[06/22 13:49:46     47s] #% Begin Load power constraints ... (date=06/22 13:49:46, mem=2512.9M)
+[06/22 13:49:46     47s] #% End Load power constraints ... (date=06/22 13:49:46, total cpu=0:00:00.1, real=0:00:00.0, peak res=2519.8M, current mem=2519.8M)
+[06/22 13:49:46     47s] **WARN: (TCLCMD-1263):	The -frame parameter is obsolete and will be removed from the software in a future release. To ensure compatibility with future releases, remove this parameter from your scripts.
+[06/22 13:49:46     47s] #% Begin load AAE data ... (date=06/22 13:49:46, mem=2543.0M)
+[06/22 13:49:47     48s] AAE DB initialization (MEM=2553.882812 CPU=0:00:00.0 REAL=0:00:00.0) 
+[06/22 13:49:47     48s] #% End load AAE data ... (date=06/22 13:49:47, total cpu=0:00:00.7, real=0:00:01.0, peak res=2553.9M, current mem=2553.9M)
+[06/22 13:49:47     48s] Restoring CCOpt config...
+[06/22 13:49:47     48s] 
+[06/22 13:49:47     48s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign Begin ...
+[06/22 13:49:47     48s] SB Latch Setting to complicate: TLATSRXL complicate code: 8
+[06/22 13:49:47     48s] SB Latch Setting to complicate: TLATSRX4 complicate code: 8
+[06/22 13:49:47     48s] SB Latch Setting to complicate: TLATSRX2 complicate code: 8
+[06/22 13:49:47     48s] SB Latch Setting to complicate: TLATSRX1 complicate code: 8
+[06/22 13:49:47     48s] SB Latch Setting to complicate: TLATNSRXL complicate code: 8
+[06/22 13:49:47     48s] SB Latch Setting to complicate: TLATNSRX4 complicate code: 8
+[06/22 13:49:47     48s] SB Latch Setting to complicate: TLATNSRX2 complicate code: 8
+[06/22 13:49:47     48s] SB Latch Setting to complicate: TLATNSRX1 complicate code: 8
+[06/22 13:49:47     48s] SBFF Setting to complicate: SEDFFTRXL complicate code: 30.05
+[06/22 13:49:47     48s] SBFF Setting to complicate: SEDFFTRX4 complicate code: 30.05
+[06/22 13:49:47     48s] SBFF Setting to complicate: SEDFFTRX2 complicate code: 30.05
+[06/22 13:49:47     48s] SBFF Setting to complicate: SEDFFTRX1 complicate code: 30.05
+[06/22 13:49:47     48s] SBFF Setting to complicate: EDFFTRXL complicate code: 30.05
+[06/22 13:49:47     48s] SBFF Setting to complicate: EDFFTRX4 complicate code: 30.05
+[06/22 13:49:47     48s] SBFF Setting to complicate: EDFFTRX2 complicate code: 30.05
+[06/22 13:49:47     48s] SBFF Setting to complicate: EDFFTRX1 complicate code: 30.05
+[06/22 13:49:47     48s] Summary for sequential cells identification: 
+[06/22 13:49:47     48s]   Identified SBFF number: 112
+[06/22 13:49:47     48s]   Identified MBFF number: 0
+[06/22 13:49:47     48s]   Identified SB Latch number: 8
+[06/22 13:49:47     48s]   Identified MB Latch number: 0
+[06/22 13:49:47     48s]   Not identified SBFF number: 8
+[06/22 13:49:47     48s]   Not identified MBFF number: 0
+[06/22 13:49:47     48s]   Not identified SB Latch number: 8
+[06/22 13:49:47     48s]   Not identified MB Latch number: 0
+[06/22 13:49:47     48s]   Number of sequential cells which are not FFs: 16
+[06/22 13:49:47     48s]  Visiting view : worst_case
+[06/22 13:49:47     48s]    : PowerDomain = none : Weighted F : unweighted  = 35.90 (1.000) with rcCorner = 0
+[06/22 13:49:47     48s]    : PowerDomain = none : Weighted F : unweighted  = 33.00 (1.000) with rcCorner = -1
+[06/22 13:49:47     48s]  Visiting view : best_case
+[06/22 13:49:47     48s]    : PowerDomain = none : Weighted F : unweighted  = 12.10 (1.000) with rcCorner = 0
+[06/22 13:49:47     48s]    : PowerDomain = none : Weighted F : unweighted  = 11.00 (1.000) with rcCorner = -1
+[06/22 13:49:47     48s] 
+[06/22 13:49:47     48s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign End ...
+[06/22 13:49:47     48s]   Extracting original clock gating for clk...
+[06/22 13:49:47     48s]     clock_tree clk contains 6 sinks and 0 clock gates.
+[06/22 13:49:47     48s]   Extracting original clock gating for clk done.
+[06/22 13:49:47     48s]   The skew group clk/sdc was created. It contains 6 sinks and 1 sources.
+[06/22 13:49:47     48s] Restoring CCOpt config done.
+[06/22 13:49:47     48s] **WARN: (IMPCTE-107):	The following globals have been obsoleted since version (null). They will be removed in the next release. 
+[06/22 13:49:47     48s] timing_enable_separate_device_slew_effect_sensitivities
+[06/22 13:49:48     49s] Ending "read_design" (total cpu=0:00:08.1, real=0:00:09.0, peak res=2573.6M, current mem=2388.6M)
+[06/22 13:49:48     49s] Parasitics side thread was NULL.
+[06/22 13:49:48     49s] Loading  (mealy_1001_1100)
+[06/22 13:49:48     49s] Traverse HInst (mealy_1001_1100)
+[06/22 13:53:35     62s] <CMD> all_setup_analysis_views
+[06/22 13:53:35     62s] <CMD> all_hold_analysis_views
+[06/22 13:53:35     62s] <CMD> all_setup_analysis_views
+[06/22 13:53:35     62s] <CMD> all_hold_analysis_views
+[06/22 13:53:35     62s] **WARN: (IMPSYC-3133):	The unloadTimingCon command is not supported in the MMMC environment.
+[06/22 13:53:35     62s]           To modify the active set of constraints you can use one of the following means:
+[06/22 13:53:35     62s]           - Use the set_analysis_view command to change the set of active views.
+[06/22 13:53:35     62s]           - Use the update_analysis_view command to change the constraint mode associated with an active view.
+[06/22 13:53:35     62s]           - Use the update_constraint_mode command to change the set of SDC files pointed to be active modes.
+[06/22 13:53:35     62s] <CMD> all_setup_analysis_views
+[06/22 13:53:35     62s] <CMD> all_hold_analysis_views
+[06/22 13:53:35     62s] <CMD> all_setup_analysis_views
+[06/22 13:53:35     62s] <CMD> all_hold_analysis_views
+[06/22 13:53:35     62s] **WARN: (IMPSYC-3133):	The unloadTimingCon command is not supported in the MMMC environment.
+[06/22 13:53:35     62s]           To modify the active set of constraints you can use one of the following means:
+[06/22 13:53:35     62s]           - Use the set_analysis_view command to change the set of active views.
+[06/22 13:53:35     62s]           - Use the update_analysis_view command to change the constraint mode associated with an active view.
+[06/22 13:53:35     62s]           - Use the update_constraint_mode command to change the set of SDC files pointed to be active modes.
+[06/22 13:54:03     65s] <CMD> read_spef mealy_1001_1100.spef
+[06/22 13:54:03     65s] Used active corner rc_corner for reading SPEF file as option '-rc_corner <cornerName>' is not specified in MMMC mode.
+[06/22 13:54:03     65s] read_spef Option :  mealy_1001_1100.spef -noStarN 
+[06/22 13:54:03     65s] 
+[06/22 13:54:03     65s] SPEF files for RC Corner rc_corner:
+[06/22 13:54:03     65s] Top-level spef file 'mealy_1001_1100.spef'.
+[06/22 13:54:03     65s] Start spef parsing (MEM=3061.63).
+[06/22 13:54:03     65s] Number of corners: 1
+[06/22 13:54:03     65s] Number of parallel threads processing the nets is: 1
+[06/22 13:54:03     65s] Maximum backlog used in parser: 50.
+[06/22 13:54:03     65s] Reading multiple SPEF files in parallel.
+[06/22 13:54:03     65s] RCDB /tmp/ssv_tmpdir_30100_198fe8c2-b5d1-4f1f-87d4-76847303bc0c_eKuP5m/mealy_1001_1100_30100_198fe8c2-b5d1-4f1f-87d4-76847303bc0c_ZlZJ6j.rcdb.d/mealy_1001_1100.rcdb.d Creation Started (CPU Time= 0:00:00.0  MEM= 3069.6M)
+[06/22 13:54:03     65s] Creating parasitic data file '/tmp/ssv_tmpdir_30100_198fe8c2-b5d1-4f1f-87d4-76847303bc0c_eKuP5m/mealy_1001_1100_30100_198fe8c2-b5d1-4f1f-87d4-76847303bc0c_ZlZJ6j.rcdb.d/mealy_1001_1100.rcdb.d' for storing RC.
+[06/22 13:54:03     65s] SPEF file mealy_1001_1100.spef.
+[06/22 13:54:03     65s] Number of Resistors     : 334
+[06/22 13:54:03     65s] Number of Ground Caps   : 247
+[06/22 13:54:03     65s] Number of Coupling Caps : 0
+[06/22 13:54:03     65s] 
+[06/22 13:54:03     65s] RCDB /tmp/ssv_tmpdir_30100_198fe8c2-b5d1-4f1f-87d4-76847303bc0c_eKuP5m/mealy_1001_1100_30100_198fe8c2-b5d1-4f1f-87d4-76847303bc0c_ZlZJ6j.rcdb.d/mealy_1001_1100.rcdb.d Creation Completed (CPU Time= 0:00:00.0  MEM= 3102.6M)
+[06/22 13:54:03     65s] End spef parsing (MEM=3094.63 CPU=0:00:00.0 REAL=0:00:00.0).
+[06/22 13:54:03     65s] Spef for RC Corner 'rc_corner' was previously specified. Dropping the previous specification.
+[06/22 13:54:03     65s] Lumped Parasitic Loading Started (total cpu=0:00:00.0, real=0:00:00.0, current mem=3094.633M)
+[06/22 13:54:03     65s] Opening parasitic data file '/tmp/ssv_tmpdir_30100_198fe8c2-b5d1-4f1f-87d4-76847303bc0c_eKuP5m/mealy_1001_1100_30100_198fe8c2-b5d1-4f1f-87d4-76847303bc0c_ZlZJ6j.rcdb.d/mealy_1001_1100.rcdb.d' for reading (mem: 3094.633M)
+[06/22 13:54:03     65s] Lumped Parasitic Loading Completed (total cpu=0:00:00.0, real=0:00:00.0, current mem=3094.633M)
+[06/22 13:54:03     65s] Closing parasitic data file '/tmp/ssv_tmpdir_30100_198fe8c2-b5d1-4f1f-87d4-76847303bc0c_eKuP5m/mealy_1001_1100_30100_198fe8c2-b5d1-4f1f-87d4-76847303bc0c_ZlZJ6j.rcdb.d/mealy_1001_1100.rcdb.d': 0 access done (mem: 3094.633M)
+[06/22 13:54:03     65s] 3 nets are missing in SPEF file. The names of these nets are saved in ./rc_corner.missing_nets.rpt.
+[06/22 13:54:06     66s] <CMD> all_setup_analysis_views
+[06/22 13:54:28     69s] <CMD> read_sdf mealy_1001_1100.sdf
+[06/22 13:54:28     69s] **WARN: (TCLCMD-1234):	In multi-mode, multi-corner analysis mode, you should include the -view option with the read_sdf command to annotate the SDF file to specific view(s). Without the -view option, the SDF file will only be annotated to the current default view.
+[06/22 13:54:28     69s] <CMD> read_sdf mealy_1001_1100.sdf
+[06/22 13:54:28     69s] **WARN: (TCLCMD-1234):	In multi-mode, multi-corner analysis mode, you should include the -view option with the read_sdf command to annotate the SDF file to specific view(s). Without the -view option, the SDF file will only be annotated to the current default view.
+[06/22 13:59:12     81s] <CMD> get_eco_opt_mode -optimization_failure_tracking_file -quiet
+[06/22 13:59:33     82s] <CMD> get_time_unit
+[06/22 13:59:33     82s] <CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -late > top.btarpt
+[06/22 13:59:33     82s] AAE_INFO: opIsDesignInPostRouteState() is 0
+[06/22 13:59:33     82s] #################################################################################
+[06/22 13:59:33     82s] # Design Name: mealy_1001_1100
+[06/22 13:59:33     82s] # Design Mode: 65nm
+[06/22 13:59:33     82s] # Analysis Mode: MMMC Non-OCV 
+[06/22 13:59:33     82s] # Parasitics Mode: SPEF/RCDB 
+[06/22 13:59:33     82s] # Signoff Settings: SI Off 
+[06/22 13:59:33     82s] #################################################################################
+[06/22 13:59:36     82s] Topological Sorting (REAL = 0:00:00.0, MEM = 3246.3M, InitMEM = 3244.3M)
+[06/22 13:59:36     82s] Start delay calculation (fullDC) (1 T). (MEM=1525.27)
+[06/22 13:59:36     82s] Start AAE Lib Loading. (MEM=1526.617188)
+[06/22 13:59:36     82s] End AAE Lib Loading. (MEM=1536.035156 CPU=0:00:00.0 Real=0:00:00.0)
+[06/22 13:59:36     82s] End AAE Lib Interpolated Model. (MEM=1536.035156 CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[06/22 13:59:36     82s] Opening parasitic data file '/tmp/ssv_tmpdir_30100_198fe8c2-b5d1-4f1f-87d4-76847303bc0c_eKuP5m/mealy_1001_1100_30100_198fe8c2-b5d1-4f1f-87d4-76847303bc0c_ZlZJ6j.rcdb.d/mealy_1001_1100.rcdb.d' for reading (mem: 3506.039M)
+[06/22 13:59:36     82s] RC Database In Completed (CPU Time= 0:00:00.0  Real Time=0:00:00.0  MEM= 3540.0M)
+[06/22 13:59:36     82s] End Timing Check Calculation. (CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[06/22 13:59:36     82s] End Timing Check Calculation. (CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[06/22 13:59:36     82s] End delay calculation. (MEM=1660.11 CPU=0:00:00.1 REAL=0:00:00.0)
+[06/22 13:59:37     82s] Begin loading slews from CTE ...
+[06/22 13:59:37     82s] Loading slews from CTE completed...
+[06/22 13:59:37     82s] End delay calculation (fullDC). (MEM=1656.15 CPU=0:00:00.2 REAL=0:00:01.0)
+[06/22 13:59:39     83s] *** CDM Built up (cpu=0:00:00.9  real=0:00:06.0  mem= 3784.4M) ***
+[06/22 13:59:39     83s] Has not load the powerDB, will keep enalbed
+[06/22 13:59:39     83s] Has not load the powerDB, will keep enalbed
+[06/22 13:59:40     83s] <CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+[06/22 13:59:40     83s] Parsing file top.btarpt...
+[06/22 14:00:13     84s] <CMD> get_time_unit
+[06/22 14:00:13     84s] <CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+[06/22 14:00:13     84s] <CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+[06/22 14:00:13     84s] Parsing file top.btarpt...

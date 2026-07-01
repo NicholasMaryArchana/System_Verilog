@@ -1,0 +1,17 @@
+ecoAddRepeater -cell BUFX2 -net n_0 -name FE_ECOC0_n_0
+ecoAddRepeater -cell BUFX2 -net n_0 -name FE_ECOC1_n_0
+ecoAddRepeater -cell BUFX2 -net n_14 -name FE_ECOC2_n_14
+ecoAddRepeater -cell BUFX3 -net n_7 -name FE_ECOC3_n_7
+ecoAddRepeater -cell BUFX3 -net n_7 -name FE_ECOC4_n_7
+ecoAddRepeater -cell BUFX3 -net din -name FE_ECOC5_din
+ecoAddRepeater -cell BUFX3 -net din -name FE_ECOC6_din
+ecoAddRepeater -cell BUFX3 -net FE_ECON6_din -name FE_ECOC7_din
+ecoAddRepeater -cell BUFX3 -net FE_ECON6_din -name FE_ECOC8_din
+ecoAddRepeater -cell BUFX3 -net FE_RN_5_0 -name FE_ECOC9_FE_RN_5_0
+ecoAddRepeater -cell BUFX2 -net {state[1]} -name FE_ECOC10_state_1
+ecoAddRepeater -cell BUFX2 -net {state[1]} -name FE_ECOC11_state_1
+ecoAddRepeater -cell BUFX2 -net {state[0]} -name FE_ECOC12_state_0
+ecoAddRepeater -cell BUFX2 -net {state[0]} -name FE_ECOC13_state_0
+ecoAddRepeater -cell BUFX2 -net n_15 -name FE_ECOC14_n_15
+ecoAddRepeater -cell BUFX2 -net n_15 -name FE_ECOC15_n_15
+ecoAddRepeater -cell BUFX2 -net n_15 -name FE_ECOC16_n_15

@@ -1,0 +1,105 @@
+#######################################################
+#                                                     
+#  Innovus Command Logging File                     
+#  Created on Mon Jun 22 15:59:29 2026                
+#                                                     
+#######################################################
+
+#@(#)CDS: Innovus v21.15-s110_1 (64bit) 09/23/2022 13:08 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: NanoRoute 21.15-s110_1 NR220912-2004/21_15-UB (database version 18.20.592) {superthreading v2.17}
+#@(#)CDS: AAE 21.15-s039 (64bit) 09/23/2022 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: CTE 21.15-s038_1 () Sep 20 2022 11:42:13 ( )
+#@(#)CDS: SYNTECH 21.15-s012_1 () Sep  5 2022 10:25:51 ( )
+#@(#)CDS: CPE v21.15-s076
+#@(#)CDS: IQuantus/TQuantus 21.1.1-s867 (64bit) Sun Jun 26 22:12:54 PDT 2022 (Linux 3.10.0-693.el7.x86_64)
+
+set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+suppressMessage ENCEXT-2799
+getVersion
+getVersion
+getVersion
+win
+encMessage warning 0
+encMessage debug 0
+is_common_ui_mode
+restoreDesign /home/vlsi20/System_Verilog/Day18/fsm/mealy_routing.enc.dat mealy_1001_1100
+setDrawView fplan
+encMessage warning 1
+encMessage debug 0
+setDrawView ameba
+setDrawView ameba
+zoomBox -22.30600 -25.25650 174.18250 70.72000
+zoomBox -5.82100 -8.54550 114.84750 50.39600
+zoomBox -1.02350 -4.79900 101.54500 45.30150
+setDrawView ameba
+setDrawView fplan
+setDrawView place
+fit
+ecoAddRepeater -cell BUFX2 -net n_0 -name FE_ECOC0_n_0
+ecoAddRepeater -cell BUFX2 -net n_0 -name FE_ECOC1_n_0
+ecoAddRepeater -cell BUFX2 -net n_14 -name FE_ECOC2_n_14
+ecoAddRepeater -cell BUFX3 -net n_7 -name FE_ECOC3_n_7
+ecoAddRepeater -cell BUFX3 -net n_7 -name FE_ECOC4_n_7
+ecoAddRepeater -cell BUFX3 -net din -name FE_ECOC5_din
+ecoAddRepeater -cell BUFX3 -net din -name FE_ECOC6_din
+ecoAddRepeater -cell BUFX3 -net FE_ECON6_din -name FE_ECOC7_din
+ecoAddRepeater -cell BUFX3 -net FE_ECON6_din -name FE_ECOC8_din
+ecoAddRepeater -cell BUFX3 -net FE_RN_5_0 -name FE_ECOC9_FE_RN_5_0
+ecoAddRepeater -cell BUFX2 -net {state[1]} -name FE_ECOC10_state_1
+ecoAddRepeater -cell BUFX2 -net {state[1]} -name FE_ECOC11_state_1
+ecoAddRepeater -cell BUFX2 -net {state[0]} -name FE_ECOC12_state_0
+ecoAddRepeater -cell BUFX2 -net {state[0]} -name FE_ECOC13_state_0
+ecoAddRepeater -cell BUFX2 -net n_15 -name FE_ECOC14_n_15
+ecoAddRepeater -cell BUFX2 -net n_15 -name FE_ECOC15_n_15
+ecoAddRepeater -cell BUFX2 -net n_15 -name FE_ECOC16_n_15
+zoomBox 2.49050 4.95000 39.99100 23.26750
+zoomBox -1.27950 3.68850 42.83900 25.23850
+zoomBox -5.71450 2.20450 46.18950 27.55750
+zoomBox -17.07000 -1.59550 54.76900 33.49500
+setDrawView place
+getAnalysisMode -checkType -quiet
+get_time_unit
+report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -late > top.mtarpt
+load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+getAnalysisMode -checkType -quiet
+get_time_unit
+report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -early > top.mtarpt
+load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+getAnalysisMode -checkType -quiet
+get_time_unit
+report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -late > top.mtarpt
+load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+zoomBox 6.79150 9.89250 33.88600 23.12700
+zoomBox -18.33050 -2.23500 53.51000 32.85600
+zoomBox -55.26350 -20.06450 82.36000 47.15900
+zoomBox -43.68900 -14.46950 73.29100 42.67050
+zoomBox -33.85050 -9.71350 65.58250 38.85550
+zoomBox -25.48800 -5.67100 59.03000 35.61250
+zoomBox -18.38000 -2.23500 53.46050 32.85600
+zoomBox -25.94150 -5.60550 58.57700 35.67850
+getAnalysisMode -checkType -quiet
+getAnalysisMode -checkType
+getAnalysisMode -checkType
+getAnalysisMode -checkType
+getAnalysisMode -checkType
+get_time_unit
+report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -early > top.mtarpt
+load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+saveDesign mealy_1001_1100_hold.enc
+zoomBox -54.90000 -26.12100 135.58650 66.92400
+zoomBox -30.02050 -8.49400 69.41600 40.07650
+zoomBox -25.94450 -5.60650 58.57650 35.67850
+zoomBox -17.03200 0.70750 34.87450 26.06150
+zoomBox -14.90450 2.21450 29.21600 23.76550
+zoomBox -25.94600 -5.60750 58.57700 35.67850
+zoomBox 1.46700 1.21900 38.97150 19.53850
+zoomBox 4.74650 2.03600 36.62550 17.60750
+zoomBox -18.55700 -3.76750 53.29150 31.32750
+zoomBox -25.94950 -5.60850 58.57850 35.68000
+zoomBox -34.64700 -7.77450 64.79850 40.80050
+zoomBox -9.69550 3.83450 42.21700 29.19150
+zoomBox 3.33050 9.89450 30.42900 23.13100
+zoomBox 0.82000 8.72650 32.70100 24.29900
+zoomBox -9.69550 3.83400 42.21750 29.19150
+zoomBox -26.82050 -4.13300 57.71300 37.15800
+zoomBox -20.16400 -1.03650 51.68950 34.06100

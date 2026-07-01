@@ -1,0 +1,3 @@
+SOURCE=/home/vlsi20/System_Verilog/Day21/Counter/test_scripts/up_down_counter.test_netlist.v
+TECHLIB=/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v
+RUNDIR=/home/vlsi20/System_Verilog/Day21/Counter/

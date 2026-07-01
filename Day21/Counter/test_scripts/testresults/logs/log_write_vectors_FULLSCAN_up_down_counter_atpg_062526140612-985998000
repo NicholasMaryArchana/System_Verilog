@@ -1,0 +1,122 @@
+Starting Command: write_vectors 
+
+INFO (TDA-005): Command Line Invocation: 
+            write_vectors -language verilog -inexperiment up_down_counter_atpg -testmode FULLSCAN -scanformat parallel -workdir /home/vlsi20/System_Verilog/Day21/Counter/test_scripts -stdout summary  [end TDA_005]
+
+INFO (TDA-014): Cadence(R) Modus(TM) DFT Software Solution, Version 22.10-p008_1, built Oct 18 2022 (linux26_64) [end TDA_014]
+
+INFO (TDA-015): Log File: /home/vlsi20/System_Verilog/Day21/Counter/test_scripts/testresults/logs/log_write_vectors_FULLSCAN_up_down_counter_atpg_062526140612-985998000 [end TDA_015]
+
+INFO (TDA-007): Job Information:
+            Date Started: Thursday Jun 25 14:06:12 2026  IST
+            Host machine is cadence, x86_64 running Linux 4.18.0-425.3.1.el8.x86_64.
+            This job is process number 2230040.
+[end TDA_007]
+
+INFO (TDA-009): Options/Values information.
+            (options marked with '*' have program generated values,
+             options marked with '+' were specified to default.)
+
+            -WORKDIR /home/vlsi20/System_Verilog/Day21/Counter/test_scripts
+            -TESTMODE FULLSCAN
+
+            -INEXPERIMENT up_down_counter_atpg
+            -LOGFILE /home/vlsi20/System_Verilog/Day21/Counter/test_scripts/testresults/logs/log_write_vectors_FULLSCAN_up_down_counter_atpg_062526140612-985998000
+            -STDOUT summary
+            -scanformat parallel
+          + -language verilog
+[end TDA_009]
+INFO (TFW-117): Modus checked out a modus_atpg license.  [end TFW_117] 
+INFO (TVE-001): Verilog write vectors started.   [end TVE_001] 
+INFO (TVE-103): There was no specified TEST offset for this clock 'pin clk'.  A default clock offset of 8.000000 ns will be used.   [end TVE_103] 
+INFO (TVE-103): There was no specified SCAN offset for this clock 'pin clk'.  A default clock offset of 16.000000 ns will be used.   [end TVE_103] 
+INFO (TVE-103): There was no specified TEST offset for this clock 'pin rst'.  A default clock offset of 8.000000 ns will be used.   [end TVE_103] 
+INFO (TVE-967): Temporary output files are created in /tmp directory. [end TVE_967] 
+INFO (TVE-004): Reading test section 1.1. Test section type equals scan.   [end TVE_004] 
+INFO (TVE-003): Verilog write vectors output file will be: /home/vlsi20/System_Verilog/Day21/Counter/test_scripts/testresults/verilog/cycleMap.FULLSCAN.up_down_counter_atpg.   [end TVE_003] 
+INFO (TVE-003): Verilog write vectors output file will be: /home/vlsi20/System_Verilog/Day21/Counter/test_scripts/testresults/verilog/VER.FULLSCAN.up_down_counter_atpg.data.scan.ex1.ts1.verilog.   [end TVE_003] 
+INFO (TVE-005): Created 20 total cycles, of which 4 are test cycles, 16 are scan cycles, 0 are dynamic timed cycles and 0 are dynamic cycles that are not timed.   [end TVE_005] 
+INFO (TVE-008): Created 8 total measures, of which 0 are PO measures and 8 are SO (Scan Out) measures.  [end TVE_008] 
+INFO (TVE-004): Reading test section 1.2. Test section type equals logic.   [end TVE_004] 
+INFO (TVE-003): Verilog write vectors output file will be: /home/vlsi20/System_Verilog/Day21/Counter/test_scripts/testresults/verilog/VER.FULLSCAN.up_down_counter_atpg.data.logic.ex1.ts2.verilog.   [end TVE_003] 
+INFO (TVE-005): Created 313 total cycles, of which 65 are test cycles, 248 are scan cycles, 0 are dynamic timed cycles and 0 are dynamic cycles that are not timed.   [end TVE_005] 
+INFO (TVE-008): Created 519 total measures, of which 279 are PO measures and 240 are SO (Scan Out) measures.  [end TVE_008] 
+INFO (TVE-003): Verilog write vectors output file will be: /home/vlsi20/System_Verilog/Day21/Counter/test_scripts/testresults/verilog/VER.FULLSCAN.up_down_counter_atpg.mainsim.v.   [end TVE_003] 
+
+INFO (TVE-050):         TEST SEQUENCE COVERAGE ESTIMATE REPORT  
+    Test       | Global    | Global    | Global    | Global    | Global    | Global    | Sequence   | Overlapped | Total      | 
+    Sequence   | Static    | Static    | Static    | Dynamic   | Dynamic   | Dynamic   | Cycle      | Cycle      | Cycle      | 
+               | Total     | Delta     | Adjusted  | Total     | Delta     | Adjusted  | Count      | Count      | Count      | 
+               | Coverage  | Coverage  | Total     | Coverage  | Coverage  | Total     |            |            |            | 
+               |           |           | Coverage  |           |           | Coverage  |            |            |            | 
+     1.1.1.1.1 |  0.00     |  0.00     |  0.00     |  0.00     |  0.00     |  0.00     |          1 |          0 |          1 |
+     1.1.1.2.1 |  17.99    |  0.00     |  17.99    |  0.00     |  0.00     |  0.00     |         19 |          0 |         20 |
+     1.2.1.1.1 |  17.99    |  0.00     |  17.99    |  0.00     |  0.00     |  0.00     |          1 |          0 |         21 |
+     1.2.1.2.1 |  19.62    |  1.62     |  19.62    |  0.00     |  0.00     |  0.00     |         19 |          9 |         40 |
+     1.2.1.3.1 |  20.21    |  0.59     |  20.21    |  0.00     |  0.00     |  0.00     |         10 |          9 |         50 |
+     1.2.1.3.2 |  22.42    |  2.21     |  22.42    |  0.00     |  0.00     |  0.00     |         10 |          9 |         60 |
+     1.2.1.3.3 |  23.89    |  1.47     |  23.89    |  0.00     |  0.00     |  0.00     |         10 |          9 |         70 |
+     1.2.1.3.4 |  47.35    |  23.45    |  47.35    |  0.00     |  0.00     |  0.00     |         10 |          9 |         80 |
+     1.2.1.3.5 |  48.38    |  1.03     |  48.38    |  0.00     |  0.00     |  0.00     |         10 |          9 |         90 |
+     1.2.1.3.6 |  49.85    |  1.47     |  49.85    |  0.00     |  0.00     |  0.00     |         10 |          9 |        100 |
+     1.2.1.3.7 |  50.59    |  0.74     |  50.59    |  0.00     |  0.00     |  0.00     |         10 |          9 |        110 |
+     1.2.1.3.8 |  57.37    |  6.78     |  57.37    |  0.00     |  0.00     |  0.00     |         10 |          9 |        120 |
+     1.2.1.3.9 |  68.88    |  11.50    |  68.88    |  0.00     |  0.00     |  0.00     |         10 |          9 |        130 |
+    1.2.1.3.10 |  70.94    |  2.06     |  70.94    |  0.00     |  0.00     |  0.00     |         10 |          9 |        140 |
+    1.2.1.3.11 |  71.09    |  0.15     |  71.09    |  0.00     |  0.00     |  0.00     |         10 |          9 |        150 |
+    1.2.1.3.12 |  74.19    |  3.10     |  74.19    |  0.00     |  0.00     |  0.00     |         10 |          9 |        160 |
+    1.2.1.3.13 |  74.34    |  0.15     |  74.34    |  0.00     |  0.00     |  0.00     |         10 |          9 |        170 |
+    1.2.1.3.14 |  92.48    |  18.14    |  92.48    |  0.00     |  0.00     |  0.00     |         10 |          9 |        180 |
+    1.2.1.3.15 |  93.07    |  0.59     |  93.07    |  0.00     |  0.00     |  0.00     |         10 |          9 |        190 |
+    1.2.1.3.16 |  93.81    |  0.74     |  93.81    |  0.00     |  0.00     |  0.00     |         10 |          9 |        200 |
+     1.2.1.4.1 |  93.95    |  0.15     |  93.95    |  0.00     |  0.00     |  0.00     |         11 |          9 |        211 |
+     1.2.1.4.2 |  94.54    |  0.59     |  94.54    |  0.00     |  0.00     |  0.00     |         11 |          9 |        222 |
+     1.2.1.5.1 |  94.84    |  0.29     |  94.84    |  0.00     |  0.00     |  0.00     |         10 |          9 |        232 |
+     1.2.1.5.2 |  95.43    |  0.59     |  95.43    |  0.00     |  0.00     |  0.00     |         10 |          9 |        242 |
+     1.2.1.5.3 |  96.17    |  0.74     |  96.17    |  0.00     |  0.00     |  0.00     |         10 |          9 |        252 |
+     1.2.1.5.4 |  97.05    |  0.88     |  97.05    |  0.00     |  0.00     |  0.00     |         10 |          9 |        262 |
+     1.2.1.5.5 |  98.67    |  1.62     |  98.67    |  0.00     |  0.00     |  0.00     |         10 |          9 |        272 |
+     1.2.1.5.6 |  98.82    |  0.15     |  98.82    |  0.00     |  0.00     |  0.00     |         10 |          9 |        282 |
+     1.2.1.5.7 |  99.12    |  0.29     |  99.12    |  0.00     |  0.00     |  0.00     |         10 |          9 |        292 |
+     1.2.1.5.8 |  99.41    |  0.29     |  99.41    |  0.00     |  0.00     |  0.00     |         10 |          9 |        302 |
+     1.2.1.5.9 |  99.71    |  0.29     |  99.71    |  0.00     |  0.00     |  0.00     |         10 |          9 |        312 |
+    1.2.1.5.10 |  99.85    |  0.15     |  99.85    |  0.00     |  0.00     |  0.00     |         10 |          9 |        322 |
+    1.2.1.5.11 |  100.00   |  0.15     |  100.00   |  0.00     |  0.00     |  0.00     |         11 |          0 |        333 |
+  [end TVE_050] 
+
+INFO (TDA-001): Maximum Memory used during the run and Cumulative Time in hours:minutes:seconds:
+
+                  Total Memory =            6,007,632  bytes
+
+                      CPU Time =    0:00:00.00
+                  Elapsed Time =    0:00:00.05                    [end TDA_001]
+
+     Date Ended:  Thursday Jun 25 14:06:13 2026  IST
+
+INFO (TVE-002): Verilog write vectors has completed.   [end TVE_002] 
+INFO (TFW-119): Modus checked in a modus_atpg license.  [end TFW_119] 
+
+
+
+-------------------------------------------------------------------------------
+*                      Message Summary                                        *
+-------------------------------------------------------------------------------
+ Count  Number             First Instance of Message Text
+------- ------             ------------------------------
+
+  INFO Messages...
+      1 INFO (TFW-117): Modus checked out a modus_atpg license.   
+      1 INFO (TFW-119): Modus checked in a modus_atpg license.   
+      1 INFO (TVE-001): Verilog write vectors started.    
+      1 INFO (TVE-002): Verilog write vectors has completed.    
+      4 INFO (TVE-003): Verilog write vectors output file will be: /home/vlsi20/System_Verilog/Day21/Counter/test_scripts/testresults/verilog/cycleMap.FULLSCAN.up_down_counter_atpg.    
+      2 INFO (TVE-004): Reading test section 1.1. Test section type equals scan.    
+      2 INFO (TVE-005): Created 20 total cycles, of which 4 are test cycles, 16 are scan cycles, 0 are dynamic timed cycles and 0 are dynamic cycles that are not timed.    
+      2 INFO (TVE-008): Created 8 total measures, of which 0 are PO measures and 8 are SO (Scan Out) measures.   
+      1 INFO (TVE-050):         TEST SEQUENCE COVERAGE ESTIMATE REPORT  
+      3 INFO (TVE-103): There was no specified TEST offset for this clock 'pin clk'.  A default clock offset of 8.000000 ns will be used.    
+      1 INFO (TVE-967): Temporary output files are created in /tmp directory.  
+
+ For a detailed explanation of a message and a suggested user response execute 'msgHelp <message id>'.  For example: msgHelp TDA-009
+
+-------------------------------------------------------------------------------

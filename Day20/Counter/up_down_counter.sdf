@@ -1,0 +1,1033 @@
+(DELAYFILE
+  (SDFVERSION "3.0")
+  (DESIGN "up_down_counter")
+  (DATE "Wed Jun 24 14:36:28 2026")
+  (VENDOR "Cadence Design Systems, Inc.")
+  (PROGRAM "Innovus")
+  (VERSION "v21.15-s110_1 ((64bit) 09/23/2022 13:08 (Linux 3.10.0-693.el7.x86_64))")
+  (DIVIDER /)
+  (VOLTAGE 0.900000::0.900000)
+  (PROCESS "1.000000::1.000000")
+  (TEMPERATURE 125.000000::125.000000)
+  (TIMESCALE 1.0 ns)
+
+  (CELL
+    (CELLTYPE  "up_down_counter")
+    (INSTANCE)
+      (DELAY
+	(ABSOLUTE
+	(INTERCONNECT clk counter_up_down_reg\[7\]/CK  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT clk counter_up_down_reg\[6\]/CK  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT clk counter_up_down_reg\[5\]/CK  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT clk counter_up_down_reg\[4\]/CK  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT clk counter_up_down_reg\[3\]/CK  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT clk counter_up_down_reg\[0\]/CK  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT clk counter_up_down_reg\[2\]/CK  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT clk counter_up_down_reg\[1\]/CK  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT rst g4350/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT up_down g4286__2398/S0  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT up_down g4322__5107/C  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT up_down g4345/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT counter_up_down_reg\[7\]/Q g4291__5526/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT counter_up_down_reg\[7\]/Q g4292__1617/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT counter_up_down_reg\[7\]/Q g4348/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT counter_up_down_reg\[7\]/Q counter[7]  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT counter_up_down_reg\[6\]/Q g4288__5107/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT counter_up_down_reg\[6\]/Q g4321__6417/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT counter_up_down_reg\[6\]/Q g4318__5477/B  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT counter_up_down_reg\[6\]/Q fopt4370/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT counter_up_down_reg\[6\]/Q counter[6]  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT counter_up_down_reg\[5\]/Q g4297__6260/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT counter_up_down_reg\[5\]/Q g4321__6417/B  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT counter_up_down_reg\[5\]/Q g4318__5477/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT counter_up_down_reg\[5\]/Q g4328__5115/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT counter_up_down_reg\[5\]/Q g4349/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT counter_up_down_reg\[5\]/Q counter[5]  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT counter_up_down_reg\[4\]/Q g4293__8428/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT counter_up_down_reg\[4\]/Q g4341__2802/B  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT counter_up_down_reg\[4\]/Q g4327__5122/B  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT counter_up_down_reg\[4\]/Q g4329__8246/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT counter_up_down_reg\[4\]/Q g4328__5115/B  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT counter_up_down_reg\[4\]/Q g4330__4733/B  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT counter_up_down_reg\[4\]/Q g4351/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT counter_up_down_reg\[4\]/Q counter[4]  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT counter_up_down_reg\[3\]/Q g4315__2398/B  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT counter_up_down_reg\[3\]/Q g4323__6260/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT counter_up_down_reg\[3\]/Q g4342__5526/B  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT counter_up_down_reg\[3\]/Q g4329__8246/B  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT counter_up_down_reg\[3\]/Q g4333__7098/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT counter_up_down_reg\[3\]/Q g4330__4733/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT counter_up_down_reg\[3\]/Q g4332__9315/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT counter_up_down_reg\[3\]/Q g2/B  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT counter_up_down_reg\[3\]/Q g4375/AN  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT counter_up_down_reg\[3\]/Q counter[3]  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT counter_up_down_reg\[2\]/Q g4303__2802/A0  (0.001::0.001) (0.001::0.001))
+	(INTERCONNECT counter_up_down_reg\[2\]/Q g4306__5122/A  (0.001::0.001) (0.001::0.001))
+	(INTERCONNECT counter_up_down_reg\[2\]/Q g4321__6417/C  (0.001::0.001) (0.001::0.001))
+	(INTERCONNECT counter_up_down_reg\[2\]/Q g4318__5477/C  (0.001::0.001) (0.001::0.001))
+	(INTERCONNECT counter_up_down_reg\[2\]/Q g4315__2398/C  (0.001::0.001) (0.001::0.001))
+	(INTERCONNECT counter_up_down_reg\[2\]/Q g4323__6260/C  (0.001::0.001) (0.001::0.001))
+	(INTERCONNECT counter_up_down_reg\[2\]/Q g4343__6131/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT counter_up_down_reg\[2\]/Q g4336__7482/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT counter_up_down_reg\[2\]/Q g4332__9315/B  (0.001::0.001) (0.001::0.001))
+	(INTERCONNECT counter_up_down_reg\[2\]/Q g2/AN  (0.001::0.001) (0.001::0.001))
+	(INTERCONNECT counter_up_down_reg\[2\]/Q g4375/B  (0.001::0.001) (0.001::0.001))
+	(INTERCONNECT counter_up_down_reg\[2\]/Q counter[2]  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT fopt/Y g4322__5107/B  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT fopt/Y g4337__1617/B  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT fopt/Y counter[1]  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT counter_up_down_reg\[0\]/Q g4322__5107/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT counter_up_down_reg\[0\]/Q g4324__4319/C  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT counter_up_down_reg\[0\]/Q g4335__8428/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT counter_up_down_reg\[0\]/Q g4325__1705/C  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT counter_up_down_reg\[0\]/Q g4327__5122/A  (0.001::0.001) (0.001::0.001))
+	(INTERCONNECT counter_up_down_reg\[0\]/Q g4343__6131/B  (0.001::0.001) (0.001::0.001))
+	(INTERCONNECT counter_up_down_reg\[0\]/Q g4340__1881/B  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT counter_up_down_reg\[0\]/Q g4331__6161/A  (0.001::0.001) (0.001::0.001))
+	(INTERCONNECT counter_up_down_reg\[0\]/Q fopt2/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT counter_up_down_reg\[0\]/Q counter[0]  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT counter_up_down_reg\[1\]/Q g4324__4319/B  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT counter_up_down_reg\[1\]/Q g4325__1705/B  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT counter_up_down_reg\[1\]/Q g4333__7098/B  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT counter_up_down_reg\[1\]/Q g4340__1881/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT counter_up_down_reg\[1\]/Q g4336__7482/B  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT counter_up_down_reg\[1\]/Q g4331__6161/B  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT counter_up_down_reg\[1\]/Q fopt1/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4351/Y g4293__8428/B  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4330__4733/Y g4301__6161/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4336__7482/Y g4311__5115/C  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4328__5115/Y g4302__4733/B  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4329__8246/Y g4307__1666/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4327__5122/Y g4311__5115/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4337__1617/Y g4305__1881/A1  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4342__5526/Y g4311__5115/B  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4332__9315/Y g4300__6131/A0  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4332__9315/Y g4326/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4326/Y g4308__8246/B0  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4335__8428/Y g4305__1881/A0  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4323__6260/Y g4310__2883/B  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4322__5107/Y g4299__3680/B  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4345/Y g4305__1881/B0  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4345/Y g4315__2398/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4345/Y g4323__6260/B  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4345/Y g4324__4319/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4345/Y g4342__5526/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4345/Y g4341__2802/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4345/Y g4325__1705/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4315__2398/Y g4302__4733/C  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4318__5477/Y g4304__9945/AN  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4321__6417/Y g4301__6161/C  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4324__4319/Y g4312__7482/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4324__4319/Y g4319/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4343__6131/Y g4309__1705/A0  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4343__6131/Y g4316__7410/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4349/Y g4297__6260/B  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4349/Y g4316__7410/B  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4316__7410/Y g4314__7098/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4340__1881/Y g4310__2883/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4340__1881/Y g4307__1666/B  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4307__1666/Y g4304__9945/B  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4333__7098/Y g4309__1705/A1  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4333__7098/Y g4317__2346/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4341__2802/Y g4309__1705/A2  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4341__2802/Y g4317__2346/B  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4317__2346/Y g4314__7098/B  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4304__9945/Y g4292__1617/S0  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4320/Y g4312__7482/B  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4320/Y g4313__9315/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4313__9315/Y g4296__4319/B  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4331__6161/Y g4302__4733/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4331__6161/Y g4301__6161/B  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4301__6161/Y g4291__5526/S0  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4302__4733/Y g4298__6783/B  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4312__7482/Y g4303__2802/A1  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4311__5115/Y g4309__1705/B0  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4305__1881/Y g4299__3680/C  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4310__2883/Y g4296__4319/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4310__2883/Y g4300__6131/B0  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4300__6131/Y g4293__8428/S0  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4314__7098/Y g4298__6783/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4325__1705/Y g4306__5122/C  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4325__1705/Y g4308__8246/B1  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4325__1705/Y g4300__6131/A1  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4325__1705/Y g4320/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4308__8246/Y g4296__4319/C  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4319/Y g4299__3680/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4319/Y g4306__5122/B  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4319/Y g4308__8246/A1  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4306__5122/Y g4303__2802/B0  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4309__1705/Y g4297__6260/S0  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4303__2802/Y counter_up_down_reg\[2\]/D  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4348/Y g4291__5526/B  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4348/Y g4292__1617/B  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4292__1617/Y g4286__2398/B  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4299__3680/Y counter_up_down_reg\[1\]/D  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4298__6783/Y g4288__5107/S0  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4291__5526/Y g4286__2398/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4293__8428/Y counter_up_down_reg\[4\]/D  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4296__4319/Y counter_up_down_reg\[3\]/D  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4297__6260/Y counter_up_down_reg\[5\]/D  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4288__5107/Y counter_up_down_reg\[6\]/D  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4286__2398/Y counter_up_down_reg\[7\]/D  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4350/Y counter_up_down_reg\[7\]/RN  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4350/Y counter_up_down_reg\[6\]/RN  (0.001::0.001) (0.001::0.001))
+	(INTERCONNECT g4350/Y counter_up_down_reg\[5\]/RN  (0.001::0.001) (0.001::0.001))
+	(INTERCONNECT g4350/Y counter_up_down_reg\[4\]/RN  (0.001::0.001) (0.001::0.001))
+	(INTERCONNECT g4350/Y counter_up_down_reg\[3\]/RN  (0.001::0.001) (0.001::0.001))
+	(INTERCONNECT g4350/Y counter_up_down_reg\[0\]/RN  (0.001::0.001) (0.001::0.001))
+	(INTERCONNECT g4350/Y counter_up_down_reg\[2\]/RN  (0.001::0.001) (0.001::0.001))
+	(INTERCONNECT g4350/Y counter_up_down_reg\[1\]/RN  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT fopt1/Y g4335__8428/B  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT fopt1/Y fopt/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT fopt4370/Y g4288__5107/B  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT fopt2/Y counter_up_down_reg\[0\]/D  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT fopt2/Y g4337__1617/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g2/Y g4313__9315/B  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT g4375/Y g4308__8246/A0  (0.000::0.000) (0.000::0.000))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "DFFRHQX4")
+    (INSTANCE  counter_up_down_reg\[7\])
+      (DELAY
+	(ABSOLUTE
+	(IOPATH (posedge CK) Q  (0.363::0.363) (0.376::0.376))
+	(IOPATH RN Q  () (0.259::0.260))
+	)
+      )
+      (TIMINGCHECK
+	(RECREM (posedge RN) (COND D==1'b1 (posedge CK)) (::0.304) (::0.215))
+	(SETUPHOLD (posedge D) (COND RN==1'b1 (posedge CK)) (::0.133) (::-0.027))
+	(SETUPHOLD (negedge D) (COND RN==1'b1 (posedge CK)) (::0.037) (::0.151))
+	(WIDTH (posedge CK) (::0.362))
+	(WIDTH (negedge CK) (::0.323))
+	(WIDTH (negedge RN) (::0.355))
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "DFFRHQX4")
+    (INSTANCE  counter_up_down_reg\[6\])
+      (DELAY
+	(ABSOLUTE
+	(IOPATH (posedge CK) Q  (0.387::0.387) (0.394::0.394))
+	(IOPATH RN Q  () (0.282::0.282))
+	)
+      )
+      (TIMINGCHECK
+	(RECREM (posedge RN) (COND D==1'b1 (posedge CK)) (::0.304) (::0.215))
+	(SETUPHOLD (posedge D) (COND RN==1'b1 (posedge CK)) (::0.132) (::-0.029))
+	(SETUPHOLD (negedge D) (COND RN==1'b1 (posedge CK)) (::0.035) (::0.153))
+	(WIDTH (posedge CK) (::0.362))
+	(WIDTH (negedge CK) (::0.323))
+	(WIDTH (negedge RN) (::0.355))
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "DFFRHQX4")
+    (INSTANCE  counter_up_down_reg\[5\])
+      (DELAY
+	(ABSOLUTE
+	(IOPATH (posedge CK) Q  (0.389::0.389) (0.396::0.396))
+	(IOPATH RN Q  () (0.285::0.285))
+	)
+      )
+      (TIMINGCHECK
+	(RECREM (posedge RN) (COND D==1'b1 (posedge CK)) (::0.304) (::0.215))
+	(SETUPHOLD (posedge D) (COND RN==1'b1 (posedge CK)) (::0.137) (::-0.020))
+	(SETUPHOLD (negedge D) (COND RN==1'b1 (posedge CK)) (::0.035) (::0.152))
+	(WIDTH (posedge CK) (::0.362))
+	(WIDTH (negedge CK) (::0.323))
+	(WIDTH (negedge RN) (::0.355))
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "MXI2X1")
+    (INSTANCE  g4286__2398)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.106::0.106) (0.096::0.096))
+	(IOPATH B Y  (0.102::0.102) (0.084::0.084))
+	(IOPATH (posedge S0) Y  (0.113::0.113) (0.048::0.048))
+	(IOPATH (negedge S0) Y  (0.058::0.058) (0.114::0.114))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "DFFRHQX4")
+    (INSTANCE  counter_up_down_reg\[4\])
+      (DELAY
+	(ABSOLUTE
+	(IOPATH (posedge CK) Q  (0.389::0.389) (0.396::0.396))
+	(IOPATH RN Q  () (0.285::0.285))
+	)
+      )
+      (TIMINGCHECK
+	(RECREM (posedge RN) (COND D==1'b1 (posedge CK)) (::0.304) (::0.215))
+	(SETUPHOLD (posedge D) (COND RN==1'b1 (posedge CK)) (::0.132) (::-0.028))
+	(SETUPHOLD (negedge D) (COND RN==1'b1 (posedge CK)) (::0.035) (::0.153))
+	(WIDTH (posedge CK) (::0.362))
+	(WIDTH (negedge CK) (::0.323))
+	(WIDTH (negedge RN) (::0.355))
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "MXI2X1")
+    (INSTANCE  g4288__5107)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.092::0.092) (0.086::0.086))
+	(IOPATH B Y  (0.092::0.092) (0.072::0.072))
+	(IOPATH (posedge S0) Y  (0.137::0.137) (0.069::0.069))
+	(IOPATH (negedge S0) Y  (0.073::0.073) (0.133::0.133))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "DFFRHQX4")
+    (INSTANCE  counter_up_down_reg\[3\])
+      (DELAY
+	(ABSOLUTE
+	(IOPATH (posedge CK) Q  (0.398::0.398) (0.402::0.402))
+	(IOPATH RN Q  () (0.292::0.293))
+	)
+      )
+      (TIMINGCHECK
+	(RECREM (posedge RN) (COND D==1'b1 (posedge CK)) (::0.304) (::0.215))
+	(SETUPHOLD (posedge D) (COND RN==1'b1 (posedge CK)) (::0.131) (::-0.029))
+	(SETUPHOLD (negedge D) (COND RN==1'b1 (posedge CK)) (::0.063) (::0.125))
+	(WIDTH (posedge CK) (::0.362))
+	(WIDTH (negedge CK) (::0.323))
+	(WIDTH (negedge RN) (::0.355))
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "MXI2X1")
+    (INSTANCE  g4297__6260)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.093::0.093) (0.086::0.086))
+	(IOPATH B Y  (0.102::0.102) (0.085::0.085))
+	(IOPATH (posedge S0) Y  (0.142::0.142) (0.073::0.073))
+	(IOPATH (negedge S0) Y  (0.098::0.098) (0.165::0.165))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "NAND3XL")
+    (INSTANCE  g4296__4319)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.089::0.089) (0.135::0.135))
+	(IOPATH B Y  (0.079::0.079) (0.131::0.131))
+	(IOPATH C Y  (0.084::0.084) (0.134::0.134))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "MXI2X1")
+    (INSTANCE  g4293__8428)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.094::0.094) (0.087::0.087))
+	(IOPATH B Y  (0.096::0.096) (0.077::0.077))
+	(IOPATH (posedge S0) Y  (0.131::0.131) (0.064::0.064))
+	(IOPATH (negedge S0) Y  (0.075::0.075) (0.135::0.135))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "MXI2XL")
+    (INSTANCE  g4291__5526)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.122::0.122) (0.105::0.105))
+	(IOPATH B Y  (0.124::0.124) (0.099::0.099))
+	(IOPATH (posedge S0) Y  (0.174::0.174) (0.096::0.096))
+	(IOPATH (negedge S0) Y  (0.090::0.090) (0.148::0.148))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "NOR2X1")
+    (INSTANCE  g4298__6783)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.103::0.103) (0.066::0.066))
+	(IOPATH B Y  (0.099::0.099) (0.072::0.072))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "NAND3XL")
+    (INSTANCE  g4299__3680)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.087::0.087) (0.135::0.135))
+	(IOPATH B Y  (0.094::0.094) (0.131::0.131))
+	(IOPATH C Y  (0.085::0.085) (0.132::0.132))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "MXI2X1")
+    (INSTANCE  g4292__1617)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.091::0.091) (0.084::0.084))
+	(IOPATH B Y  (0.095::0.095) (0.076::0.076))
+	(IOPATH (posedge S0) Y  (0.131::0.131) (0.064::0.064))
+	(IOPATH (negedge S0) Y  (0.070::0.070) (0.129::0.129))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "OAI21XL")
+    (INSTANCE  g4303__2802)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A0 Y  (0.140::0.140) (0.119::0.119))
+	(IOPATH A1 Y  (0.132::0.132) (0.105::0.105))
+	(IOPATH B0 Y  (0.093::0.093) (0.105::0.106))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "AOI31X1")
+    (INSTANCE  g4309__1705)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A0 Y  (0.142::0.142) (0.170::0.170))
+	(IOPATH A1 Y  (0.135::0.135) (0.171::0.171))
+	(IOPATH A2 Y  (0.134::0.134) (0.168::0.168))
+	(IOPATH B0 Y  (0.120::0.120) (0.075::0.075))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "NAND3XL")
+    (INSTANCE  g4306__5122)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.075::0.075) (0.119::0.119))
+	(IOPATH B Y  (0.075::0.075) (0.114::0.114))
+	(IOPATH C Y  (0.087::0.087) (0.109::0.109))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "AOI22X1")
+    (INSTANCE  g4308__8246)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A0 Y  (0.110::0.110) (0.102::0.102))
+	(IOPATH A1 Y  (0.109::0.109) (0.092::0.092))
+	(IOPATH B0 Y  (0.087::0.087) (0.070::0.070))
+	(IOPATH B1 Y  (0.107::0.107) (0.072::0.072))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "NOR2X1")
+    (INSTANCE  g4314__7098)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.086::0.086) (0.046::0.046))
+	(IOPATH B Y  (0.085::0.085) (0.043::0.043))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "OA21X1")
+    (INSTANCE  g4300__6131)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A0 Y  (0.174::0.174) (0.197::0.197))
+	(IOPATH A1 Y  (0.164::0.164) (0.203::0.203))
+	(IOPATH B0 Y  (0.162::0.163) (0.132::0.132))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "OAI21XL")
+    (INSTANCE  g4305__1881)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A0 Y  (0.105::0.105) (0.090::0.090))
+	(IOPATH A1 Y  (0.097::0.097) (0.083::0.083))
+	(IOPATH B0 Y  (0.083::0.083) (0.106::0.106))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "NOR3X1")
+    (INSTANCE  g4311__5115)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.136::0.136) (0.055::0.055))
+	(IOPATH B Y  (0.133::0.133) (0.058::0.058))
+	(IOPATH C Y  (0.115::0.115) (0.048::0.048))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "NOR2XL")
+    (INSTANCE  g4312__7482)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.095::0.095) (0.067::0.067))
+	(IOPATH B Y  (0.079::0.079) (0.048::0.048))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "NOR3X1")
+    (INSTANCE  g4302__4733)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.133::0.133) (0.050::0.050))
+	(IOPATH B Y  (0.130::0.130) (0.052::0.052))
+	(IOPATH C Y  (0.134::0.134) (0.053::0.053))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "NOR3X1")
+    (INSTANCE  g4301__6161)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.149::0.149) (0.054::0.054))
+	(IOPATH B Y  (0.143::0.143) (0.054::0.054))
+	(IOPATH C Y  (0.130::0.130) (0.047::0.047))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "NAND2XL")
+    (INSTANCE  g4313__9315)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.055::0.055) (0.072::0.072))
+	(IOPATH B Y  (0.053::0.053) (0.076::0.076))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "NOR2BX2")
+    (INSTANCE  g4304__9945)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH AN Y  (0.159::0.159) (0.132::0.132))
+	(IOPATH B Y  (0.073::0.073) (0.038::0.038))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "NAND2X1")
+    (INSTANCE  g4310__2883)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.064::0.064) (0.087::0.087))
+	(IOPATH B Y  (0.067::0.067) (0.095::0.095))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "NAND2X1")
+    (INSTANCE  g4317__2346)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.060::0.060) (0.082::0.082))
+	(IOPATH B Y  (0.065::0.065) (0.086::0.086))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "NAND2X2")
+    (INSTANCE  g4307__1666)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.057::0.057) (0.077::0.077))
+	(IOPATH B Y  (0.052::0.052) (0.073::0.073))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "NAND2X1")
+    (INSTANCE  g4316__7410)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.058::0.058) (0.076::0.076))
+	(IOPATH B Y  (0.059::0.059) (0.074::0.074))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "CLKINVX1")
+    (INSTANCE  g4320)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.076::0.076) (0.051::0.051))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "CLKINVX1")
+    (INSTANCE  g4319)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.088::0.088) (0.090::0.090))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "NAND3X2")
+    (INSTANCE  g4321__6417)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.055::0.055) (0.090::0.090))
+	(IOPATH B Y  (0.053::0.053) (0.089::0.089))
+	(IOPATH C Y  (0.053::0.053) (0.086::0.086))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "NOR3X2")
+    (INSTANCE  g4318__5477)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.099::0.099) (0.048::0.048))
+	(IOPATH B Y  (0.091::0.091) (0.044::0.044))
+	(IOPATH C Y  (0.078::0.078) (0.039::0.039))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "NAND3XL")
+    (INSTANCE  g4315__2398)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.109::0.109) (0.152::0.152))
+	(IOPATH B Y  (0.078::0.078) (0.140::0.140))
+	(IOPATH C Y  (0.080::0.080) (0.138::0.138))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "NAND3XL")
+    (INSTANCE  g4322__5107)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.076::0.076) (0.123::0.123))
+	(IOPATH B Y  (0.064::0.064) (0.114::0.114))
+	(IOPATH C Y  (0.046::0.046) (0.100::0.100))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "NOR3X1")
+    (INSTANCE  g4323__6260)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.132::0.132) (0.062::0.062))
+	(IOPATH B Y  (0.143::0.143) (0.072::0.072))
+	(IOPATH C Y  (0.112::0.112) (0.056::0.056))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "NOR3X1")
+    (INSTANCE  g4324__4319)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.174::0.174) (0.089::0.089))
+	(IOPATH B Y  (0.154::0.154) (0.070::0.070))
+	(IOPATH C Y  (0.139::0.139) (0.067::0.067))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "DFFRHQX4")
+    (INSTANCE  counter_up_down_reg\[0\])
+      (DELAY
+	(ABSOLUTE
+	(IOPATH (posedge CK) Q  (0.413::0.413) (0.414::0.414))
+	(IOPATH RN Q  () (0.306::0.306))
+	)
+      )
+      (TIMINGCHECK
+	(RECREM (posedge RN) (COND D==1'b1 (posedge CK)) (::0.304) (::0.215))
+	(SETUPHOLD (posedge D) (COND RN==1'b1 (posedge CK)) (::0.130) (::-0.031))
+	(SETUPHOLD (negedge D) (COND RN==1'b1 (posedge CK)) (::0.035) (::0.153))
+	(WIDTH (posedge CK) (::0.362))
+	(WIDTH (negedge CK) (::0.323))
+	(WIDTH (negedge RN) (::0.355))
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "NOR2XL")
+    (INSTANCE  g4335__8428)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.090::0.090) (0.058::0.058))
+	(IOPATH B Y  (0.086::0.086) (0.050::0.050))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "INVXL")
+    (INSTANCE  g4326)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.086::0.086) (0.060::0.060))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "NAND2XL")
+    (INSTANCE  g4342__5526)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.100::0.100) (0.109::0.109))
+	(IOPATH B Y  (0.071::0.071) (0.095::0.095))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "NOR2XL")
+    (INSTANCE  g4337__1617)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.095::0.095) (0.057::0.057))
+	(IOPATH B Y  (0.083::0.083) (0.046::0.046))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "NOR2X1")
+    (INSTANCE  g4341__2802)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.143::0.143) (0.094::0.094))
+	(IOPATH B Y  (0.115::0.115) (0.068::0.068))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "NAND3X2")
+    (INSTANCE  g4325__1705)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.106::0.106) (0.152::0.152))
+	(IOPATH B Y  (0.078::0.078) (0.140::0.140))
+	(IOPATH C Y  (0.076::0.076) (0.133::0.133))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "NAND2XL")
+    (INSTANCE  g4327__5122)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.077::0.077) (0.095::0.095))
+	(IOPATH B Y  (0.068::0.068) (0.091::0.091))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "NOR2X1")
+    (INSTANCE  g4329__8246)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.112::0.112) (0.068::0.068))
+	(IOPATH B Y  (0.107::0.107) (0.066::0.066))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "NOR2X1")
+    (INSTANCE  g4333__7098)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.115::0.115) (0.071::0.071))
+	(IOPATH B Y  (0.111::0.111) (0.069::0.069))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "NOR2X1")
+    (INSTANCE  g4343__6131)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.116::0.116) (0.074::0.074))
+	(IOPATH B Y  (0.110::0.110) (0.069::0.069))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "NOR2X2")
+    (INSTANCE  g4340__1881)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.103::0.103) (0.066::0.066))
+	(IOPATH B Y  (0.097::0.097) (0.062::0.062))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "NAND2XL")
+    (INSTANCE  g4328__5115)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.071::0.071) (0.091::0.091))
+	(IOPATH B Y  (0.068::0.068) (0.092::0.092))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "NAND2XL")
+    (INSTANCE  g4336__7482)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.079::0.079) (0.097::0.097))
+	(IOPATH B Y  (0.073::0.073) (0.097::0.097))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "NAND2X1")
+    (INSTANCE  g4330__4733)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.059::0.059) (0.074::0.074))
+	(IOPATH B Y  (0.053::0.053) (0.072::0.072))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "NAND2X2")
+    (INSTANCE  g4331__6161)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.064::0.064) (0.077::0.077))
+	(IOPATH B Y  (0.057::0.057) (0.075::0.075))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "NAND2XL")
+    (INSTANCE  g4332__9315)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.086::0.086) (0.113::0.113))
+	(IOPATH B Y  (0.089::0.089) (0.119::0.119))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "INVXL")
+    (INSTANCE  g4349)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.097::0.097) (0.086::0.086))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "CLKINVX1")
+    (INSTANCE  g4345)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.136::0.136) (0.112::0.112))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "INVXL")
+    (INSTANCE  g4351)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.065::0.065) (0.059::0.059))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "CLKINVX1")
+    (INSTANCE  g4348)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.055::0.055) (0.052::0.052))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "INVXL")
+    (INSTANCE  g4350)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.594::0.594) (0.503::0.503))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "DFFRHQX4")
+    (INSTANCE  counter_up_down_reg\[2\])
+      (DELAY
+	(ABSOLUTE
+	(IOPATH (posedge CK) Q  (0.415::0.415) (0.416::0.416))
+	(IOPATH RN Q  () (0.308::0.309))
+	)
+      )
+      (TIMINGCHECK
+	(RECREM (posedge RN) (COND D==1'b1 (posedge CK)) (::0.304) (::0.215))
+	(SETUPHOLD (posedge D) (COND RN==1'b1 (posedge CK)) (::0.153) (::0.007))
+	(SETUPHOLD (negedge D) (COND RN==1'b1 (posedge CK)) (::0.048) (::0.139))
+	(WIDTH (posedge CK) (::0.362))
+	(WIDTH (negedge CK) (::0.323))
+	(WIDTH (negedge RN) (::0.355))
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "DFFRHQX4")
+    (INSTANCE  counter_up_down_reg\[1\])
+      (DELAY
+	(ABSOLUTE
+	(IOPATH (posedge CK) Q  (0.406::0.406) (0.408::0.408))
+	(IOPATH RN Q  () (0.299::0.300))
+	)
+      )
+      (TIMINGCHECK
+	(RECREM (posedge RN) (COND D==1'b1 (posedge CK)) (::0.304) (::0.215))
+	(SETUPHOLD (posedge D) (COND RN==1'b1 (posedge CK)) (::0.130) (::-0.032))
+	(SETUPHOLD (negedge D) (COND RN==1'b1 (posedge CK)) (::0.061) (::0.126))
+	(WIDTH (posedge CK) (::0.362))
+	(WIDTH (negedge CK) (::0.323))
+	(WIDTH (negedge RN) (::0.355))
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "CLKINVX1")
+    (INSTANCE  fopt)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.067::0.067) (0.058::0.058))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "INVXL")
+    (INSTANCE  fopt1)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.090::0.090) (0.082::0.082))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "INVX1")
+    (INSTANCE  fopt4370)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.049::0.049) (0.045::0.045))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "INVXL")
+    (INSTANCE  fopt2)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A Y  (0.092::0.092) (0.084::0.084))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "NOR2BXL")
+    (INSTANCE  g2)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH AN Y  (0.132::0.132) (0.101::0.101))
+	(IOPATH B Y  (0.085::0.085) (0.052::0.052))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "NOR2BXL")
+    (INSTANCE  g4375)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH AN Y  (0.154::0.154) (0.108::0.108))
+	(IOPATH B Y  (0.114::0.114) (0.069::0.069))
+	)
+      )
+  )
+)

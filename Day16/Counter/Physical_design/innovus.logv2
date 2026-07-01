@@ -1,0 +1,491 @@
+[06/24 09:22:23      0s] 
+[06/24 09:22:23      0s] Cadence Innovus(TM) Implementation System.
+[06/24 09:22:23      0s] Copyright 2021 Cadence Design Systems, Inc. All rights reserved worldwide.
+[06/24 09:22:23      0s] 
+[06/24 09:22:23      0s] Version:	v21.15-s110_1, built Fri Sep 23 13:08:12 PDT 2022
+[06/24 09:22:23      0s] Options:	
+[06/24 09:22:23      0s] Date:		Wed Jun 24 09:22:23 2026
+[06/24 09:22:23      0s] Host:		cadence (x86_64 w/Linux 4.18.0-425.3.1.el8.x86_64) (8cores*16cpus*Intel(R) Core(TM) i7-10875H CPU @ 2.30GHz 16384KB)
+[06/24 09:22:23      0s] OS:		Red Hat Enterprise Linux release 8.7 (Ootpa)
+[06/24 09:22:23      0s] 
+[06/24 09:22:23      0s] License:
+[06/24 09:22:23      0s] 		[09:22:23.095633] Configured Lic search path (21.01-s002): 5280@cadence
+
+[06/24 09:22:23      0s] 		invs	Innovus Implementation System	21.1	checkout succeeded
+[06/24 09:22:23      0s] 		8 CPU jobs allowed with the current license(s). Use setMultiCpuUsage to set your required CPU count.
+[06/24 09:22:40     15s] Reset Parastics called with the command setExtractRCMode -reset@(#)CDS: Innovus v21.15-s110_1 (64bit) 09/23/2022 13:08 (Linux 3.10.0-693.el7.x86_64)
+[06/24 09:22:43     18s] @(#)CDS: NanoRoute 21.15-s110_1 NR220912-2004/21_15-UB (database version 18.20.592) {superthreading v2.17}
+[06/24 09:22:43     18s] @(#)CDS: AAE 21.15-s039 (64bit) 09/23/2022 (Linux 3.10.0-693.el7.x86_64)
+[06/24 09:22:43     18s] @(#)CDS: CTE 21.15-s038_1 () Sep 20 2022 11:42:13 ( )
+[06/24 09:22:43     18s] @(#)CDS: SYNTECH 21.15-s012_1 () Sep  5 2022 10:25:51 ( )
+[06/24 09:22:43     18s] @(#)CDS: CPE v21.15-s076
+[06/24 09:22:43     18s] @(#)CDS: IQuantus/TQuantus 21.1.1-s867 (64bit) Sun Jun 26 22:12:54 PDT 2022 (Linux 3.10.0-693.el7.x86_64)
+[06/24 09:22:43     18s] @(#)CDS: OA 22.60-p076 Wed May 18 13:45:29 2022
+[06/24 09:22:43     18s] @(#)CDS: SGN 20.10-d001 (01-Jun-2020) (64 bit executable, Qt5.9.0)
+[06/24 09:22:43     18s] @(#)CDS: RCDB 11.15.0
+[06/24 09:22:43     18s] @(#)CDS: STYLUS 21.12-s013_1 (08/15/2022 08:25 PDT)
+[06/24 09:22:43     18s] @(#)CDS: SystemPlanner-21.15Rel-8720 (21.15) (2022-08-22 18:31:54+0800)
+[06/24 09:22:43     18s] Create and set the environment variable TMPDIR to /tmp/innovus_temp_203710_cadence_vlsi20_K8UIym.
+
+[06/24 09:22:43     18s] Change the soft stacksize limit to 0.2%RAM (63 mbytes). Set global soft_stack_size_limit to change the value.
+[06/24 09:22:45     21s] 
+[06/24 09:22:45     21s] **INFO:  MMMC transition support version v31-84 
+[06/24 09:22:45     21s] 
+[06/24 09:22:45     21s] <CMD> set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+[06/24 09:22:45     21s] <CMD> suppressMessage ENCEXT-2799
+[06/24 09:22:45     21s] <CMD> getVersion
+[06/24 09:22:45     21s] <CMD> getVersion
+[06/24 09:22:45     21s] <CMD> getVersion
+[06/24 09:22:46     21s] [INFO] Loading PVS 22.20 fill procedures
+[06/24 09:22:46     21s] <CMD> win
+[06/24 09:22:57     22s] <CMD> encMessage warning 0
+[06/24 09:22:57     22s] Suppress "**WARN ..." messages.
+[06/24 09:22:57     22s] <CMD> encMessage debug 0
+[06/24 09:22:57     22s] <CMD> is_common_ui_mode
+[06/24 09:22:57     22s] <CMD> restoreDesign /home/vlsi20/System_Verilog/Day16/Counter/Physical_design/counter_routing.enc.dat up_down_counter
+[06/24 09:22:57     22s] #% Begin load design ... (date=06/24 09:22:57, mem=970.6M)
+[06/24 09:22:57     22s] Set Default Input Pin Transition as 0.1 ps.
+[06/24 09:22:57     22s] Loading design 'up_down_counter' saved by 'Innovus' '21.15-s110_1' on 'Thu Jun 18 09:43:48 2026'.
+[06/24 09:22:57     23s] % Begin Load MMMC data ... (date=06/24 09:22:57, mem=974.7M)
+[06/24 09:22:57     23s] % End Load MMMC data ... (date=06/24 09:22:57, total cpu=0:00:00.0, real=0:00:00.0, peak res=975.4M, current mem=975.4M)
+[06/24 09:22:57     23s] 
+[06/24 09:22:57     23s] Loading LEF file /home/vlsi20/System_Verilog/Day16/Counter/Physical_design/counter_routing.enc.dat/libs/lef/gsclib090_translated.lef ...
+[06/24 09:22:57     23s] **WARN: (IMPLF-105):	The layer 'Oxide' specified in SAMENET spacing
+[06/24 09:22:57     23s] rule is neither a routing layer nor a cut layer. The rule is ignored.
+[06/24 09:22:57     23s] **WARN: (IMPLF-105):	The layer 'Poly' specified in SAMENET spacing
+[06/24 09:22:57     23s] rule is neither a routing layer nor a cut layer. The rule is ignored.
+[06/24 09:22:57     23s] Set DBUPerIGU to M2 pitch 580.
+[06/24 09:22:58     23s] **WARN: (IMPLF-200):	Pin 'A' in macro 'ANTENNA' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[06/24 09:22:58     23s] Type 'man IMPLF-200' for more detail.
+[06/24 09:22:58     23s] 
+##  Check design process and node:  
+##  Both design process and tech node are not set.
+
+[06/24 09:22:58     23s] Loading view definition file from /home/vlsi20/System_Verilog/Day16/Counter/Physical_design/counter_routing.enc.dat/viewDefinition.tcl
+[06/24 09:22:58     23s] Reading fast timing library '/home/install/FOUNDRY/digital/90nm/dig/lib/fast.lib' ...
+[06/24 09:22:58     23s] Read 479 cells in library 'fast' 
+[06/24 09:22:58     23s] Reading slow timing library '/home/install/FOUNDRY/digital/90nm/dig/lib/slow.lib' ...
+[06/24 09:22:59     24s] Read 479 cells in library 'slow' 
+[06/24 09:22:59     24s] Ending "PreSetAnalysisView" (total cpu=0:00:01.3, real=0:00:01.0, peak res=1053.1M, current mem=995.6M)
+[06/24 09:22:59     24s] *** End library_loading (cpu=0.02min, real=0.02min, mem=31.0M, fe_cpu=0.41min, fe_real=0.60min, fe_mem=1057.9M) ***
+[06/24 09:22:59     24s] % Begin Load netlist data ... (date=06/24 09:22:59, mem=995.7M)
+[06/24 09:22:59     24s] *** Begin netlist parsing (mem=1057.9M) ***
+[06/24 09:22:59     24s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3XL' is defined in LEF but not in the timing library.
+[06/24 09:22:59     24s] Type 'man IMPVL-159' for more detail.
+[06/24 09:22:59     24s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3XL' is defined in LEF but not in the timing library.
+[06/24 09:22:59     24s] Type 'man IMPVL-159' for more detail.
+[06/24 09:22:59     24s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3X1' is defined in LEF but not in the timing library.
+[06/24 09:22:59     24s] Type 'man IMPVL-159' for more detail.
+[06/24 09:22:59     24s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3X1' is defined in LEF but not in the timing library.
+[06/24 09:22:59     24s] Type 'man IMPVL-159' for more detail.
+[06/24 09:22:59     24s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+[06/24 09:22:59     24s] Type 'man IMPVL-159' for more detail.
+[06/24 09:22:59     24s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+[06/24 09:22:59     24s] Type 'man IMPVL-159' for more detail.
+[06/24 09:22:59     24s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+[06/24 09:22:59     24s] Type 'man IMPVL-159' for more detail.
+[06/24 09:22:59     24s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+[06/24 09:22:59     24s] Type 'man IMPVL-159' for more detail.
+[06/24 09:22:59     24s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+[06/24 09:22:59     24s] Type 'man IMPVL-159' for more detail.
+[06/24 09:22:59     24s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+[06/24 09:22:59     24s] Type 'man IMPVL-159' for more detail.
+[06/24 09:22:59     24s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+[06/24 09:22:59     24s] Type 'man IMPVL-159' for more detail.
+[06/24 09:22:59     24s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+[06/24 09:22:59     24s] Type 'man IMPVL-159' for more detail.
+[06/24 09:22:59     24s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3XL' is defined in LEF but not in the timing library.
+[06/24 09:22:59     24s] Type 'man IMPVL-159' for more detail.
+[06/24 09:22:59     24s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3XL' is defined in LEF but not in the timing library.
+[06/24 09:22:59     24s] Type 'man IMPVL-159' for more detail.
+[06/24 09:22:59     24s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3X1' is defined in LEF but not in the timing library.
+[06/24 09:22:59     24s] Type 'man IMPVL-159' for more detail.
+[06/24 09:22:59     24s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3X1' is defined in LEF but not in the timing library.
+[06/24 09:22:59     24s] Type 'man IMPVL-159' for more detail.
+[06/24 09:22:59     24s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR2XL' is defined in LEF but not in the timing library.
+[06/24 09:22:59     24s] Type 'man IMPVL-159' for more detail.
+[06/24 09:22:59     24s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR2XL' is defined in LEF but not in the timing library.
+[06/24 09:22:59     24s] Type 'man IMPVL-159' for more detail.
+[06/24 09:22:59     24s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR2X4' is defined in LEF but not in the timing library.
+[06/24 09:22:59     24s] Type 'man IMPVL-159' for more detail.
+[06/24 09:22:59     24s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR2X4' is defined in LEF but not in the timing library.
+[06/24 09:22:59     24s] Type 'man IMPVL-159' for more detail.
+[06/24 09:22:59     24s] **WARN: (EMS-27):	Message (IMPVL-159) has exceeded the current message display limit of 20.
+[06/24 09:22:59     24s] To increase the message display limit, refer to the product command reference manual.
+[06/24 09:22:59     24s] Created 479 new cells from 2 timing libraries.
+[06/24 09:22:59     24s] Reading netlist ...
+[06/24 09:22:59     24s] Backslashed names will retain backslash and a trailing blank character.
+[06/24 09:22:59     24s] Reading verilogBinary netlist '/home/vlsi20/System_Verilog/Day16/Counter/Physical_design/counter_routing.enc.dat/up_down_counter.v.bin'
+[06/24 09:22:59     24s] 
+[06/24 09:22:59     24s] *** Memory Usage v#1 (Current mem = 1063.906M, initial mem = 483.863M) ***
+[06/24 09:22:59     24s] *** End netlist parsing (cpu=0:00:00.0, real=0:00:00.0, mem=1063.9M) ***
+[06/24 09:22:59     24s] % End Load netlist data ... (date=06/24 09:22:59, total cpu=0:00:00.0, real=0:00:00.0, peak res=1009.7M, current mem=1009.7M)
+[06/24 09:22:59     24s] Top level cell is up_down_counter.
+[06/24 09:22:59     24s] Hooked 958 DB cells to tlib cells.
+[06/24 09:22:59     24s] Ending "BindLib:" (total cpu=0:00:00.1, real=0:00:00.0, peak res=1019.3M, current mem=1019.3M)
+[06/24 09:22:59     24s] Starting recursive module instantiation check.
+[06/24 09:22:59     24s] No recursion found.
+[06/24 09:22:59     24s] Building hierarchical netlist for Cell up_down_counter ...
+[06/24 09:22:59     24s] *** Netlist is unique.
+[06/24 09:22:59     24s] Setting Std. cell height to 5220 DBU (smallest netlist inst).
+[06/24 09:22:59     24s] ** info: there are 967 modules.
+[06/24 09:22:59     24s] ** info: there are 64 stdCell insts.
+[06/24 09:22:59     24s] 
+[06/24 09:22:59     24s] *** Memory Usage v#1 (Current mem = 1110.320M, initial mem = 483.863M) ***
+[06/24 09:22:59     24s] *info: set bottom ioPad orient R0
+[06/24 09:22:59     24s] **WARN: (IMPFP-3961):	The techSite 'pad' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[06/24 09:22:59     24s] Type 'man IMPFP-3961' for more detail.
+[06/24 09:22:59     24s] **WARN: (IMPFP-3961):	The techSite 'corner' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[06/24 09:22:59     24s] Type 'man IMPFP-3961' for more detail.
+[06/24 09:22:59     24s] Horizontal Layer M1 offset = 290 (derived)
+[06/24 09:22:59     24s] Vertical Layer M2 offset = 290 (derived)
+[06/24 09:22:59     24s] Start create_tracks
+[06/24 09:22:59     24s] Generated pitch 0.29 in Metal8 is different from 0.87 defined in technology file in unpreferred direction.
+[06/24 09:22:59     24s] Loading preference file /home/vlsi20/System_Verilog/Day16/Counter/Physical_design/counter_routing.enc.dat/gui.pref.tcl ...
+[06/24 09:22:59     24s] **WARN: (IMPOPT-3602):	The specified path group name reg2reg is not defined.
+[06/24 09:22:59     24s] Type 'man IMPOPT-3602' for more detail.
+[06/24 09:22:59     24s] Effort level <high> specified for reg2reg path_group
+[06/24 09:22:59     24s] #WARNING (NRIF-90) Option setNanoRouteMode -routeBottomRoutingLayer is obsolete. It will continue to work for the current release. To ensure compatibility with future releases, use option setDesignMode -bottomRoutingLayer instead.
+[06/24 09:22:59     24s] #WARNING (NRIF-91) Option setNanoRouteMode -routeTopRoutingLayer is obsolete. It will continue to work for the current release. To ensure compatibility with future releases, use option setDesignMode -topRoutingLayer instead.
+[06/24 09:22:59     24s] addRing command will ignore shorts while creating rings.
+[06/24 09:22:59     24s] addRing command will disallow rings to go over rows.
+[06/24 09:22:59     24s] addRing command will consider rows while creating rings.
+[06/24 09:22:59     24s] The ring targets are set to core/block ring wires.
+[06/24 09:22:59     24s] addStripe will allow jog to connect padcore ring and block ring.
+[06/24 09:22:59     24s] 
+[06/24 09:22:59     24s] Stripes will not extend to closest target.
+[06/24 09:22:59     24s] When breaking rings, the power planner will consider the existence of blocks.
+[06/24 09:22:59     24s] addStripe will break automatically at non-default domains when generating global stripes over the core area or default domain.
+[06/24 09:22:59     24s] The entire stripe set will break at the domain if one of the nets is not in the domain.
+[06/24 09:22:59     24s] Stripes will not be created over regions without power planning wires.
+[06/24 09:22:59     24s] Offset for stripe breaking is set to 0.
+[06/24 09:22:59     24s] Stripes will stop at the boundary of the specified area.
+[06/24 09:22:59     24s] The power planner will set stripe antenna targets to none (no trimming allowed).
+[06/24 09:22:59     24s] Change floorplan default-technical-site to 'gsclib090site'.
+[06/24 09:22:59     25s] Extraction setup Delayed 
+[06/24 09:22:59     25s] *Info: initialize multi-corner CTS.
+[06/24 09:23:00     25s] Ending "SetAnalysisView" (total cpu=0:00:00.0, real=0:00:01.0, peak res=1285.7M, current mem=1043.8M)
+[06/24 09:23:00     25s] Tech dependent Parameter, Build TLibAnalyzer for: cellAreaConsiderPadding
+[06/24 09:23:00     25s] 
+[06/24 09:23:00     25s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign Begin ...
+[06/24 09:23:00     25s] Summary for sequential cells identification: 
+[06/24 09:23:00     25s]   Identified SBFF number: 112
+[06/24 09:23:00     25s]   Identified MBFF number: 0
+[06/24 09:23:00     25s]   Identified SB Latch number: 0
+[06/24 09:23:00     25s]   Identified MB Latch number: 0
+[06/24 09:23:00     25s]   Not identified SBFF number: 8
+[06/24 09:23:00     25s]   Not identified MBFF number: 0
+[06/24 09:23:00     25s]   Not identified SB Latch number: 0
+[06/24 09:23:00     25s]   Not identified MB Latch number: 0
+[06/24 09:23:00     25s]   Number of sequential cells which are not FFs: 32
+[06/24 09:23:00     25s] Total number of combinational cells: 317
+[06/24 09:23:00     25s] Total number of sequential cells: 152
+[06/24 09:23:00     25s] Total number of tristate cells: 10
+[06/24 09:23:00     25s] Total number of level shifter cells: 0
+[06/24 09:23:00     25s] Total number of power gating cells: 0
+[06/24 09:23:00     25s] Total number of isolation cells: 0
+[06/24 09:23:00     25s] Total number of power switch cells: 0
+[06/24 09:23:00     25s] Total number of pulse generator cells: 0
+[06/24 09:23:00     25s] Total number of always on buffers: 0
+[06/24 09:23:00     25s] Total number of retention cells: 0
+[06/24 09:23:00     25s] List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+[06/24 09:23:00     25s] Total number of usable buffers: 16
+[06/24 09:23:00     25s] List of unusable buffers:
+[06/24 09:23:00     25s] Total number of unusable buffers: 0
+[06/24 09:23:00     25s] List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX3 CLKINVX4 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+[06/24 09:23:00     25s] Total number of usable inverters: 19
+[06/24 09:23:00     25s] List of unusable inverters:
+[06/24 09:23:00     25s] Total number of unusable inverters: 0
+[06/24 09:23:00     25s] List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+[06/24 09:23:00     25s] Total number of identified usable delay cells: 8
+[06/24 09:23:00     25s] List of identified unusable delay cells:
+[06/24 09:23:00     25s] Total number of identified unusable delay cells: 0
+[06/24 09:23:00     25s] 
+[06/24 09:23:00     25s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign End ...
+[06/24 09:23:00     25s] 
+[06/24 09:23:00     25s] TimeStamp Deleting Cell Server Begin ...
+[06/24 09:23:00     25s] 
+[06/24 09:23:00     25s] TimeStamp Deleting Cell Server End ...
+[06/24 09:23:00     25s] Ending "Cell type marking" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1294.3M, current mem=1294.3M)
+[06/24 09:23:00     25s] 
+[06/24 09:23:00     25s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign Begin ...
+[06/24 09:23:00     25s] Summary for sequential cells identification: 
+[06/24 09:23:00     25s]   Identified SBFF number: 112
+[06/24 09:23:00     25s]   Identified MBFF number: 0
+[06/24 09:23:00     25s]   Identified SB Latch number: 0
+[06/24 09:23:00     25s]   Identified MB Latch number: 0
+[06/24 09:23:00     25s]   Not identified SBFF number: 8
+[06/24 09:23:00     25s]   Not identified MBFF number: 0
+[06/24 09:23:00     25s]   Not identified SB Latch number: 0
+[06/24 09:23:00     25s]   Not identified MB Latch number: 0
+[06/24 09:23:00     25s]   Number of sequential cells which are not FFs: 32
+[06/24 09:23:00     25s] 
+[06/24 09:23:00     25s] Trim Metal Layers:
+[06/24 09:23:00     25s]  Visiting view : worst_case
+[06/24 09:23:00     25s]    : PowerDomain = none : Weighted F : unweighted  = 12.10 (1.000) with rcCorner = 0
+[06/24 09:23:00     25s]    : PowerDomain = none : Weighted F : unweighted  = 11.00 (1.000) with rcCorner = -1
+[06/24 09:23:00     25s]  Visiting view : best_case
+[06/24 09:23:00     25s]    : PowerDomain = none : Weighted F : unweighted  = 35.90 (1.000) with rcCorner = 0
+[06/24 09:23:00     25s]    : PowerDomain = none : Weighted F : unweighted  = 33.00 (1.000) with rcCorner = -1
+[06/24 09:23:00     25s] 
+[06/24 09:23:00     25s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign End ...
+[06/24 09:23:00     25s] 
+[06/24 09:23:00     25s] TimeStamp Deleting Cell Server Begin ...
+[06/24 09:23:00     25s] 
+[06/24 09:23:00     25s] TimeStamp Deleting Cell Server End ...
+[06/24 09:23:00     25s] Reading floorplan file - /home/vlsi20/System_Verilog/Day16/Counter/Physical_design/counter_routing.enc.dat/up_down_counter.fp.gz (mem = 1358.7M).
+[06/24 09:23:00     25s] % Begin Load floorplan data ... (date=06/24 09:23:00, mem=1295.8M)
+[06/24 09:23:00     25s] *info: reset 70 existing net BottomPreferredLayer and AvoidDetour
+[06/24 09:23:00     25s] Deleting old partition specification.
+[06/24 09:23:00     25s] Set FPlanBox to (0 0 85840 79460)
+[06/24 09:23:00     25s] **WARN: (IMPFP-3961):	The techSite 'pad' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[06/24 09:23:00     25s] Type 'man IMPFP-3961' for more detail.
+[06/24 09:23:00     25s] **WARN: (IMPFP-3961):	The techSite 'corner' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[06/24 09:23:00     25s] Type 'man IMPFP-3961' for more detail.
+[06/24 09:23:00     25s] Horizontal Layer M1 offset = 290 (derived)
+[06/24 09:23:00     25s] Vertical Layer M2 offset = 290 (derived)
+[06/24 09:23:00     25s] Start create_tracks
+[06/24 09:23:00     25s] Generated pitch 0.29 in Metal8 is different from 0.87 defined in technology file in unpreferred direction.
+[06/24 09:23:00     25s]  ... processed partition successfully.
+[06/24 09:23:00     25s] Reading binary special route file /home/vlsi20/System_Verilog/Day16/Counter/Physical_design/counter_routing.enc.dat/up_down_counter.fp.spr.gz (Created by Innovus v21.15-s110_1 on Thu Jun 18 09:43:47 2026, version: 1)
+[06/24 09:23:00     25s] Convert 0 swires and 0 svias from compressed groups
+[06/24 09:23:00     25s] 42 swires and 169 svias were compressed
+[06/24 09:23:00     25s] 42 swires and 149 svias were decompressed from small or sparse groups
+[06/24 09:23:00     25s] Ending "Read special route file" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1295.8M, current mem=1295.8M)
+[06/24 09:23:00     25s] Extracting standard cell pins and blockage ...... 
+[06/24 09:23:00     25s] Pin and blockage extraction finished
+[06/24 09:23:00     25s] % End Load floorplan data ... (date=06/24 09:23:00, total cpu=0:00:00.1, real=0:00:00.0, peak res=1298.6M, current mem=1298.5M)
+[06/24 09:23:00     25s] Reading congestion map file /home/vlsi20/System_Verilog/Day16/Counter/Physical_design/counter_routing.enc.dat/up_down_counter.route.congmap.gz ...
+[06/24 09:23:00     25s] % Begin Load SymbolTable ... (date=06/24 09:23:00, mem=1298.8M)
+[06/24 09:23:00     25s] routingBox: (0 0) (85840 79460)
+[06/24 09:23:00     25s] coreBox:    (16240 16240) (69600 63220)
+[06/24 09:23:00     25s] Un-suppress "**WARN ..." messages.
+[06/24 09:23:00     25s] % End Load SymbolTable ... (date=06/24 09:23:00, total cpu=0:00:00.0, real=0:00:00.0, peak res=1299.8M, current mem=1299.8M)
+[06/24 09:23:00     25s] Loading place ...
+[06/24 09:23:00     25s] % Begin Load placement data ... (date=06/24 09:23:00, mem=1299.8M)
+[06/24 09:23:00     25s] Reading placement file - /home/vlsi20/System_Verilog/Day16/Counter/Physical_design/counter_routing.enc.dat/up_down_counter.place.gz.
+[06/24 09:23:00     25s] ** Reading stdCellPlacement_binary (Created by Innovus v21.15-s110_1 on Thu Jun 18 09:43:47 2026, version# 2) ...
+[06/24 09:23:00     25s] Read Views for adaptive view pruning ...
+[06/24 09:23:00     25s] Read 0 views from Binary DB for adaptive view pruning
+[06/24 09:23:00     25s] *** Checked 2 GNC rules.
+[06/24 09:23:00     25s] *** applyConnectGlobalNets disabled.
+[06/24 09:23:00     25s] *** Completed restorePlace (cpu=0:00:00.0 real=0:00:00.0 mem=1362.7M) ***
+[06/24 09:23:00     25s] Total net length = 7.034e+02 (3.731e+02 3.303e+02) (ext = 3.273e+02)
+[06/24 09:23:00     25s] % End Load placement data ... (date=06/24 09:23:00, total cpu=0:00:00.0, real=0:00:00.0, peak res=1300.5M, current mem=1300.5M)
+[06/24 09:23:01     25s] Reading PG file /home/vlsi20/System_Verilog/Day16/Counter/Physical_design/counter_routing.enc.dat/up_down_counter.pg.gz, version#2, (Created by Innovus v21.15-s110_1 on       Thu Jun 18 09:43:47 2026)
+[06/24 09:23:01     25s] *** Completed restorePGFile (cpu=0:00:00.0 real=0:00:01.0 mem=1358.7M) ***
+[06/24 09:23:01     25s] % Begin Load routing data ... (date=06/24 09:23:01, mem=1300.8M)
+[06/24 09:23:01     25s] Reading routing file - /home/vlsi20/System_Verilog/Day16/Counter/Physical_design/counter_routing.enc.dat/up_down_counter.route.gz.
+[06/24 09:23:01     25s] Reading Innovus routing data (Created by Innovus v21.15-s110_1 on Thu Jun 18 09:43:47 2026 Format: 20.1) ...
+[06/24 09:23:01     25s] *** Total 70 nets are successfully restored.
+[06/24 09:23:01     25s] *** Completed restoreRoute (cpu=0:00:00.0 real=0:00:00.0 mem=1359.7M) ***
+[06/24 09:23:01     25s] % End Load routing data ... (date=06/24 09:23:01, total cpu=0:00:00.0, real=0:00:00.0, peak res=1302.1M, current mem=1301.4M)
+[06/24 09:23:01     25s] TAT_INFO: restoreCongMap REAL = 0 : CPU = 0 : MEM = 0.
+[06/24 09:23:01     25s] Reading property file /home/vlsi20/System_Verilog/Day16/Counter/Physical_design/counter_routing.enc.dat/up_down_counter.prop
+[06/24 09:23:01     25s] *** Completed restoreProperty (cpu=0:00:00.0 real=0:00:00.0 mem=1362.7M) ***
+[06/24 09:23:01     25s] Reading dirtyarea snapshot file /home/vlsi20/System_Verilog/Day16/Counter/Physical_design/counter_routing.enc.dat/up_down_counter.db.da.gz (Create by Innovus v21.15-s110_1 on Thu Jun 18 09:43:47 2026, version: 4).
+[06/24 09:23:02     25s] Set Default Input Pin Transition as 0.1 ps.
+[06/24 09:23:02     26s] eee: readRCCornerMetaData, file read unsuccessful: /home/vlsi20/System_Verilog/Day16/Counter/Physical_design/counter_routing.enc.dat/extraction/extractionMetaData.gz
+[06/24 09:23:02     26s] Extraction setup Started 
+[06/24 09:23:02     26s] 
+[06/24 09:23:02     26s] Trim Metal Layers:
+[06/24 09:23:02     26s] Initializing multi-corner RC extraction with 1 active RC Corners ...
+[06/24 09:23:02     26s] **WARN: (IMPEXT-6202):	In addition to the technology file, the capacitance table file is specified for all the RC corners. If the technology file  is already specified for all the RC corners, the capacitance table file is not required for preRoute and postRoute extraction. In a new session, the capacitance table files can be removed from the create_rc_corner command to enable the technology file to be used for preRoute and postRoute (effort level medium/high/signoff) extraction engines.
+[06/24 09:23:02     26s] Type 'man IMPEXT-6202' for more detail.
+[06/24 09:23:02     26s] Reading Capacitance Table File /home/vlsi20/System_Verilog/Day16/Counter/Physical_design/counter_routing.enc.dat/libs/mmmc/gpdk090.lef.extended.CapTbl ...
+[06/24 09:23:02     26s] Cap table was created using Encounter 05.20-s112_1.
+[06/24 09:23:02     26s] Process name: gpdk090_9l.
+[06/24 09:23:02     26s] Importing multi-corner RC tables ... 
+[06/24 09:23:02     26s] Summary of Active RC-Corners : 
+[06/24 09:23:02     26s]  
+[06/24 09:23:02     26s]  Analysis View: worst_case
+[06/24 09:23:02     26s]     RC-Corner Name        : rc_corner
+[06/24 09:23:02     26s]     RC-Corner Index       : 0
+[06/24 09:23:02     26s]     RC-Corner Temperature : 125 Celsius
+[06/24 09:23:02     26s]     RC-Corner Cap Table   : '/home/vlsi20/System_Verilog/Day16/Counter/Physical_design/counter_routing.enc.dat/libs/mmmc/gpdk090.lef.extended.CapTbl'
+[06/24 09:23:02     26s]     RC-Corner PreRoute Res Factor         : 1
+[06/24 09:23:02     26s]     RC-Corner PreRoute Cap Factor         : 1
+[06/24 09:23:02     26s]     RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+[06/24 09:23:02     26s]     RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+[06/24 09:23:02     26s]     RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+[06/24 09:23:02     26s]     RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+[06/24 09:23:02     26s]     RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+[06/24 09:23:02     26s]     RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+[06/24 09:23:02     26s]     RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel low)]
+[06/24 09:23:02     26s]     RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+[06/24 09:23:02     26s]     RC-Corner Technology file: '/home/vlsi20/System_Verilog/Day16/Counter/Physical_design/counter_routing.enc.dat/libs/mmmc/rc_corner/gpdk090_9l.tch'
+[06/24 09:23:02     26s]  
+[06/24 09:23:02     26s]  Analysis View: best_case
+[06/24 09:23:02     26s]     RC-Corner Name        : rc_corner
+[06/24 09:23:02     26s]     RC-Corner Index       : 0
+[06/24 09:23:02     26s]     RC-Corner Temperature : 125 Celsius
+[06/24 09:23:02     26s]     RC-Corner Cap Table   : '/home/vlsi20/System_Verilog/Day16/Counter/Physical_design/counter_routing.enc.dat/libs/mmmc/gpdk090.lef.extended.CapTbl'
+[06/24 09:23:02     26s]     RC-Corner PreRoute Res Factor         : 1
+[06/24 09:23:02     26s]     RC-Corner PreRoute Cap Factor         : 1
+[06/24 09:23:02     26s]     RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+[06/24 09:23:02     26s]     RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+[06/24 09:23:02     26s]     RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+[06/24 09:23:02     26s]     RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+[06/24 09:23:02     26s]     RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+[06/24 09:23:02     26s]     RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+[06/24 09:23:02     26s]     RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel low)]
+[06/24 09:23:02     26s]     RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+[06/24 09:23:02     26s]     RC-Corner Technology file: '/home/vlsi20/System_Verilog/Day16/Counter/Physical_design/counter_routing.enc.dat/libs/mmmc/rc_corner/gpdk090_9l.tch'
+[06/24 09:23:02     26s] 
+[06/24 09:23:02     26s] Trim Metal Layers:
+[06/24 09:23:02     26s] LayerId::1 widthSet size::4
+[06/24 09:23:02     26s] LayerId::2 widthSet size::4
+[06/24 09:23:02     26s] LayerId::3 widthSet size::4
+[06/24 09:23:02     26s] LayerId::4 widthSet size::4
+[06/24 09:23:02     26s] LayerId::5 widthSet size::4
+[06/24 09:23:02     26s] LayerId::6 widthSet size::4
+[06/24 09:23:02     26s] LayerId::7 widthSet size::4
+[06/24 09:23:02     26s] LayerId::8 widthSet size::4
+[06/24 09:23:02     26s] LayerId::9 widthSet size::3
+[06/24 09:23:02     26s] Updating RC grid for preRoute extraction ...
+[06/24 09:23:02     26s] eee: pegSigSF::1.070000
+[06/24 09:23:02     26s] Initializing multi-corner capacitance tables ... 
+[06/24 09:23:02     26s] Initializing multi-corner resistance tables ...
+[06/24 09:23:02     26s] eee: l::1 avDens::0.048089 usedTrk::17.311877 availTrk::360.000000 sigTrk::17.311877
+[06/24 09:23:02     26s] eee: l::2 avDens::0.047213 usedTrk::16.996552 availTrk::360.000000 sigTrk::16.996552
+[06/24 09:23:02     26s] eee: l::3 avDens::0.036080 usedTrk::12.988889 availTrk::360.000000 sigTrk::12.988889
+[06/24 09:23:02     26s] eee: l::4 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[06/24 09:23:02     26s] eee: l::5 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[06/24 09:23:02     26s] eee: l::6 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[06/24 09:23:02     26s] eee: l::7 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[06/24 09:23:02     26s] eee: l::8 avDens::0.292037 usedTrk::35.044445 availTrk::120.000000 sigTrk::35.044445
+[06/24 09:23:02     26s] eee: l::9 avDens::0.306098 usedTrk::36.731801 availTrk::120.000000 sigTrk::36.731801
+[06/24 09:23:02     26s] {RT rc_corner 0 9 9 {8 0} 1}
+[06/24 09:23:02     26s] eee: LAM: n=40 LLS=2-3 HLS=3-5 rDens=0.355409 uaWl=1.000000 uaWlH=0.000000 aWlH=0.000000 lMod=0 pMax=0.850000 pMod=82 wcR=0.700000 newSi=0.001600 wHLS=1.750000 siPrev=0 viaL=0.000000
+[06/24 09:23:02     26s] Start generating vias ..
+[06/24 09:23:02     26s] #create default rule from bind_ndr_rule rule=0x7f74738af450 0x7f745b7e0ff0
+[06/24 09:23:02     26s] ### import design signature (1): route=1 fixed_route=1 flt_obj=0 vio=1905142130 swire=1 shield_wire=1 net_attr=1 dirty_area=0 del_dirty_area=0 cell=0 placement=0 pin_access=1 inst_pattern=1
+[06/24 09:23:02     26s] #Skip building auto via since it is not turned on.
+[06/24 09:23:02     26s] Extracting standard cell pins and blockage ...... 
+[06/24 09:23:02     26s] Pin and blockage extraction finished
+[06/24 09:23:02     26s] Via generation completed.
+[06/24 09:23:02     26s] % Begin Load power constraints ... (date=06/24 09:23:02, mem=1317.7M)
+[06/24 09:23:02     26s] % End Load power constraints ... (date=06/24 09:23:02, total cpu=0:00:00.0, real=0:00:00.0, peak res=1317.8M, current mem=1317.8M)
+[06/24 09:23:02     26s] % Begin load AAE data ... (date=06/24 09:23:02, mem=1340.5M)
+[06/24 09:23:03     26s] AAE DB initialization (MEM=1419.22 CPU=0:00:00.0 REAL=0:00:00.0) 
+[06/24 09:23:03     26s] % End load AAE data ... (date=06/24 09:23:03, total cpu=0:00:00.6, real=0:00:01.0, peak res=1347.1M, current mem=1347.1M)
+[06/24 09:23:03     26s] Restoring CCOpt config...
+[06/24 09:23:03     26s] 
+[06/24 09:23:03     26s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign Begin ...
+[06/24 09:23:03     26s] Summary for sequential cells identification: 
+[06/24 09:23:03     26s]   Identified SBFF number: 112
+[06/24 09:23:03     26s]   Identified MBFF number: 0
+[06/24 09:23:03     26s]   Identified SB Latch number: 0
+[06/24 09:23:03     26s]   Identified MB Latch number: 0
+[06/24 09:23:03     26s]   Not identified SBFF number: 8
+[06/24 09:23:03     26s]   Not identified MBFF number: 0
+[06/24 09:23:03     26s]   Not identified SB Latch number: 0
+[06/24 09:23:03     26s]   Not identified MB Latch number: 0
+[06/24 09:23:03     26s]   Number of sequential cells which are not FFs: 32
+[06/24 09:23:03     26s]  Visiting view : worst_case
+[06/24 09:23:03     26s]    : PowerDomain = none : Weighted F : unweighted  = 12.10 (1.000) with rcCorner = 0
+[06/24 09:23:03     26s]    : PowerDomain = none : Weighted F : unweighted  = 11.00 (1.000) with rcCorner = -1
+[06/24 09:23:03     26s]  Visiting view : best_case
+[06/24 09:23:03     26s]    : PowerDomain = none : Weighted F : unweighted  = 36.00 (1.000) with rcCorner = 0
+[06/24 09:23:03     26s]    : PowerDomain = none : Weighted F : unweighted  = 33.00 (1.000) with rcCorner = -1
+[06/24 09:23:03     26s] 
+[06/24 09:23:03     26s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign End ...
+[06/24 09:23:03     26s]   Extracting original clock gating for clk...
+[06/24 09:23:03     26s]     clock_tree clk contains 8 sinks and 0 clock gates.
+[06/24 09:23:03     26s]   Extracting original clock gating for clk done.
+[06/24 09:23:03     26s]   The skew group clk/sdc was created. It contains 8 sinks and 1 sources.
+[06/24 09:23:03     26s] Restoring CCOpt config done.
+[06/24 09:23:03     26s] 
+[06/24 09:23:03     26s] TimeStamp Deleting Cell Server Begin ...
+[06/24 09:23:03     26s] 
+[06/24 09:23:03     26s] TimeStamp Deleting Cell Server End ...
+[06/24 09:23:03     26s] 
+[06/24 09:23:03     26s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign Begin ...
+[06/24 09:23:03     26s] Summary for sequential cells identification: 
+[06/24 09:23:03     26s]   Identified SBFF number: 112
+[06/24 09:23:03     26s]   Identified MBFF number: 0
+[06/24 09:23:03     26s]   Identified SB Latch number: 0
+[06/24 09:23:03     26s]   Identified MB Latch number: 0
+[06/24 09:23:03     26s]   Not identified SBFF number: 8
+[06/24 09:23:03     26s]   Not identified MBFF number: 0
+[06/24 09:23:03     26s]   Not identified SB Latch number: 0
+[06/24 09:23:03     26s]   Not identified MB Latch number: 0
+[06/24 09:23:03     26s]   Number of sequential cells which are not FFs: 32
+[06/24 09:23:03     26s] Total number of combinational cells: 317
+[06/24 09:23:03     26s] Total number of sequential cells: 152
+[06/24 09:23:03     26s] Total number of tristate cells: 10
+[06/24 09:23:03     26s] Total number of level shifter cells: 0
+[06/24 09:23:03     26s] Total number of power gating cells: 0
+[06/24 09:23:03     26s] Total number of isolation cells: 0
+[06/24 09:23:03     26s] Total number of power switch cells: 0
+[06/24 09:23:03     26s] Total number of pulse generator cells: 0
+[06/24 09:23:03     26s] Total number of always on buffers: 0
+[06/24 09:23:03     26s] Total number of retention cells: 0
+[06/24 09:23:03     26s] List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+[06/24 09:23:03     26s] Total number of usable buffers: 16
+[06/24 09:23:03     26s] List of unusable buffers:
+[06/24 09:23:03     26s] Total number of unusable buffers: 0
+[06/24 09:23:03     26s] List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX3 CLKINVX4 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+[06/24 09:23:03     26s] Total number of usable inverters: 19
+[06/24 09:23:03     26s] List of unusable inverters:
+[06/24 09:23:03     26s] Total number of unusable inverters: 0
+[06/24 09:23:03     26s] List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+[06/24 09:23:03     26s] Total number of identified usable delay cells: 8
+[06/24 09:23:03     26s] List of identified unusable delay cells:
+[06/24 09:23:03     26s] Total number of identified unusable delay cells: 0
+[06/24 09:23:03     26s] 
+[06/24 09:23:03     26s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign End ...
+[06/24 09:23:03     26s] 
+[06/24 09:23:03     26s] TimeStamp Deleting Cell Server Begin ...
+[06/24 09:23:03     26s] 
+[06/24 09:23:03     26s] TimeStamp Deleting Cell Server End ...
+[06/24 09:23:03     26s] **WARN: (IMPCTE-107):	The following globals have been obsoleted since version . They will be removed in the next release. 
+[06/24 09:23:03     26s] timing_enable_separate_device_slew_effect_sensitivities
+[06/24 09:23:03     26s] #% End load design ... (date=06/24 09:23:03, total cpu=0:00:04.6, real=0:00:06.0, peak res=1371.0M, current mem=1352.0M)
+[06/24 09:23:03     26s] 
+[06/24 09:23:03     26s] *** Summary of all messages that are not suppressed in this session:
+[06/24 09:23:03     26s] Severity  ID               Count  Summary                                  
+[06/24 09:23:03     26s] WARNING   IMPLF-200            1  Pin '%s' in macro '%s' has no ANTENNAGAT...
+[06/24 09:23:03     26s] WARNING   IMPLF-105            2  The layer '%s' specified in SAMENET spac...
+[06/24 09:23:03     26s] WARNING   IMPFP-3961           4  The techSite '%s' has no related standar...
+[06/24 09:23:03     26s] WARNING   IMPEXT-6202          1  In addition to the technology file, the ...
+[06/24 09:23:03     26s] WARNING   IMPVL-159          958  Pin '%s' of cell '%s' is defined in LEF ...
+[06/24 09:23:03     26s] WARNING   IMPOPT-3602          1  The specified path group name %s is not ...
+[06/24 09:23:03     26s] WARNING   IMPCTE-107           1  The following globals have been obsolete...
+[06/24 09:23:03     27s] *** Message Summary: 968 warning(s), 0 error(s)
+[06/24 09:23:03     27s] 
+[06/24 09:23:03     27s] <CMD> setDrawView fplan
+[06/24 09:23:03     27s] <CMD> encMessage warning 1
+[06/24 09:23:03     27s] <CMD> encMessage debug 0
+[06/24 09:23:06     27s] <CMD> fit
+[06/24 09:23:13     27s] <CMD> setDrawView place
+[06/24 09:23:15     27s] <CMD> zoomBox 1.99450 12.12150 35.73850 28.60400
+[06/24 09:23:15     27s] <CMD> zoomBox -3.88300 8.84000 42.82200 31.65350
+[06/24 09:23:16     27s] <CMD> zoomBox -7.62100 6.75350 47.32650 33.59300
+[06/24 09:23:17     28s] <CMD> zoomBox -12.01800 4.29850 52.62600 35.87450
+[06/24 09:23:22     28s] <CMD> zoomBox -17.19100 1.41000 58.86100 38.55850
+[06/24 09:23:22     28s] <CMD> zoomBox -23.27800 -1.98800 66.19650 41.71650
+[06/24 09:34:38     64s] <CMD> saveNetlist physical_netlist.v
+[06/24 09:34:38     64s] Writing Netlist "physical_netlist.v" ...
+[06/24 09:37:18     73s] 
+--------------------------------------------------------------------------------
+Exiting Innovus on Wed Jun 24 09:37:18 2026
+  Total CPU time:     0:01:15
+  Total real time:    0:14:56
+  Peak memory (main): 1470.43MB
+
+[06/24 09:37:18     73s] 
+[06/24 09:37:18     73s] *** Memory Usage v#1 (Current mem = 1642.008M, initial mem = 483.863M) ***
+[06/24 09:37:18     73s] 
+[06/24 09:37:18     73s] *** Summary of all messages that are not suppressed in this session:
+[06/24 09:37:18     73s] Severity  ID               Count  Summary                                  
+[06/24 09:37:18     73s] WARNING   IMPLF-200            1  Pin '%s' in macro '%s' has no ANTENNAGAT...
+[06/24 09:37:18     73s] WARNING   IMPLF-105            2  The layer '%s' specified in SAMENET spac...
+[06/24 09:37:18     73s] WARNING   IMPFP-3961           4  The techSite '%s' has no related standar...
+[06/24 09:37:18     73s] WARNING   IMPEXT-6202          1  In addition to the technology file, the ...
+[06/24 09:37:18     73s] WARNING   IMPVL-159          958  Pin '%s' of cell '%s' is defined in LEF ...
+[06/24 09:37:18     73s] WARNING   IMPOPT-3602          1  The specified path group name %s is not ...
+[06/24 09:37:18     73s] WARNING   IMPCTE-107           1  The following globals have been obsolete...
+[06/24 09:37:18     73s] *** Message Summary: 968 warning(s), 0 error(s)
+[06/24 09:37:18     73s] 
+[06/24 09:37:18     73s] --- Ending "Innovus" (totcpu=0:01:14, real=0:14:55, mem=1642.0M) ---

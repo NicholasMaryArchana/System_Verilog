@@ -1,0 +1,1760 @@
+
+Cadence Tempus(TM) Timing Solution.
+Copyright 2024 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+Version:	v23.13-s084_1, built Fri Nov 22 17:27:06 PST 2024
+Options:	
+Date:		Tue Jun 23 10:31:48 2026
+Host:		cadence (x86_64 w/Linux 4.18.0-425.3.1.el8.x86_64) (8cores*16cpus*Intel(R) Core(TM) i7-10875H CPU @ 2.30GHz 16384KB)
+OS:		Red Hat Enterprise Linux 8.7 (Ootpa)
+
+License:
+		[10:31:48.094089] Configured Lic search path (23.02-s006): 5280@cadence
+
+		tpsxl	Tempus Timing Signoff Solution XL	23.1	checkout succeeded
+		16 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+**ERROR: (IMPOAX-8053):	Could not open shared library libtempusoax22.so : liboaPrivateCDS.so: cannot open shared object file: No such file or directory.
+**ERROR: (IMPOAX-8053):	Could not open shared library libcdsSkillPcell.so : /home/install/SSV231/tools.lnx86/ssv/bin/64bit/../../../lib/64bit/libcdsSkillPcell.so: undefined symbol: _ZTIN12OpenAccess_413oaFSComponentE.
+**ERROR: (IMPOAX-8033):	OpenAccess features will be disabled in this session.
+Change the soft stacksize limit to 0.2%RAM (63 mbytes). Set global soft_stack_size_limit to change the value.
+environment variable TMPDIR is '/tmp/ssv_tmpdir_67376_2ad7ae8f-f0b6-4cca-857d-42f85a267afb_kuzzNm'.
+<CMD> ::stop_gui -keepDgui
+Has not load the powerDB, will keep enalbed
+Has not load the powerDB, will keep enalbed
+<CMD> read_design -physical_data booth_multiplier_routing.enc.dat/ booth_multiplier
+# Tempus Timing Solution 23.13-s084_1
+# read_design
+#  -physical_data 1
+#  dir booth_multiplier_routing.enc.dat/ booth_multiplier
+Set Default Input Pin Transition as 0.1 ps.
+**WARN: (IMPSYC-141):	You have set -timerMode to 1 so the setting in the config file will be ignored.
+Loading design 'booth_multiplier' saved by 'Innovus' '21.15-s110_1' on 'Tue Jun 23 10:30:30 2026'.
+**ERROR: (IMPOAX-820):	The OpenAccess (OA) features are disabled in the current session of Tempus Timing Solution because the oax shared library could not be loaded properly. This could be because your installation was not properly configured. To enable OA features, exit the current session and re-launch Tempus Timing Solution either after fixing your installation by running the Configure Installation phase, or after setting the OA_HOME variable to point to a proper OA installation. Check the "OpenAccess Installation and Configuration Guide" manual for more information.
+
+**ERROR: (IMPOAX-850):	oaxCreateCdsLibArray command cannot be run as OpenAccess features are disabled in this session.
+#% Begin Load MMMC data ... (date=06/23 10:34:30, mem=1752.7M)
+**WARN: (UI-638):	The option '-cap_table' to the command 'create_rc_corner' is ignored since it is related to the RC extraction mode which Tempus does not support. Tempus only supports the signoff QRC extraction.
+Number of views requested 1 are allowed with the current licenses... continuing with set_analysis_view.
+#% End Load MMMC data ... (date=06/23 10:34:30, total cpu=0:00:00.0, real=0:00:00.0, peak res=1753.0M, current mem=1753.0M)
+rc_corner
+
+Loading LEF file /home/vlsi20/System_Verilog/Day19/Booth/booth_multiplier_routing.enc.dat/libs/lef/gsclib090_translated.lef ...
+**WARN: (IMPLF-105):	The layer 'Oxide' specified in SAMENET spacing
+rule is neither a routing layer nor a cut layer. The rule is ignored.
+**WARN: (IMPLF-105):	The layer 'Poly' specified in SAMENET spacing
+rule is neither a routing layer nor a cut layer. The rule is ignored.
+Set DBUPerIGU to M2 pitch 580.
+**WARN: (IMPLF-200):	Pin 'A' in macro 'ANTENNA' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+
+##  Check design process and node:  
+##  Both design process and tech node are not set.
+
+Loading view definition file from /home/vlsi20/System_Verilog/Day19/Booth/booth_multiplier_routing.enc.dat/viewDefinition.tcl
+Reading slow timing library '/home/install/FOUNDRY/digital/90nm/dig/lib/slow.lib' ...
+Read 479 cells in library 'slow' 
+Reading fast timing library '/home/install/FOUNDRY/digital/90nm/dig/lib/fast.lib' ...
+Read 479 cells in library 'fast' 
+*** End library_loading (cpu=0.02min, real=0.02min, mem=75.0M, fe_cpu=0.40min, fe_real=2.72min, fe_mem=1877.4M) ***
+#% Begin Load netlist data ... (date=06/23 10:34:31, mem=1819.9M)
+*** Begin netlist parsing (mem=1877.4M) ***
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR2XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR2XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR2X4' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR2X4' is defined in LEF but not in the timing library.
+**WARN: (EMS-62):	Message <IMPVL-159> has exceeded the default message display limit of 20.
+To avoid this warning, increase the display limit per unique message by
+using the set_message -limit <number> command.
+The message limit can be removed by using the set_message -no_limit command.
+Note that setting a very large number using the set_message -limit command
+or removing the message limit using the set_message -no_limit command can
+significantly increase the log file size.
+To suppress a message, use the set_message -suppress command.
+Reading verilogBinary netlist '/home/vlsi20/System_Verilog/Day19/Booth/booth_multiplier_routing.enc.dat/booth_multiplier.v.bin'
+
+*** Memory Usage v#3 (Current mem = 2141.438M, initial mem = 843.133M) ***
+*** End netlist parsing (cpu=0:00:00.0, real=0:00:00.0, mem=2141.4M) ***
+#% End Load netlist data ... (date=06/23 10:34:32, total cpu=0:00:00.4, real=0:00:01.0, peak res=1941.3M, current mem=1929.0M)
+Top level cell is booth_multiplier.
+Has not load the powerDB, will keep enalbed
+Has not load the powerDB, will keep enalbed
+Building hierarchical netlist for Cell booth_multiplier ...
+***** UseNewTieNetMode *****.
+*** Netlist is unique.
+** info: there are 967 modules.
+** info: there are 142 stdCell insts.
+** info: there are 142 stdCell insts with at least one signal pin.
+
+*** Memory Usage v#3 (Current mem = 2566.484M, initial mem = 843.133M) ***
+*info: set bottom ioPad orient R0
+**WARN: (IMPFP-3961):	The techSite 'pad' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+**WARN: (IMPFP-3961):	The techSite 'corner' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Horizontal Layer M1 offset = 290 (derived)
+Vertical Layer M2 offset = 290 (derived)
+Start create_tracks
+Generated pitch 0.29 in Metal8 is different from 0.87 defined in technology file in unpreferred direction.
+Set Default Input Pin Transition as 0.1 ps.
+Has not load the powerDB, will keep enalbed
+Has not load the powerDB, will keep enalbed
+Has not load the powerDB, will keep enalbed
+Has not load the powerDB, will keep enalbed
+Has not load the powerDB, will keep enalbed
+Has not load the powerDB, will keep enalbed
+Loading preference file /home/vlsi20/System_Verilog/Day19/Booth/booth_multiplier_routing.enc.dat/gui.pref.tcl ...
+**WARN: (UI-156):	preference name 'MinFPModuleSize' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'MinFlightLineWidth' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'MaxFlightLineNetTerms' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'LevelFlight' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'DirectionSink' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'DirectionSource' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'ShowNumberBlockConnection' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'StrecthRestriction' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'StretchRectilinear' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'MoveRestriction' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'DisplayRelFPlan' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'LegalizeMacro' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'DisplayFPlanFlightLine' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'DisplayPinName' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'ExclusiveFlight' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'ShowToUnplace' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'FlightLineInMove' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'ShowConnectionInOutNumber' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'ConnectionColorType' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'OnlyBundleNetFlight' is not supported in Tempus Timing Solution.
+**WARN: (EMS-27):	Message (UI-156) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+**WARN: (IMPEXT-7000):	The option '-engine preRoute' for setExtractRCMode is ignored because only Quantus QRC extraction mode, that is, '-engine postRoute -effortLevel signoff' is supported in Tempus Timing Solution. To avoid this message, remove this option from your scripts.
+Has not load the powerDB, will keep enalbed
+Has not load the powerDB, will keep enalbed
+#WARNING (NRIF-90) Option setNanoRouteMode -route_bottom_routing_layer is obsolete. It will continue to work for the current release. To ensure compatibility with future releases, use option setDesignMode -bottomRoutingLayer instead.
+#WARNING (NRIF-91) Option setNanoRouteMode -route_top_routing_layer is obsolete. It will continue to work for the current release. To ensure compatibility with future releases, use option setDesignMode -topRoutingLayer instead.
+addRing command will ignore shorts while creating rings.
+addRing command will disallow rings to go over rows.
+addRing command will consider rows while creating rings.
+The ring targets are set to core/block ring wires.
+addStripe will allow jog to connect padcore ring and block ring.
+
+Stripes will not extend to closest target.
+When breaking rings, the power planner will consider the existence of blocks.
+addStripe will break automatically at non-default domains when generating global stripes over the core area or default domain.
+The entire stripe set will break at the domain if one of the nets is not in the domain.
+Stripes will not be created over regions without power planning wires.
+Offset for stripe breaking is set to 0.
+Stripes will stop at the boundary of the specified area.
+The power planner will set stripe antenna targets to none (no trimming allowed).
+Change floorplan default-technical-site to 'gsclib090site'.
+/home/vlsi20/System_Verilog/Day19/Booth/booth_multiplier_routing.enc.dat/mmmc/modes/sdc/sdc.sdc
+Total number of combinational cells: 317
+Total number of sequential cells: 152
+Total number of tristate cells: 10
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+Total number of physical cells: 0
+List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+Total number of usable buffers: 16
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX3 CLKINVX4 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+Total number of usable inverters: 19
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+Total number of identified usable delay cells: 8
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+Reading floorplan file - /home/vlsi20/System_Verilog/Day19/Booth/booth_multiplier_routing.enc.dat/booth_multiplier.fp.gz (mem = 2809.7M).
+#% Begin Load floorplan data ... (date=06/23 10:34:33, mem=2500.6M)
+*info: reset 156 existing net BottomPreferredLayer and AvoidDetour
+Deleting old partition specification.
+Set FPlanBox to (0 0 107880 105560)
+**WARN: (IMPFP-3961):	The techSite 'pad' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+**WARN: (IMPFP-3961):	The techSite 'corner' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+ ... processed partition successfully.
+Reading binary special route file /home/vlsi20/System_Verilog/Day19/Booth/booth_multiplier_routing.enc.dat/booth_multiplier.fp.spr.gz (Created by Innovus v21.15-s110_1 on Tue Jun 23 10:30:29 2026, version: 1)
+Ending "Read special route file" (total cpu=0:00:00.0, real=0:00:00.0, peak res=2500.6M, current mem=2500.6M)
+Extracting standard cell pins and blockage ...... 
+Pin and blockage extraction finished
+#% End Load floorplan data ... (date=06/23 10:34:33, total cpu=0:00:00.1, real=0:00:00.0, peak res=2514.9M, current mem=2514.9M)
+#% Begin Load SymbolTable ... (date=06/23 10:34:33, mem=2514.9M)
+#% End Load SymbolTable ... (date=06/23 10:34:33, total cpu=0:00:00.0, real=0:00:00.0, peak res=2514.9M, current mem=2514.9M)
+Loading place ...
+#% Begin Load placement data ... (date=06/23 10:34:33, mem=2514.9M)
+Reading placement file - /home/vlsi20/System_Verilog/Day19/Booth/booth_multiplier_routing.enc.dat/booth_multiplier.place.gz.
+** Reading stdCellPlacement_binary (Created by Innovus v21.15-s110_1 on Tue Jun 23 10:30:30 2026, version# 2) ...
+Read Views for adaptive view pruning ...
+Read 0 views from Binary DB for adaptive view pruning
+*** applyConnectGlobalNets disabled.
+*** Completed restorePlace (cpu=0:00:00.0 real=0:00:00.0 mem=2826.8M) ***
+Has not load the powerDB, will keep enalbed
+Has not load the powerDB, will keep enalbed
+Total net length = 1.488e+03 (7.781e+02 7.095e+02) (ext = 4.645e+02)
+#% End Load placement data ... (date=06/23 10:34:33, total cpu=0:00:00.0, real=0:00:00.0, peak res=2516.3M, current mem=2516.3M)
+Reading PG file /home/vlsi20/System_Verilog/Day19/Booth/booth_multiplier_routing.enc.dat/booth_multiplier.pg.gz, version#2, (Created by Innovus v21.15-s110_1 on       Tue Jun 23 10:30:30 2026)
+*** Completed restorePGFile (cpu=0:00:00.0 real=0:00:00.0 mem=2842.8M) ***
+#% Begin Load routing data ... (date=06/23 10:34:33, mem=2516.7M)
+Reading routing file - /home/vlsi20/System_Verilog/Day19/Booth/booth_multiplier_routing.enc.dat/booth_multiplier.route.gz.
+Reading Innovus routing data (Created by Innovus v21.15-s110_1 on Tue Jun 23 10:30:30 2026 Format: 20.1) ...
+*** Total 155 nets are successfully restored.
+*** Completed restoreRoute (cpu=0:00:00.0 real=0:00:00.0 mem=2842.8M) ***
+Has not load the powerDB, will keep enalbed
+Has not load the powerDB, will keep enalbed
+#% End Load routing data ... (date=06/23 10:34:33, total cpu=0:00:00.0, real=0:00:00.0, peak res=2519.7M, current mem=2519.1M)
+Reading property file /home/vlsi20/System_Verilog/Day19/Booth/booth_multiplier_routing.enc.dat/booth_multiplier.prop
+*** Completed restoreProperty (cpu=0:00:00.0 real=0:00:00.0 mem=2842.8M) ***
+Set Default Input Pin Transition as 0.1 ps.
+Extraction setup Started for TopCell booth_multiplier 
+Summary of Active RC-Corners : 
+ 
+ Analysis View: worst_case
+    RC-Corner Name        : rc_corner
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 125 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PostRoute Res Factor        : 1
+    RC-Corner PostRoute Cap Factor        : 1
+    RC-Corner PostRoute XCap Factor       : 1
+    RC-Corner Technology file: '/home/vlsi20/System_Verilog/Day19/Booth/booth_multiplier_routing.enc.dat/libs/mmmc/rc_corner/gpdk090_9l.tch'
+ 
+ Analysis View: best_case
+    RC-Corner Name        : rc_corner
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 125 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PostRoute Res Factor        : 1
+    RC-Corner PostRoute Cap Factor        : 1
+    RC-Corner PostRoute XCap Factor       : 1
+    RC-Corner Technology file: '/home/vlsi20/System_Verilog/Day19/Booth/booth_multiplier_routing.enc.dat/libs/mmmc/rc_corner/gpdk090_9l.tch'
+Initializing multi-corner resistance tables ...
+max_delay min_delay
+#% Begin Load power constraints ... (date=06/23 10:34:34, mem=2522.4M)
+#% End Load power constraints ... (date=06/23 10:34:34, total cpu=0:00:00.0, real=0:00:00.0, peak res=2522.8M, current mem=2522.8M)
+**WARN: (TCLCMD-1263):	The -frame parameter is obsolete and will be removed from the software in a future release. To ensure compatibility with future releases, remove this parameter from your scripts.
+max_delay min_delay
+#% Begin load AAE data ... (date=06/23 10:34:34, mem=2551.6M)
+AAE DB initialization (MEM=2563.820312 CPU=0:00:00.0 REAL=0:00:00.0) 
+#% End load AAE data ... (date=06/23 10:34:34, total cpu=0:00:00.5, real=0:00:00.0, peak res=2563.8M, current mem=2563.8M)
+Restoring CCOpt config...
+  Extracting original clock gating for clk...
+    clock_tree clk contains 15 sinks and 0 clock gates.
+  Extracting original clock gating for clk done.
+  The skew group clk/sdc was created. It contains 15 sinks and 1 sources.
+Restoring CCOpt config done.
+Ending "read_design" (total cpu=0:00:05.2, real=0:00:06.0, peak res=2582.1M, current mem=2415.3M)
+Loading  (booth_multiplier)
+Traverse HInst (booth_multiplier)
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+**WARN: (IMPSYC-3133):	The unloadTimingCon command is not supported in the MMMC environment.
+          To modify the active set of constraints you can use one of the following means:
+          - Use the set_analysis_view command to change the set of active views.
+          - Use the update_analysis_view command to change the constraint mode associated with an active view.
+          - Use the update_constraint_mode command to change the set of SDC files pointed to be active modes.
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+**WARN: (IMPSYC-3133):	The unloadTimingCon command is not supported in the MMMC environment.
+          To modify the active set of constraints you can use one of the following means:
+          - Use the set_analysis_view command to change the set of active views.
+          - Use the update_analysis_view command to change the constraint mode associated with an active view.
+          - Use the update_constraint_mode command to change the set of SDC files pointed to be active modes.
+<CMD> read_spef booth_multiplier.spef
+Used active corner rc_corner for reading SPEF file as option '-rc_corner <cornerName>' is not specified in MMMC mode.
+
+SPEF files for RC Corner rc_corner:
+Top-level spef file 'booth_multiplier.spef'.
+Start spef parsing (MEM=3277.62).
+SPEF file booth_multiplier.spef.
+Number of Resistors     : 1822
+Number of Ground Caps   : 1445
+Number of Coupling Caps : 0
+
+End spef parsing (MEM=3333.62 CPU=0:00:00.0 REAL=0:00:00.0).
+<CMD> all_setup_analysis_views
+<CMD> read_sdf booth_multiplier.sdf
+**WARN: (TCLCMD-1234):	In multi-mode, multi-corner analysis mode, you should include the -view option with the read_sdf command to annotate the SDF file to specific view(s). Without the -view option, the SDF file will only be annotated to the current default view.
+<CMD> get_eco_opt_mode -optimization_failure_tracking_file -quiet
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -late > top.btarpt
+AAE_INFO: opIsDesignInPostRouteState() is 1
+#################################################################################
+# Design Name: booth_multiplier
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Start delay calculation (fullDC) (1 T). (MEM=2718.67)
+/home/vlsi20/System_Verilog/Day19/Booth/booth_multiplier_routing.enc.dat/mmmc/modes/sdc/sdc.sdc
+End delay calculation. (MEM=2833.56 CPU=0:00:00.1 REAL=0:00:00.0)
+Begin loading slews from CTE ...
+Loading slews from CTE completed...
+End delay calculation (fullDC). (MEM=2827.91 CPU=0:00:00.1 REAL=0:00:00.0)
+Has not load the powerDB, will keep enalbed
+Has not load the powerDB, will keep enalbed
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net n_275
+#################################################################################
+# Design Name: booth_multiplier
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+#################################################################################
+# Design Name: booth_multiplier
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC0_n_275 (BUFX2) to drive load Q_minus_one_reg/D 
+Estimated cell power/ground rail width = 0.408 um
+*** Starting refinePlace (0:00:37.2 mem=4215.6M) ***
+Total net bbox length = 1.489e+03 (7.787e+02 7.098e+02) (ext = 2.156e+02)
+Move report: Detail placement moves 4 insts, mean move: 1.96 um, max move: 2.61 um 
+	Max move on inst (FE_ECOC0_n_275): (37.99, 29.00) --> (37.99, 26.39)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:01.0 MEM: 4215.6MB
+Summary Report:
+Instances move: 4 (out of 143 movable)
+Instances flipped: 0
+Mean displacement: 1.96 um
+Max displacement: 2.61 um (Instance: FE_ECOC0_n_275) (37.99, 29) -> (37.99, 26.39)
+	Length: 6 sites, height: 1 rows, site name: gsclib090site, cell type: BUFX2
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 1.499e+03 (7.813e+02 7.179e+02) (ext = 2.158e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:01.0 MEM: 4215.6MB
+*** Finished refinePlace (0:00:37.2 mem=4215.6M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX3 -net n_262
+#################################################################################
+# Design Name: booth_multiplier
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC1_n_262 (BUFX3) to drive load Count_reg[0]/D1 g188/A0 g10399__10595/B1 
+*** Starting refinePlace (0:00:38.4 mem=4258.6M) ***
+Total net bbox length = 1.504e+03 (7.840e+02 7.199e+02) (ext = 2.158e+02)
+Move report: Detail placement moves 4 insts, mean move: 3.70 um, max move: 5.22 um 
+	Max move on inst (g10383__5115): (43.79, 39.44) --> (43.79, 34.22)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4234.6MB
+Summary Report:
+Instances move: 4 (out of 144 movable)
+Instances flipped: 1
+Mean displacement: 3.70 um
+Max displacement: 5.22 um (Instance: g10383__5115) (43.79, 39.44) -> (43.79, 34.22)
+	Length: 6 sites, height: 1 rows, site name: gsclib090site, cell type: OAI21X1
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 1.526e+03 (7.924e+02 7.335e+02) (ext = 2.179e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4234.6MB
+*** Finished refinePlace (0:00:38.4 mem=4234.6M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net n_262
+#################################################################################
+# Design Name: booth_multiplier
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC2_n_262 (BUFX2) to drive load FE_ECOC1_n_262/A 
+*** Starting refinePlace (0:00:39.9 mem=4258.6M) ***
+Total net bbox length = 1.527e+03 (7.929e+02 7.338e+02) (ext = 2.179e+02)
+Move report: Detail placement moves 5 insts, mean move: 3.07 um, max move: 5.22 um 
+	Max move on inst (g189): (43.21, 39.44) --> (43.21, 34.22)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4234.6MB
+Summary Report:
+Instances move: 5 (out of 145 movable)
+Instances flipped: 0
+Mean displacement: 3.07 um
+Max displacement: 5.22 um (Instance: g189) (43.21, 39.44) -> (43.21, 34.22)
+	Length: 6 sites, height: 1 rows, site name: gsclib090site, cell type: NOR3X1
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 1.534e+03 (7.970e+02 7.373e+02) (ext = 2.179e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4234.6MB
+*** Finished refinePlace (0:00:40.0 mem=4234.6M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net n_337
+#################################################################################
+# Design Name: booth_multiplier
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+**WARN: (IMPOPT-6106):	There is mismatch between RC data and routing for net n_337. Rebuilding the RC network for the net; coupling caps will be grounded.
+Add inst FE_ECOC3_n_337 (BUFX2) to drive load Count_reg[0]/D0 g35/A 
+*** Starting refinePlace (0:00:41.4 mem=4258.6M) ***
+Total net bbox length = 1.536e+03 (7.976e+02 7.387e+02) (ext = 2.179e+02)
+Move report: Detail placement moves 4 insts, mean move: 2.54 um, max move: 5.22 um 
+	Max move on inst (fopt10638): (27.84, 39.44) --> (27.84, 34.22)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4234.6MB
+Summary Report:
+Instances move: 4 (out of 146 movable)
+Instances flipped: 0
+Mean displacement: 2.54 um
+Max displacement: 5.22 um (Instance: fopt10638) (27.84, 39.44) -> (27.84, 34.22)
+	Length: 3 sites, height: 1 rows, site name: gsclib090site, cell type: INVXL
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 1.548e+03 (7.964e+02 7.512e+02) (ext = 2.179e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4234.6MB
+*** Finished refinePlace (0:00:41.4 mem=4234.6M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net n_337
+#################################################################################
+# Design Name: booth_multiplier
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC4_n_337 (BUFX2) to drive load FE_ECOC3_n_337/A 
+*** Starting refinePlace (0:00:44.3 mem=4277.7M) ***
+Total net bbox length = 1.548e+03 (7.970e+02 7.515e+02) (ext = 2.179e+02)
+Move report: Detail placement moves 6 insts, mean move: 2.18 um, max move: 4.93 um 
+	Max move on inst (g156): (30.45, 39.44) --> (35.38, 39.44)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+Summary Report:
+Instances move: 6 (out of 147 movable)
+Instances flipped: 0
+Mean displacement: 2.18 um
+Max displacement: 4.93 um (Instance: g156) (30.45, 39.44) -> (35.38, 39.44)
+	Length: 5 sites, height: 1 rows, site name: gsclib090site, cell type: NOR2X1
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 1.562e+03 (8.073e+02 7.547e+02) (ext = 2.179e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+*** Finished refinePlace (0:00:44.4 mem=4253.7M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net n_275
+#################################################################################
+# Design Name: booth_multiplier
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC5_n_275 (BUFX2) to drive load FE_ECOC0_n_275/A 
+*** Starting refinePlace (0:00:46.4 mem=4277.7M) ***
+Total net bbox length = 1.564e+03 (8.079e+02 7.561e+02) (ext = 2.179e+02)
+Move report: Detail placement moves 3 insts, mean move: 3.19 um, max move: 4.35 um 
+	Max move on inst (FE_ECOC5_n_275): (37.99, 29.00) --> (36.25, 26.39)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+Summary Report:
+Instances move: 3 (out of 148 movable)
+Instances flipped: 0
+Mean displacement: 3.19 um
+Max displacement: 4.35 um (Instance: FE_ECOC5_n_275) (37.99, 29) -> (36.25, 26.39)
+	Length: 6 sites, height: 1 rows, site name: gsclib090site, cell type: BUFX2
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 1.568e+03 (8.096e+02 7.585e+02) (ext = 2.179e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+*** Finished refinePlace (0:00:46.4 mem=4253.7M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net n_323
+#################################################################################
+# Design Name: booth_multiplier
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+**WARN: (IMPOPT-6106):	There is mismatch between RC data and routing for net n_323. Rebuilding the RC network for the net; coupling caps will be grounded.
+Add inst FE_ECOC6_n_323 (BUFX2) to drive load g117/B 
+*** Starting refinePlace (0:00:47.9 mem=4277.7M) ***
+Total net bbox length = 1.568e+03 (8.102e+02 7.582e+02) (ext = 2.179e+02)
+Move report: Detail placement moves 1 insts, mean move: 1.74 um, max move: 1.74 um 
+	Max move on inst (g118): (24.65, 31.61) --> (26.39, 31.61)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+Summary Report:
+Instances move: 1 (out of 149 movable)
+Instances flipped: 0
+Mean displacement: 1.74 um
+Max displacement: 1.74 um (Instance: g118) (24.65, 31.61) -> (26.39, 31.61)
+	Length: 6 sites, height: 1 rows, site name: gsclib090site, cell type: NAND3X1
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 1.569e+03 (8.108e+02 7.582e+02) (ext = 2.196e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+*** Finished refinePlace (0:00:48.0 mem=4253.7M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net n_326
+#################################################################################
+# Design Name: booth_multiplier
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC7_n_326 (BUFX2) to drive load A_reg[1]/D 
+*** Starting refinePlace (0:00:49.6 mem=4277.7M) ***
+Total net bbox length = 1.570e+03 (8.120e+02 7.585e+02) (ext = 2.196e+02)
+Move report: Detail placement moves 1 insts, mean move: 2.03 um, max move: 2.03 um 
+	Max move on inst (FE_ECOC7_n_326): (22.33, 26.39) --> (20.30, 26.39)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+Summary Report:
+Instances move: 1 (out of 150 movable)
+Instances flipped: 0
+Mean displacement: 2.03 um
+Max displacement: 2.03 um (Instance: FE_ECOC7_n_326) (22.33, 26.39) -> (20.3, 26.39)
+	Length: 6 sites, height: 1 rows, site name: gsclib090site, cell type: BUFX2
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 1.569e+03 (8.102e+02 7.585e+02) (ext = 2.196e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+*** Finished refinePlace (0:00:49.6 mem=4253.7M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net n_388
+#################################################################################
+# Design Name: booth_multiplier
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+**WARN: (IMPOPT-6106):	There is mismatch between RC data and routing for net n_388. Rebuilding the RC network for the net; coupling caps will be grounded.
+Add inst FE_ECOC8_n_388 (BUFX2) to drive load g533/B g10368__10635/A0 
+*** Starting refinePlace (0:00:50.7 mem=4277.7M) ***
+Total net bbox length = 1.579e+03 (8.207e+02 7.582e+02) (ext = 2.196e+02)
+Move report: Detail placement moves 1 insts, mean move: 2.61 um, max move: 2.61 um 
+	Max move on inst (FE_ECOC8_n_388): (24.94, 26.39) --> (24.94, 23.78)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+Summary Report:
+Instances move: 1 (out of 151 movable)
+Instances flipped: 0
+Mean displacement: 2.61 um
+Max displacement: 2.61 um (Instance: FE_ECOC8_n_388) (24.94, 26.39) -> (24.94, 23.78)
+	Length: 6 sites, height: 1 rows, site name: gsclib090site, cell type: BUFX2
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 1.579e+03 (8.207e+02 7.587e+02) (ext = 2.196e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+*** Finished refinePlace (0:00:50.7 mem=4253.7M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net n_246
+#################################################################################
+# Design Name: booth_multiplier
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC9_n_246 (BUFX2) to drive load A_reg[0]/D 
+*** Starting refinePlace (0:00:51.8 mem=4277.7M) ***
+Total net bbox length = 1.580e+03 (8.212e+02 7.590e+02) (ext = 2.196e+02)
+Move report: Detail placement moves 4 insts, mean move: 1.59 um, max move: 2.61 um 
+	Max move on inst (g10460__5477): (40.89, 18.56) --> (40.89, 15.95)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+Summary Report:
+Instances move: 4 (out of 152 movable)
+Instances flipped: 0
+Mean displacement: 1.59 um
+Max displacement: 2.61 um (Instance: g10460__5477) (40.89, 18.56) -> (40.89, 15.95)
+	Length: 4 sites, height: 1 rows, site name: gsclib090site, cell type: NAND2XL
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 1.586e+03 (8.224e+02 7.637e+02) (ext = 2.196e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+*** Finished refinePlace (0:00:51.9 mem=4253.7M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net n_311
+#################################################################################
+# Design Name: booth_multiplier
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC10_n_311 (BUFX2) to drive load g10382__7482/B0 
+*** Starting refinePlace (0:00:53.4 mem=4277.7M) ***
+Total net bbox length = 1.590e+03 (8.230e+02 7.674e+02) (ext = 2.196e+02)
+Move report: Detail placement moves 1 insts, mean move: 1.16 um, max move: 1.16 um 
+	Max move on inst (FE_ECOC10_n_311): (33.35, 42.05) --> (34.51, 42.05)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+Summary Report:
+Instances move: 1 (out of 153 movable)
+Instances flipped: 0
+Mean displacement: 1.16 um
+Max displacement: 1.16 um (Instance: FE_ECOC10_n_311) (33.35, 42.05) -> (34.51, 42.05)
+	Length: 6 sites, height: 1 rows, site name: gsclib090site, cell type: BUFX2
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 1.592e+03 (8.247e+02 7.674e+02) (ext = 2.196e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+*** Finished refinePlace (0:00:53.4 mem=4253.7M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net n_311
+#################################################################################
+# Design Name: booth_multiplier
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC11_n_311 (BUFX2) to drive load FE_ECOC10_n_311/A 
+*** Starting refinePlace (0:00:55.0 mem=4277.7M) ***
+Total net bbox length = 1.593e+03 (8.253e+02 7.677e+02) (ext = 2.196e+02)
+Move report: Detail placement moves 3 insts, mean move: 1.16 um, max move: 1.74 um 
+	Max move on inst (FE_ECOC10_n_311): (34.51, 42.05) --> (36.25, 42.05)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+Summary Report:
+Instances move: 3 (out of 154 movable)
+Instances flipped: 0
+Mean displacement: 1.16 um
+Max displacement: 1.74 um (Instance: FE_ECOC10_n_311) (34.51, 42.05) -> (36.25, 42.05)
+	Length: 6 sites, height: 1 rows, site name: gsclib090site, cell type: BUFX2
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 1.597e+03 (8.288e+02 7.677e+02) (ext = 2.196e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+*** Finished refinePlace (0:00:55.0 mem=4253.7M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net n_246
+#################################################################################
+# Design Name: booth_multiplier
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC12_n_246 (BUFX2) to drive load FE_ECOC9_n_246/A 
+*** Starting refinePlace (0:00:56.9 mem=4277.7M) ***
+Total net bbox length = 1.597e+03 (8.294e+02 7.680e+02) (ext = 2.196e+02)
+Move report: Detail placement moves 4 insts, mean move: 1.38 um, max move: 2.61 um 
+	Max move on inst (FE_ECOC12_n_246): (38.86, 18.56) --> (38.86, 15.95)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+Summary Report:
+Instances move: 4 (out of 155 movable)
+Instances flipped: 0
+Mean displacement: 1.38 um
+Max displacement: 2.61 um (Instance: FE_ECOC12_n_246) (38.86, 18.56) -> (38.86, 15.95)
+	Length: 6 sites, height: 1 rows, site name: gsclib090site, cell type: BUFX2
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 1.608e+03 (8.352e+02 7.727e+02) (ext = 2.196e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+*** Finished refinePlace (0:00:56.9 mem=4253.7M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net FE_ECON5_n_275
+#################################################################################
+# Design Name: booth_multiplier
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC13_n_275 (BUFX2) to drive load FE_ECOC0_n_275/A 
+*** Starting refinePlace (0:00:59.0 mem=4277.7M) ***
+Total net bbox length = 1.613e+03 (8.357e+02 7.776e+02) (ext = 2.196e+02)
+Move report: Detail placement moves 2 insts, mean move: 4.93 um, max move: 5.22 um 
+	Max move on inst (FE_ECOC13_n_275): (38.28, 29.00) --> (38.28, 23.78)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+Summary Report:
+Instances move: 2 (out of 156 movable)
+Instances flipped: 0
+Mean displacement: 4.93 um
+Max displacement: 5.22 um (Instance: FE_ECOC13_n_275) (38.28, 29) -> (38.28, 23.78)
+	Length: 6 sites, height: 1 rows, site name: gsclib090site, cell type: BUFX2
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 1.617e+03 (8.396e+02 7.770e+02) (ext = 2.173e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+*** Finished refinePlace (0:00:59.0 mem=4253.7M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net FE_ECON0_n_275
+#################################################################################
+# Design Name: booth_multiplier
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC14_n_275 (BUFX2) to drive load Q_minus_one_reg/D 
+*** Starting refinePlace (0:01:00 mem=4277.7M) ***
+Total net bbox length = 1.617e+03 (8.402e+02 7.773e+02) (ext = 2.173e+02)
+Move report: Detail placement moves 1 insts, mean move: 2.90 um, max move: 2.90 um 
+	Max move on inst (FE_ECOC14_n_275): (44.08, 29.00) --> (43.79, 26.39)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+Summary Report:
+Instances move: 1 (out of 157 movable)
+Instances flipped: 0
+Mean displacement: 2.90 um
+Max displacement: 2.90 um (Instance: FE_ECOC14_n_275) (44.08, 29) -> (43.79, 26.39)
+	Length: 6 sites, height: 1 rows, site name: gsclib090site, cell type: BUFX2
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 1.617e+03 (8.402e+02 7.773e+02) (ext = 2.173e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+*** Finished refinePlace (0:01:00 mem=4253.7M) ***
+<CMD_INTERNAL> redraw
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net FE_ECON0_n_275
+#################################################################################
+# Design Name: booth_multiplier
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC15_n_275 (BUFX2) to drive load FE_ECOC14_n_275/A 
+*** Starting refinePlace (0:01:02 mem=4269.7M) ***
+Total net bbox length = 1.623e+03 (8.407e+02 7.822e+02) (ext = 2.173e+02)
+Move report: Detail placement moves 3 insts, mean move: 5.51 um, max move: 9.28 um 
+	Max move on inst (FE_ECOC15_n_275): (44.08, 29.00) --> (40.02, 23.78)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+Summary Report:
+Instances move: 3 (out of 158 movable)
+Instances flipped: 0
+Mean displacement: 5.51 um
+Max displacement: 9.28 um (Instance: FE_ECOC15_n_275) (44.08, 29) -> (40.02, 23.78)
+	Length: 6 sites, height: 1 rows, site name: gsclib090site, cell type: BUFX2
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 1.622e+03 (8.431e+02 7.791e+02) (ext = 2.182e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+*** Finished refinePlace (0:01:02 mem=4253.7M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net n_193
+#################################################################################
+# Design Name: booth_multiplier
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC16_n_193 (BUFX2) to drive load g123/B0 
+*** Starting refinePlace (0:01:03 mem=4277.7M) ***
+Total net bbox length = 1.627e+03 (8.436e+02 7.829e+02) (ext = 2.182e+02)
+Move report: Detail placement moves 8 insts, mean move: 2.18 um, max move: 4.06 um 
+	Max move on inst (g156): (35.38, 39.44) --> (33.93, 36.83)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+Summary Report:
+Instances move: 8 (out of 159 movable)
+Instances flipped: 0
+Mean displacement: 2.18 um
+Max displacement: 4.06 um (Instance: g156) (35.38, 39.44) -> (33.93, 36.83)
+	Length: 5 sites, height: 1 rows, site name: gsclib090site, cell type: NOR2X1
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 1.631e+03 (8.416e+02 7.898e+02) (ext = 2.182e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+*** Finished refinePlace (0:01:03 mem=4253.7M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net n_194
+#################################################################################
+# Design Name: booth_multiplier
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+**WARN: (IMPOPT-6106):	There is mismatch between RC data and routing for net n_194. Rebuilding the RC network for the net; coupling caps will be grounded.
+Add inst FE_ECOC17_n_194 (BUFX2) to drive load g10379__7098/B0 
+*** Starting refinePlace (0:01:04 mem=4277.7M) ***
+Total net bbox length = 1.632e+03 (8.422e+02 7.901e+02) (ext = 2.182e+02)
+Move report: Detail placement moves 2 insts, mean move: 2.90 um, max move: 3.19 um 
+	Max move on inst (FE_ECOC4_n_337): (26.39, 39.44) --> (25.81, 36.83)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+Summary Report:
+Instances move: 2 (out of 160 movable)
+Instances flipped: 1
+Mean displacement: 2.90 um
+Max displacement: 3.19 um (Instance: FE_ECOC4_n_337) (26.39, 39.44) -> (25.81, 36.83)
+	Length: 6 sites, height: 1 rows, site name: gsclib090site, cell type: BUFX2
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 1.639e+03 (8.422e+02 7.968e+02) (ext = 2.182e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+*** Finished refinePlace (0:01:04 mem=4253.7M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net n_194
+#################################################################################
+# Design Name: booth_multiplier
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC18_n_194 (BUFX2) to drive load FE_ECOC17_n_194/A 
+*** Starting refinePlace (0:01:06 mem=4277.7M) ***
+Total net bbox length = 1.640e+03 (8.428e+02 7.971e+02) (ext = 2.182e+02)
+Move report: Detail placement moves 8 insts, mean move: 2.32 um, max move: 3.19 um 
+	Max move on inst (g154): (33.35, 39.44) --> (33.93, 36.83)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+Summary Report:
+Instances move: 8 (out of 161 movable)
+Instances flipped: 0
+Mean displacement: 2.32 um
+Max displacement: 3.19 um (Instance: g154) (33.35, 39.44) -> (33.93, 36.83)
+	Length: 6 sites, height: 1 rows, site name: gsclib090site, cell type: OAI21X1
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 1.655e+03 (8.515e+02 8.032e+02) (ext = 2.182e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+*** Finished refinePlace (0:01:06 mem=4253.7M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net n_278
+#################################################################################
+# Design Name: booth_multiplier
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC19_n_278 (BUFX2) to drive load g10383__5115/B0 
+*** Starting refinePlace (0:01:08 mem=4277.7M) ***
+Total net bbox length = 1.665e+03 (8.509e+02 8.139e+02) (ext = 2.182e+02)
+Move report: Detail placement moves 5 insts, mean move: 5.97 um, max move: 15.08 um 
+	Max move on inst (FE_ECOC19_n_278): (43.50, 42.05) --> (36.25, 34.22)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+Summary Report:
+Instances move: 5 (out of 162 movable)
+Instances flipped: 0
+Mean displacement: 5.97 um
+Max displacement: 15.08 um (Instance: FE_ECOC19_n_278) (43.5, 42.05) -> (36.25, 34.22)
+	Length: 6 sites, height: 1 rows, site name: gsclib090site, cell type: BUFX2
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 1.697e+03 (8.642e+02 8.328e+02) (ext = 2.182e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+*** Finished refinePlace (0:01:08 mem=4253.7M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net n_86
+#################################################################################
+# Design Name: booth_multiplier
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC20_n_86 (BUFX2) to drive load P_reg[3]/D 
+*** Starting refinePlace (0:01:10 mem=4277.7M) ***
+Total net bbox length = 1.698e+03 (8.648e+02 8.330e+02) (ext = 2.182e+02)
+Move report: Detail placement moves 3 insts, mean move: 10.15 um, max move: 17.40 um 
+	Max move on inst (FE_ECOC20_n_86): (44.08, 42.05) --> (34.51, 34.22)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+Summary Report:
+Instances move: 3 (out of 163 movable)
+Instances flipped: 0
+Mean displacement: 10.15 um
+Max displacement: 17.40 um (Instance: FE_ECOC20_n_86) (44.08, 42.05) -> (34.51, 34.22)
+	Length: 6 sites, height: 1 rows, site name: gsclib090site, cell type: BUFX2
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 1.738e+03 (8.840e+02 8.545e+02) (ext = 2.182e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+*** Finished refinePlace (0:01:10 mem=4253.7M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net n_199
+#################################################################################
+# Design Name: booth_multiplier
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC21_n_199 (BUFX2) to drive load g10384__9945/A1 g10442__6417/A1 g10441__5477/A1 g10440__2398/A1 g10443__5107/A1 
+*** Starting refinePlace (0:01:11 mem=4277.7M) ***
+Total net bbox length = 1.744e+03 (8.866e+02 8.574e+02) (ext = 2.182e+02)
+Move report: Detail placement moves 2 insts, mean move: 3.92 um, max move: 5.22 um 
+	Max move on inst (FE_ECOC21_n_199): (11.60, 31.61) --> (8.99, 34.22)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+Summary Report:
+Instances move: 2 (out of 164 movable)
+Instances flipped: 0
+Mean displacement: 3.92 um
+Max displacement: 5.22 um (Instance: FE_ECOC21_n_199) (11.6, 31.61) -> (8.99, 34.22)
+	Length: 6 sites, height: 1 rows, site name: gsclib090site, cell type: BUFX2
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 1.754e+03 (8.912e+02 8.623e+02) (ext = 2.182e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+*** Finished refinePlace (0:01:11 mem=4253.7M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net n_318
+#################################################################################
+# Design Name: booth_multiplier
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC22_n_318 (BUFX2) to drive load g10384__9945/B0 
+*** Starting refinePlace (0:01:13 mem=4277.7M) ***
+Total net bbox length = 1.755e+03 (8.924e+02 8.626e+02) (ext = 2.182e+02)
+Move report: Detail placement moves 1 insts, mean move: 2.90 um, max move: 2.90 um 
+	Max move on inst (g26): (15.08, 34.22) --> (15.37, 36.83)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+Summary Report:
+Instances move: 1 (out of 165 movable)
+Instances flipped: 1
+Mean displacement: 2.90 um
+Max displacement: 2.90 um (Instance: g26) (15.08, 34.22) -> (15.37, 36.83)
+	Length: 4 sites, height: 1 rows, site name: gsclib090site, cell type: NOR2XL
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 1.757e+03 (8.927e+02 8.639e+02) (ext = 2.182e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+*** Finished refinePlace (0:01:13 mem=4253.7M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net n_79
+#################################################################################
+# Design Name: booth_multiplier
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC23_n_79 (BUFX2) to drive load Count_reg[1]/D 
+*** Starting refinePlace (0:01:14 mem=4277.7M) ***
+Total net bbox length = 1.757e+03 (8.932e+02 8.636e+02) (ext = 2.182e+02)
+Move report: Detail placement moves 3 insts, mean move: 2.51 um, max move: 2.90 um 
+	Max move on inst (FE_ECOC23_n_79): (12.18, 34.22) --> (15.08, 34.22)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+Summary Report:
+Instances move: 3 (out of 166 movable)
+Instances flipped: 0
+Mean displacement: 2.51 um
+Max displacement: 2.90 um (Instance: FE_ECOC23_n_79) (12.18, 34.22) -> (15.08, 34.22)
+	Length: 6 sites, height: 1 rows, site name: gsclib090site, cell type: BUFX2
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 1.767e+03 (8.982e+02 8.689e+02) (ext = 2.182e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+*** Finished refinePlace (0:01:14 mem=4253.7M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net n_335
+#################################################################################
+# Design Name: booth_multiplier
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC24_n_335 (BUFX2) to drive load g10387__10606/B0 
+*** Starting refinePlace (0:01:16 mem=4277.7M) ***
+Total net bbox length = 1.767e+03 (8.987e+02 8.686e+02) (ext = 2.182e+02)
+Move report: Detail placement moves 6 insts, mean move: 1.89 um, max move: 5.51 um 
+	Max move on inst (g10387__10606): (37.41, 31.61) --> (40.31, 34.22)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+Summary Report:
+Instances move: 6 (out of 167 movable)
+Instances flipped: 0
+Mean displacement: 1.89 um
+Max displacement: 5.51 um (Instance: g10387__10606) (37.41, 31.61) -> (40.31, 34.22)
+	Length: 6 sites, height: 1 rows, site name: gsclib090site, cell type: OAI21X1
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 1.782e+03 (9.022e+02 8.799e+02) (ext = 2.182e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+*** Finished refinePlace (0:01:16 mem=4253.7M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net n_314
+#################################################################################
+# Design Name: booth_multiplier
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC25_n_314 (BUFX2) to drive load g10387__10606/A1 
+*** Starting refinePlace (0:01:17 mem=4277.7M) ***
+Total net bbox length = 1.784e+03 (9.034e+02 8.802e+02) (ext = 2.182e+02)
+Move report: Detail placement moves 3 insts, mean move: 6.19 um, max move: 15.66 um 
+	Max move on inst (g189): (43.79, 34.22) --> (43.79, 18.56)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+Summary Report:
+Instances move: 3 (out of 168 movable)
+Instances flipped: 0
+Mean displacement: 6.19 um
+Max displacement: 15.66 um (Instance: g189) (43.79, 34.22) -> (43.79, 18.56)
+	Length: 6 sites, height: 1 rows, site name: gsclib090site, cell type: NOR3X1
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 1.830e+03 (9.115e+02 9.187e+02) (ext = 2.182e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+*** Finished refinePlace (0:01:17 mem=4253.7M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net FE_ECON24_n_335
+#################################################################################
+# Design Name: booth_multiplier
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC26_n_335 (BUFX2) to drive load g10387__10606/B0 
+*** Starting refinePlace (0:01:19 mem=4277.7M) ***
+Total net bbox length = 1.833e+03 (9.138e+02 9.196e+02) (ext = 2.182e+02)
+Move report: Detail placement moves 5 insts, mean move: 3.07 um, max move: 8.99 um 
+	Max move on inst (g156): (34.80, 31.61) --> (28.42, 29.00)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+Summary Report:
+Instances move: 5 (out of 169 movable)
+Instances flipped: 0
+Mean displacement: 3.07 um
+Max displacement: 8.99 um (Instance: g156) (34.8, 31.61) -> (28.42, 29)
+	Length: 5 sites, height: 1 rows, site name: gsclib090site, cell type: NOR2X1
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 1.851e+03 (9.231e+02 9.277e+02) (ext = 2.182e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+*** Finished refinePlace (0:01:19 mem=4253.7M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net n_314
+#################################################################################
+# Design Name: booth_multiplier
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC27_n_314 (BUFX2) to drive load FE_ECOC25_n_314/A 
+*** Starting refinePlace (0:01:21 mem=4277.7M) ***
+Total net bbox length = 1.852e+03 (9.237e+02 9.280e+02) (ext = 2.182e+02)
+Move report: Detail placement moves 7 insts, mean move: 5.76 um, max move: 17.69 um 
+	Max move on inst (g10383__5115): (43.79, 34.22) --> (36.54, 23.78)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+Summary Report:
+Instances move: 7 (out of 170 movable)
+Instances flipped: 0
+Mean displacement: 5.76 um
+Max displacement: 17.69 um (Instance: g10383__5115) (43.79, 34.22) -> (36.54, 23.78)
+	Length: 6 sites, height: 1 rows, site name: gsclib090site, cell type: OAI21X1
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 1.877e+03 (9.111e+02 9.660e+02) (ext = 2.182e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+*** Finished refinePlace (0:01:21 mem=4253.7M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net n_335
+#################################################################################
+# Design Name: booth_multiplier
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC28_n_335 (BUFX2) to drive load FE_ECOC24_n_335/A 
+*** Starting refinePlace (0:01:22 mem=4277.7M) ***
+Total net bbox length = 1.878e+03 (9.117e+02 9.663e+02) (ext = 2.182e+02)
+Move report: Detail placement moves 8 insts, mean move: 4.53 um, max move: 16.24 um 
+	Max move on inst (FE_ECOC27_n_314): (43.79, 34.22) --> (27.55, 34.22)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+Summary Report:
+Instances move: 8 (out of 171 movable)
+Instances flipped: 0
+Mean displacement: 4.53 um
+Max displacement: 16.24 um (Instance: FE_ECOC27_n_314) (43.79, 34.22) -> (27.55, 34.22)
+	Length: 6 sites, height: 1 rows, site name: gsclib090site, cell type: BUFX2
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 1.902e+03 (9.300e+02 9.721e+02) (ext = 2.185e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+*** Finished refinePlace (0:01:22 mem=4253.7M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net n_330
+#################################################################################
+# Design Name: booth_multiplier
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+**WARN: (IMPOPT-6106):	There is mismatch between RC data and routing for net n_330. Rebuilding the RC network for the net; coupling caps will be grounded.
+Add inst FE_ECOC29_n_330 (BUFX2) to drive load g10364__10634/A 
+*** Starting refinePlace (0:01:24 mem=4277.7M) ***
+Total net bbox length = 1.902e+03 (9.300e+02 9.724e+02) (ext = 2.185e+02)
+Move report: Detail placement moves 4 insts, mean move: 2.32 um, max move: 3.77 um 
+	Max move on inst (g10413): (23.78, 21.17) --> (24.94, 18.56)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+Summary Report:
+Instances move: 4 (out of 172 movable)
+Instances flipped: 0
+Mean displacement: 2.32 um
+Max displacement: 3.77 um (Instance: g10413) (23.78, 21.17) -> (24.94, 18.56)
+	Length: 3 sites, height: 1 rows, site name: gsclib090site, cell type: INVXL
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 1.906e+03 (9.311e+02 9.752e+02) (ext = 2.185e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+*** Finished refinePlace (0:01:24 mem=4253.7M) ***
+<CMD_INTERNAL> redraw
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net n_327
+#################################################################################
+# Design Name: booth_multiplier
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC30_n_327 (BUFX2) to drive load g10588/B g10590/B g10372__10591/C g10448__10592/B 
+*** Starting refinePlace (0:01:24 mem=4269.7M) ***
+Total net bbox length = 1.912e+03 (9.358e+02 9.758e+02) (ext = 2.185e+02)
+Move report: Detail placement moves 1 insts, mean move: 2.61 um, max move: 2.61 um 
+	Max move on inst (FE_ECOC30_n_327): (12.47, 23.78) --> (12.47, 26.39)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+Summary Report:
+Instances move: 1 (out of 173 movable)
+Instances flipped: 0
+Mean displacement: 2.61 um
+Max displacement: 2.61 um (Instance: FE_ECOC30_n_327) (12.47, 23.78) -> (12.47, 26.39)
+	Length: 6 sites, height: 1 rows, site name: gsclib090site, cell type: BUFX2
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 1.915e+03 (9.358e+02 9.790e+02) (ext = 2.185e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+*** Finished refinePlace (0:01:24 mem=4253.7M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net n_327
+#################################################################################
+# Design Name: booth_multiplier
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC31_n_327 (BUFX2) to drive load FE_ECOC30_n_327/A 
+*** Starting refinePlace (0:01:25 mem=4277.7M) ***
+Total net bbox length = 1.917e+03 (9.363e+02 9.805e+02) (ext = 2.185e+02)
+Move report: Detail placement moves 2 insts, mean move: 2.18 um, max move: 2.61 um 
+	Max move on inst (FE_ECOC31_n_327): (12.47, 23.78) --> (12.47, 26.39)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+Summary Report:
+Instances move: 2 (out of 174 movable)
+Instances flipped: 0
+Mean displacement: 2.18 um
+Max displacement: 2.61 um (Instance: FE_ECOC31_n_327) (12.47, 23.78) -> (12.47, 26.39)
+	Length: 6 sites, height: 1 rows, site name: gsclib090site, cell type: BUFX2
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 1.918e+03 (9.387e+02 9.793e+02) (ext = 2.185e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+*** Finished refinePlace (0:01:26 mem=4253.7M) ***
+<CMD_INTERNAL> redraw
+<CMD> add_repeater -cell BUFX2 -net n_390
+#################################################################################
+# Design Name: booth_multiplier
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC32_n_390 (BUFX2) to drive load g10368__10635/B0 
+*** Starting refinePlace (0:01:26 mem=4269.7M) ***
+Total net bbox length = 1.919e+03 (9.398e+02 9.796e+02) (ext = 2.185e+02)
+Move report: Detail placement moves 2 insts, mean move: 1.89 um, max move: 2.61 um 
+	Max move on inst (FE_ECOC32_n_390): (28.42, 21.17) --> (28.42, 23.78)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+Summary Report:
+Instances move: 2 (out of 175 movable)
+Instances flipped: 0
+Mean displacement: 1.89 um
+Max displacement: 2.61 um (Instance: FE_ECOC32_n_390) (28.42, 21.17) -> (28.42, 23.78)
+	Length: 6 sites, height: 1 rows, site name: gsclib090site, cell type: BUFX2
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 1.925e+03 (9.401e+02 9.848e+02) (ext = 2.185e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+*** Finished refinePlace (0:01:26 mem=4253.7M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net n_391
+#################################################################################
+# Design Name: booth_multiplier
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC33_n_391 (BUFX2) to drive load g10364__10634/B 
+*** Starting refinePlace (0:01:27 mem=4277.7M) ***
+Total net bbox length = 1.926e+03 (9.413e+02 9.851e+02) (ext = 2.185e+02)
+Move report: Detail placement moves 1 insts, mean move: 2.61 um, max move: 2.61 um 
+	Max move on inst (g10368__10635): (26.68, 21.17) --> (26.68, 23.78)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+Summary Report:
+Instances move: 1 (out of 176 movable)
+Instances flipped: 0
+Mean displacement: 2.61 um
+Max displacement: 2.61 um (Instance: g10368__10635) (26.68, 21.17) -> (26.68, 23.78)
+	Length: 6 sites, height: 1 rows, site name: gsclib090site, cell type: AOI21X1
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 1.930e+03 (9.413e+02 9.883e+02) (ext = 2.185e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4253.7MB
+*** Finished refinePlace (0:01:27 mem=4253.7M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net n_4
+#################################################################################
+# Design Name: booth_multiplier
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC34_n_4 (BUFX2) to drive load g10442__6417/A0 
+*** Starting refinePlace (0:01:28 mem=4296.8M) ***
+Total net bbox length = 1.930e+03 (9.418e+02 9.886e+02) (ext = 2.185e+02)
+Move report: Detail placement moves 3 insts, mean move: 0.97 um, max move: 1.16 um 
+	Max move on inst (g10442__6417): (11.89, 10.73) --> (13.05, 10.73)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4272.8MB
+Summary Report:
+Instances move: 3 (out of 177 movable)
+Instances flipped: 0
+Mean displacement: 0.97 um
+Max displacement: 1.16 um (Instance: g10442__6417) (11.89, 10.73) -> (13.05, 10.73)
+	Length: 6 sites, height: 1 rows, site name: gsclib090site, cell type: OAI21X1
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 1.932e+03 (9.433e+02 9.886e+02) (ext = 2.179e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4272.8MB
+*** Finished refinePlace (0:01:28 mem=4272.8M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner

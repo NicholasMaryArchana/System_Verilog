@@ -1,0 +1,2 @@
+MacroModel pin A_reg[1]/CK  15.00ps 15.00ps 15.00ps 15.00ps 0pf worst_case
+MacroModel pin A_reg[0]/CK  32.80ps 32.80ps 32.80ps 32.80ps 0pf worst_case

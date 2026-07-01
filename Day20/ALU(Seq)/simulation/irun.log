@@ -1,0 +1,104 @@
+irun(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+TOOL:	irun(64)	15.20-s086: Started on Jun 18, 2026 at 11:39:15 IST
+irun
+	alu.v
+	-access +rwc
+	-gui
+	-coverage all
+file: alu.v
+	module worklib.bit_alu:v
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		bit_alu
+
+	Extracting FSMs for coverage:
+		worklib.bit_alu
+	Total FSMs extracted = 0
+	Building instance overlay tables: .................... Done
+	Enabling instrumentation for coverage types: block expression FSM toggle functional
+ncelab: *W,COVDCL: By default expression coverage is scored only for Verilog logical operators (|| and &&) and VHDL logical operators (OR, AND, NOR, and NAND), and is scored only in condition expressions. To score coverage for other operators and for expressions in other statements, use the "set_expr_coverable_operators" and "set_expr_coverable_statements" coverage configuration file commands with suitable options at elaboration.
+	Generating native compiled code:
+		worklib.bit_alu:v <0x157bfd3c>
+			streams:   2, words:  2775
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		         Instances  Unique
+		Modules:         1       1
+		Registers:       1       1
+		Scalar wires:    2       -
+		Vectored wires:  3       -
+		Always blocks:   1       1
+	Writing initial simulation snapshot: worklib.bit_alu:v
+
+-------------------------------------
+Relinquished control to SimVision...
+ncsim> 
+ncsim> source /home/install/INCISIVE152/tools/inca/files/ncsimrc
+ncsim> database -open waves -into waves.shm -default
+Created default SHM database waves
+ncsim> probe -create -shm bit_alu.a bit_alu.b bit_alu.c bit_alu.clk bit_alu.cout bit_alu.rst
+Created probe 1
+ncsim> run
+ncsim: *W,RNQUIE: Simulation is complete.
+ncsim> run
+ncsim: *W,RNQUIE: Simulation is complete.
+ncsim> run
+ncsim: *W,RNQUIE: Simulation is complete.
+ncsim> run
+ncsim: *W,RNQUIE: Simulation is complete.
+ncsim> run
+ncsim: *W,RNQUIE: Simulation is complete.
+ncsim> run
+ncsim: *W,RNQUIE: Simulation is complete.
+ncsim> run
+ncsim: *W,RNQUIE: Simulation is complete.
+ncsim> run
+ncsim: *W,RNQUIE: Simulation is complete.
+ncsim> run
+ncsim: *W,RNQUIE: Simulation is complete.
+ncsim> run
+ncsim: *W,RNQUIE: Simulation is complete.
+ncsim> coverage -analyze
+
+coverage setup:
+  workdir  :  ./cov_work
+  dutinst  :  bit_alu(bit_alu)
+  scope    :  scope
+  testname :  test
+
+coverage files:
+  model(design data) :  ./cov_work/scope/icc_68c8fc3d_00000000.ucm
+  data               :  ./cov_work/scope/test/icc_68c8fc3d_00000000.ucd
+
+Launching IMC...
+
+ncsim> coverage -analyze
+
+coverage setup:
+  workdir  :  ./cov_work
+  dutinst  :  bit_alu(bit_alu)
+  scope    :  scope
+  testname :  test
+
+coverage files:
+  model(design data) :  ./cov_work/scope/icc_68c8fc3d_00000000.ucm (reused)
+  data               :  ./cov_work/scope/test/icc_68c8fc3d_00000000.ucd
+
+Launching IMC...
+
+ncsim> ^C
+ncsim> exit
+
+coverage setup:
+  workdir  :  ./cov_work
+  dutinst  :  bit_alu(bit_alu)
+  scope    :  scope
+  testname :  test
+
+coverage files:
+  model(design data) :  ./cov_work/scope/icc_68c8fc3d_00000000.ucm (reused)
+  data               :  ./cov_work/scope/test/icc_68c8fc3d_00000000.ucd
+TOOL:	irun(64)	15.20-s086: Exiting on Jun 18, 2026 at 11:41:03 IST  (total: 00:01:48)

@@ -1,0 +1,9 @@
+1781237601 /home/vlsi20/System Verilog/Day11/class.sv
+1781245185 /home/vlsi20/System Verilog/Day11/rand.sv
+1781251416 /home/vlsi20/System Verilog/Day11/randomized.sv
+1781252118 /home/vlsi20/System Verilog/Day11/rand_const.sv
+1781253825 /home/vlsi20/System Verilog/Day11/constrints.sv
+1781257082 /home/vlsi20/System Verilog/Day11/constrints_distributionn.sv
+1781258520 /home/vlsi20/System Verilog/Day11/constrints_implication.sv
+1781258894 /home/vlsi20/System Verilog/Day11/implication.sv
+1781259517 /home/vlsi20/System Verilog/Day11/inline_constraints.sv

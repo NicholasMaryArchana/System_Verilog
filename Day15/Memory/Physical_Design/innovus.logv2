@@ -1,0 +1,1306 @@
+[06/24 13:50:37      0s] 
+[06/24 13:50:37      0s] Cadence Innovus(TM) Implementation System.
+[06/24 13:50:37      0s] Copyright 2021 Cadence Design Systems, Inc. All rights reserved worldwide.
+[06/24 13:50:37      0s] 
+[06/24 13:50:37      0s] Version:	v21.15-s110_1, built Fri Sep 23 13:08:12 PDT 2022
+[06/24 13:50:37      0s] Options:	
+[06/24 13:50:37      0s] Date:		Wed Jun 24 13:50:37 2026
+[06/24 13:50:37      0s] Host:		cadence (x86_64 w/Linux 4.18.0-425.3.1.el8.x86_64) (8cores*16cpus*Intel(R) Core(TM) i7-10875H CPU @ 2.30GHz 16384KB)
+[06/24 13:50:37      0s] OS:		Red Hat Enterprise Linux release 8.7 (Ootpa)
+[06/24 13:50:37      0s] 
+[06/24 13:50:37      0s] License:
+[06/24 13:50:37      0s] 		[13:50:37.095641] Configured Lic search path (21.01-s002): 5280@cadence
+
+[06/24 13:50:37      0s] 		invs	Innovus Implementation System	21.1	checkout succeeded
+[06/24 13:50:37      0s] 		8 CPU jobs allowed with the current license(s). Use setMultiCpuUsage to set your required CPU count.
+[06/24 13:50:51     13s] Reset Parastics called with the command setExtractRCMode -reset@(#)CDS: Innovus v21.15-s110_1 (64bit) 09/23/2022 13:08 (Linux 3.10.0-693.el7.x86_64)
+[06/24 13:50:53     16s] @(#)CDS: NanoRoute 21.15-s110_1 NR220912-2004/21_15-UB (database version 18.20.592) {superthreading v2.17}
+[06/24 13:50:53     16s] @(#)CDS: AAE 21.15-s039 (64bit) 09/23/2022 (Linux 3.10.0-693.el7.x86_64)
+[06/24 13:50:53     16s] @(#)CDS: CTE 21.15-s038_1 () Sep 20 2022 11:42:13 ( )
+[06/24 13:50:53     16s] @(#)CDS: SYNTECH 21.15-s012_1 () Sep  5 2022 10:25:51 ( )
+[06/24 13:50:53     16s] @(#)CDS: CPE v21.15-s076
+[06/24 13:50:53     16s] @(#)CDS: IQuantus/TQuantus 21.1.1-s867 (64bit) Sun Jun 26 22:12:54 PDT 2022 (Linux 3.10.0-693.el7.x86_64)
+[06/24 13:50:53     16s] @(#)CDS: OA 22.60-p076 Wed May 18 13:45:29 2022
+[06/24 13:50:53     16s] @(#)CDS: SGN 20.10-d001 (01-Jun-2020) (64 bit executable, Qt5.9.0)
+[06/24 13:50:53     16s] @(#)CDS: RCDB 11.15.0
+[06/24 13:50:53     16s] @(#)CDS: STYLUS 21.12-s013_1 (08/15/2022 08:25 PDT)
+[06/24 13:50:53     16s] @(#)CDS: SystemPlanner-21.15Rel-8720 (21.15) (2022-08-22 18:31:54+0800)
+[06/24 13:50:53     16s] Create and set the environment variable TMPDIR to /tmp/innovus_temp_2526902_cadence_vlsi20_1Fse53.
+
+[06/24 13:50:53     16s] Change the soft stacksize limit to 0.2%RAM (63 mbytes). Set global soft_stack_size_limit to change the value.
+[06/24 13:50:56     18s] 
+[06/24 13:50:56     18s] **INFO:  MMMC transition support version v31-84 
+[06/24 13:50:56     18s] 
+[06/24 13:50:56     18s] <CMD> set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+[06/24 13:50:56     18s] <CMD> suppressMessage ENCEXT-2799
+[06/24 13:50:56     18s] <CMD> getVersion
+[06/24 13:50:56     18s] <CMD> getVersion
+[06/24 13:50:56     18s] <CMD> getVersion
+[06/24 13:50:56     18s] [INFO] Loading PVS 22.20 fill procedures
+[06/24 13:50:56     18s] <CMD> win
+[06/24 13:51:07     19s] <CMD> encMessage warning 0
+[06/24 13:51:07     19s] Suppress "**WARN ..." messages.
+[06/24 13:51:07     19s] <CMD> encMessage debug 0
+[06/24 13:51:07     19s] <CMD> is_common_ui_mode
+[06/24 13:51:07     19s] <CMD> restoreDesign /home/vlsi20/System_Verilog/Day15/Memory/Physical_Design/memory_routing.enc.dat memory
+[06/24 13:51:07     19s] #% Begin load design ... (date=06/24 13:51:07, mem=972.5M)
+[06/24 13:51:07     19s] Set Default Input Pin Transition as 0.1 ps.
+[06/24 13:51:07     20s] Loading design 'memory' saved by 'Innovus' '21.15-s110_1' on 'Wed Jun 17 16:29:43 2026'.
+[06/24 13:51:07     20s] % Begin Load MMMC data ... (date=06/24 13:51:07, mem=976.5M)
+[06/24 13:51:07     20s] % End Load MMMC data ... (date=06/24 13:51:07, total cpu=0:00:00.0, real=0:00:00.0, peak res=977.2M, current mem=977.2M)
+[06/24 13:51:07     20s] 
+[06/24 13:51:07     20s] Loading LEF file /home/vlsi20/System_Verilog/Day15/Memory/Physical_Design/memory_routing.enc.dat/libs/lef/gsclib090_translated.lef ...
+[06/24 13:51:07     20s] **WARN: (IMPLF-105):	The layer 'Oxide' specified in SAMENET spacing
+[06/24 13:51:07     20s] rule is neither a routing layer nor a cut layer. The rule is ignored.
+[06/24 13:51:07     20s] **WARN: (IMPLF-105):	The layer 'Poly' specified in SAMENET spacing
+[06/24 13:51:07     20s] rule is neither a routing layer nor a cut layer. The rule is ignored.
+[06/24 13:51:07     20s] Set DBUPerIGU to M2 pitch 580.
+[06/24 13:51:07     20s] **WARN: (IMPLF-200):	Pin 'A' in macro 'ANTENNA' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[06/24 13:51:07     20s] Type 'man IMPLF-200' for more detail.
+[06/24 13:51:07     20s] 
+##  Check design process and node:  
+##  Both design process and tech node are not set.
+
+[06/24 13:51:07     20s] Loading view definition file from /home/vlsi20/System_Verilog/Day15/Memory/Physical_Design/memory_routing.enc.dat/viewDefinition.tcl
+[06/24 13:51:07     20s] Reading fast timing library '/home/install/FOUNDRY/digital/90nm/dig/lib/fast.lib' ...
+[06/24 13:51:08     20s] Read 479 cells in library 'fast' 
+[06/24 13:51:08     20s] Reading slow timing library '/home/install/FOUNDRY/digital/90nm/dig/lib/slow.lib' ...
+[06/24 13:51:08     21s] Read 479 cells in library 'slow' 
+[06/24 13:51:08     21s] Ending "PreSetAnalysisView" (total cpu=0:00:01.0, real=0:00:01.0, peak res=1055.8M, current mem=998.9M)
+[06/24 13:51:08     21s] *** End library_loading (cpu=0.02min, real=0.02min, mem=32.0M, fe_cpu=0.36min, fe_real=0.52min, fe_mem=1058.0M) ***
+[06/24 13:51:08     21s] % Begin Load netlist data ... (date=06/24 13:51:08, mem=998.9M)
+[06/24 13:51:08     21s] *** Begin netlist parsing (mem=1058.0M) ***
+[06/24 13:51:08     21s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3XL' is defined in LEF but not in the timing library.
+[06/24 13:51:08     21s] Type 'man IMPVL-159' for more detail.
+[06/24 13:51:08     21s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3XL' is defined in LEF but not in the timing library.
+[06/24 13:51:08     21s] Type 'man IMPVL-159' for more detail.
+[06/24 13:51:08     21s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3X1' is defined in LEF but not in the timing library.
+[06/24 13:51:08     21s] Type 'man IMPVL-159' for more detail.
+[06/24 13:51:08     21s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3X1' is defined in LEF but not in the timing library.
+[06/24 13:51:08     21s] Type 'man IMPVL-159' for more detail.
+[06/24 13:51:08     21s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+[06/24 13:51:08     21s] Type 'man IMPVL-159' for more detail.
+[06/24 13:51:08     21s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+[06/24 13:51:08     21s] Type 'man IMPVL-159' for more detail.
+[06/24 13:51:08     21s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+[06/24 13:51:08     21s] Type 'man IMPVL-159' for more detail.
+[06/24 13:51:08     21s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+[06/24 13:51:08     21s] Type 'man IMPVL-159' for more detail.
+[06/24 13:51:08     21s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+[06/24 13:51:08     21s] Type 'man IMPVL-159' for more detail.
+[06/24 13:51:08     21s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+[06/24 13:51:08     21s] Type 'man IMPVL-159' for more detail.
+[06/24 13:51:08     21s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+[06/24 13:51:08     21s] Type 'man IMPVL-159' for more detail.
+[06/24 13:51:08     21s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+[06/24 13:51:08     21s] Type 'man IMPVL-159' for more detail.
+[06/24 13:51:08     21s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3XL' is defined in LEF but not in the timing library.
+[06/24 13:51:08     21s] Type 'man IMPVL-159' for more detail.
+[06/24 13:51:08     21s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3XL' is defined in LEF but not in the timing library.
+[06/24 13:51:08     21s] Type 'man IMPVL-159' for more detail.
+[06/24 13:51:08     21s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3X1' is defined in LEF but not in the timing library.
+[06/24 13:51:08     21s] Type 'man IMPVL-159' for more detail.
+[06/24 13:51:08     21s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3X1' is defined in LEF but not in the timing library.
+[06/24 13:51:08     21s] Type 'man IMPVL-159' for more detail.
+[06/24 13:51:08     21s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR2XL' is defined in LEF but not in the timing library.
+[06/24 13:51:08     21s] Type 'man IMPVL-159' for more detail.
+[06/24 13:51:08     21s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR2XL' is defined in LEF but not in the timing library.
+[06/24 13:51:08     21s] Type 'man IMPVL-159' for more detail.
+[06/24 13:51:08     21s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR2X4' is defined in LEF but not in the timing library.
+[06/24 13:51:08     21s] Type 'man IMPVL-159' for more detail.
+[06/24 13:51:08     21s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR2X4' is defined in LEF but not in the timing library.
+[06/24 13:51:08     21s] Type 'man IMPVL-159' for more detail.
+[06/24 13:51:08     21s] **WARN: (EMS-27):	Message (IMPVL-159) has exceeded the current message display limit of 20.
+[06/24 13:51:08     21s] To increase the message display limit, refer to the product command reference manual.
+[06/24 13:51:08     21s] Created 479 new cells from 2 timing libraries.
+[06/24 13:51:08     21s] Reading netlist ...
+[06/24 13:51:08     21s] Backslashed names will retain backslash and a trailing blank character.
+[06/24 13:51:08     21s] Reading verilogBinary netlist '/home/vlsi20/System_Verilog/Day15/Memory/Physical_Design/memory_routing.enc.dat/memory.v.bin'
+[06/24 13:51:08     21s] 
+[06/24 13:51:08     21s] *** Memory Usage v#1 (Current mem = 1065.055M, initial mem = 483.863M) ***
+[06/24 13:51:08     21s] *** End netlist parsing (cpu=0:00:00.0, real=0:00:00.0, mem=1065.1M) ***
+[06/24 13:51:08     21s] % End Load netlist data ... (date=06/24 13:51:08, total cpu=0:00:00.0, real=0:00:00.0, peak res=1012.9M, current mem=1012.9M)
+[06/24 13:51:08     21s] Top level cell is memory.
+[06/24 13:51:09     21s] Hooked 958 DB cells to tlib cells.
+[06/24 13:51:09     21s] Ending "BindLib:" (total cpu=0:00:00.1, real=0:00:00.0, peak res=1022.6M, current mem=1022.6M)
+[06/24 13:51:09     21s] Starting recursive module instantiation check.
+[06/24 13:51:09     21s] No recursion found.
+[06/24 13:51:09     21s] Building hierarchical netlist for Cell memory ...
+[06/24 13:51:09     21s] *** Netlist is unique.
+[06/24 13:51:09     21s] Setting Std. cell height to 5220 DBU (smallest netlist inst).
+[06/24 13:51:09     21s] ** info: there are 967 modules.
+[06/24 13:51:09     21s] ** info: there are 724 stdCell insts.
+[06/24 13:51:09     21s] 
+[06/24 13:51:09     21s] *** Memory Usage v#1 (Current mem = 1112.469M, initial mem = 483.863M) ***
+[06/24 13:51:09     21s] *info: set bottom ioPad orient R0
+[06/24 13:51:09     21s] **WARN: (IMPFP-3961):	The techSite 'pad' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[06/24 13:51:09     21s] Type 'man IMPFP-3961' for more detail.
+[06/24 13:51:09     21s] **WARN: (IMPFP-3961):	The techSite 'corner' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[06/24 13:51:09     21s] Type 'man IMPFP-3961' for more detail.
+[06/24 13:51:09     21s] Horizontal Layer M1 offset = 290 (derived)
+[06/24 13:51:09     21s] Vertical Layer M2 offset = 290 (derived)
+[06/24 13:51:09     21s] Start create_tracks
+[06/24 13:51:09     21s] Generated pitch 0.29 in Metal8 is different from 0.87 defined in technology file in unpreferred direction.
+[06/24 13:51:09     21s] Loading preference file /home/vlsi20/System_Verilog/Day15/Memory/Physical_Design/memory_routing.enc.dat/gui.pref.tcl ...
+[06/24 13:51:09     21s] **WARN: (IMPOPT-3602):	The specified path group name reg2reg is not defined.
+[06/24 13:51:09     21s] Type 'man IMPOPT-3602' for more detail.
+[06/24 13:51:09     21s] Effort level <high> specified for reg2reg path_group
+[06/24 13:51:09     21s] #WARNING (NRIF-90) Option setNanoRouteMode -routeBottomRoutingLayer is obsolete. It will continue to work for the current release. To ensure compatibility with future releases, use option setDesignMode -bottomRoutingLayer instead.
+[06/24 13:51:09     21s] #WARNING (NRIF-91) Option setNanoRouteMode -routeTopRoutingLayer is obsolete. It will continue to work for the current release. To ensure compatibility with future releases, use option setDesignMode -topRoutingLayer instead.
+[06/24 13:51:09     21s] addRing command will ignore shorts while creating rings.
+[06/24 13:51:09     21s] addRing command will disallow rings to go over rows.
+[06/24 13:51:09     21s] addRing command will consider rows while creating rings.
+[06/24 13:51:09     21s] The ring targets are set to core/block ring wires.
+[06/24 13:51:09     21s] addStripe will allow jog to connect padcore ring and block ring.
+[06/24 13:51:09     21s] 
+[06/24 13:51:09     21s] Stripes will not extend to closest target.
+[06/24 13:51:09     21s] When breaking rings, the power planner will consider the existence of blocks.
+[06/24 13:51:09     21s] addStripe will break automatically at non-default domains when generating global stripes over the core area or default domain.
+[06/24 13:51:09     21s] The entire stripe set will break at the domain if one of the nets is not in the domain.
+[06/24 13:51:09     21s] Stripes will not be created over regions without power planning wires.
+[06/24 13:51:09     21s] Offset for stripe breaking is set to 0.
+[06/24 13:51:09     21s] Stripes will stop at the boundary of the specified area.
+[06/24 13:51:09     21s] The power planner will set stripe antenna targets to none (no trimming allowed).
+[06/24 13:51:09     21s] Change floorplan default-technical-site to 'gsclib090site'.
+[06/24 13:51:09     21s] Extraction setup Delayed 
+[06/24 13:51:09     21s] *Info: initialize multi-corner CTS.
+[06/24 13:51:09     21s] Ending "SetAnalysisView" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1288.5M, current mem=1046.7M)
+[06/24 13:51:09     21s] Tech dependent Parameter, Build TLibAnalyzer for: cellAreaConsiderPadding
+[06/24 13:51:09     21s] 
+[06/24 13:51:09     21s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign Begin ...
+[06/24 13:51:09     21s] Summary for sequential cells identification: 
+[06/24 13:51:09     21s]   Identified SBFF number: 112
+[06/24 13:51:09     21s]   Identified MBFF number: 0
+[06/24 13:51:09     21s]   Identified SB Latch number: 0
+[06/24 13:51:09     21s]   Identified MB Latch number: 0
+[06/24 13:51:09     21s]   Not identified SBFF number: 8
+[06/24 13:51:09     21s]   Not identified MBFF number: 0
+[06/24 13:51:09     21s]   Not identified SB Latch number: 0
+[06/24 13:51:09     21s]   Not identified MB Latch number: 0
+[06/24 13:51:09     21s]   Number of sequential cells which are not FFs: 32
+[06/24 13:51:09     21s] Total number of combinational cells: 317
+[06/24 13:51:09     21s] Total number of sequential cells: 152
+[06/24 13:51:09     21s] Total number of tristate cells: 10
+[06/24 13:51:09     21s] Total number of level shifter cells: 0
+[06/24 13:51:09     21s] Total number of power gating cells: 0
+[06/24 13:51:09     21s] Total number of isolation cells: 0
+[06/24 13:51:09     21s] Total number of power switch cells: 0
+[06/24 13:51:09     21s] Total number of pulse generator cells: 0
+[06/24 13:51:09     21s] Total number of always on buffers: 0
+[06/24 13:51:09     21s] Total number of retention cells: 0
+[06/24 13:51:09     21s] List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+[06/24 13:51:09     21s] Total number of usable buffers: 16
+[06/24 13:51:09     21s] List of unusable buffers:
+[06/24 13:51:09     21s] Total number of unusable buffers: 0
+[06/24 13:51:09     21s] List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX3 CLKINVX4 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+[06/24 13:51:09     21s] Total number of usable inverters: 19
+[06/24 13:51:09     21s] List of unusable inverters:
+[06/24 13:51:09     21s] Total number of unusable inverters: 0
+[06/24 13:51:09     21s] List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+[06/24 13:51:09     21s] Total number of identified usable delay cells: 8
+[06/24 13:51:09     21s] List of identified unusable delay cells:
+[06/24 13:51:09     21s] Total number of identified unusable delay cells: 0
+[06/24 13:51:09     21s] 
+[06/24 13:51:09     21s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign End ...
+[06/24 13:51:09     21s] 
+[06/24 13:51:09     21s] TimeStamp Deleting Cell Server Begin ...
+[06/24 13:51:09     21s] 
+[06/24 13:51:09     21s] TimeStamp Deleting Cell Server End ...
+[06/24 13:51:09     21s] Ending "Cell type marking" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1297.2M, current mem=1297.1M)
+[06/24 13:51:09     21s] 
+[06/24 13:51:09     21s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign Begin ...
+[06/24 13:51:09     21s] Summary for sequential cells identification: 
+[06/24 13:51:09     21s]   Identified SBFF number: 112
+[06/24 13:51:09     21s]   Identified MBFF number: 0
+[06/24 13:51:09     21s]   Identified SB Latch number: 0
+[06/24 13:51:09     21s]   Identified MB Latch number: 0
+[06/24 13:51:09     21s]   Not identified SBFF number: 8
+[06/24 13:51:09     21s]   Not identified MBFF number: 0
+[06/24 13:51:09     21s]   Not identified SB Latch number: 0
+[06/24 13:51:09     21s]   Not identified MB Latch number: 0
+[06/24 13:51:09     21s]   Number of sequential cells which are not FFs: 32
+[06/24 13:51:09     22s] 
+[06/24 13:51:09     22s] Trim Metal Layers:
+[06/24 13:51:09     22s]  Visiting view : worst_case
+[06/24 13:51:09     22s]    : PowerDomain = none : Weighted F : unweighted  = 12.10 (1.000) with rcCorner = 0
+[06/24 13:51:09     22s]    : PowerDomain = none : Weighted F : unweighted  = 11.00 (1.000) with rcCorner = -1
+[06/24 13:51:09     22s]  Visiting view : best_case
+[06/24 13:51:09     22s]    : PowerDomain = none : Weighted F : unweighted  = 35.90 (1.000) with rcCorner = 0
+[06/24 13:51:09     22s]    : PowerDomain = none : Weighted F : unweighted  = 33.00 (1.000) with rcCorner = -1
+[06/24 13:51:09     22s] 
+[06/24 13:51:09     22s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign End ...
+[06/24 13:51:09     22s] 
+[06/24 13:51:09     22s] TimeStamp Deleting Cell Server Begin ...
+[06/24 13:51:09     22s] 
+[06/24 13:51:09     22s] TimeStamp Deleting Cell Server End ...
+[06/24 13:51:09     22s] Reading floorplan file - /home/vlsi20/System_Verilog/Day15/Memory/Physical_Design/memory_routing.enc.dat/memory.fp.gz (mem = 1361.6M).
+[06/24 13:51:09     22s] % Begin Load floorplan data ... (date=06/24 13:51:09, mem=1298.6M)
+[06/24 13:51:09     22s] *info: reset 779 existing net BottomPreferredLayer and AvoidDetour
+[06/24 13:51:09     22s] Deleting old partition specification.
+[06/24 13:51:09     22s] Set FPlanBox to (0 0 272020 267380)
+[06/24 13:51:09     22s] **WARN: (IMPFP-3961):	The techSite 'pad' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[06/24 13:51:09     22s] Type 'man IMPFP-3961' for more detail.
+[06/24 13:51:09     22s] **WARN: (IMPFP-3961):	The techSite 'corner' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[06/24 13:51:09     22s] Type 'man IMPFP-3961' for more detail.
+[06/24 13:51:09     22s] Horizontal Layer M1 offset = 290 (derived)
+[06/24 13:51:09     22s] Vertical Layer M2 offset = 290 (derived)
+[06/24 13:51:09     22s] Start create_tracks
+[06/24 13:51:09     22s] Generated pitch 0.29 in Metal8 is different from 0.87 defined in technology file in unpreferred direction.
+[06/24 13:51:09     22s]  ... processed partition successfully.
+[06/24 13:51:09     22s] Reading binary special route file /home/vlsi20/System_Verilog/Day15/Memory/Physical_Design/memory_routing.enc.dat/memory.fp.spr.gz (Created by Innovus v21.15-s110_1 on Wed Jun 17 16:29:42 2026, version: 1)
+[06/24 13:51:09     22s] Convert 0 swires and 0 svias from compressed groups
+[06/24 13:51:09     22s] 16 swires and 28 svias were compressed
+[06/24 13:51:09     22s] 16 swires and 28 svias were decompressed from small or sparse groups
+[06/24 13:51:09     22s] Ending "Read special route file" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1298.6M, current mem=1298.6M)
+[06/24 13:51:09     22s] Extracting standard cell pins and blockage ...... 
+[06/24 13:51:09     22s] Pin and blockage extraction finished
+[06/24 13:51:09     22s] % End Load floorplan data ... (date=06/24 13:51:09, total cpu=0:00:00.1, real=0:00:00.0, peak res=1301.4M, current mem=1301.4M)
+[06/24 13:51:09     22s] Reading congestion map file /home/vlsi20/System_Verilog/Day15/Memory/Physical_Design/memory_routing.enc.dat/memory.route.congmap.gz ...
+[06/24 13:51:09     22s] % Begin Load SymbolTable ... (date=06/24 13:51:09, mem=1301.6M)
+[06/24 13:51:10     22s] routingBox: (0 0) (272020 267380)
+[06/24 13:51:10     22s] coreBox:    (16240 16240) (255780 251140)
+[06/24 13:51:10     22s] Un-suppress "**WARN ..." messages.
+[06/24 13:51:10     22s] % End Load SymbolTable ... (date=06/24 13:51:10, total cpu=0:00:00.0, real=0:00:01.0, peak res=1302.6M, current mem=1302.6M)
+[06/24 13:51:10     22s] Loading place ...
+[06/24 13:51:10     22s] % Begin Load placement data ... (date=06/24 13:51:10, mem=1302.6M)
+[06/24 13:51:10     22s] Reading placement file - /home/vlsi20/System_Verilog/Day15/Memory/Physical_Design/memory_routing.enc.dat/memory.place.gz.
+[06/24 13:51:10     22s] ** Reading stdCellPlacement_binary (Created by Innovus v21.15-s110_1 on Wed Jun 17 16:29:42 2026, version# 2) ...
+[06/24 13:51:10     22s] Read Views for adaptive view pruning ...
+[06/24 13:51:10     22s] Read 0 views from Binary DB for adaptive view pruning
+[06/24 13:51:10     22s] *** Checked 2 GNC rules.
+[06/24 13:51:10     22s] *** applyConnectGlobalNets disabled.
+[06/24 13:51:10     22s] *** Completed restorePlace (cpu=0:00:00.0 real=0:00:00.0 mem=1362.6M) ***
+[06/24 13:51:10     22s] Total net length = 1.181e+04 (5.710e+03 6.100e+03) (ext = 2.842e+03)
+[06/24 13:51:10     22s] % End Load placement data ... (date=06/24 13:51:10, total cpu=0:00:00.0, real=0:00:00.0, peak res=1303.4M, current mem=1303.4M)
+[06/24 13:51:10     22s] Reading PG file /home/vlsi20/System_Verilog/Day15/Memory/Physical_Design/memory_routing.enc.dat/memory.pg.gz, version#2, (Created by Innovus v21.15-s110_1 on       Wed Jun 17 16:29:42 2026)
+[06/24 13:51:10     22s] *** Completed restorePGFile (cpu=0:00:00.0 real=0:00:00.0 mem=1359.6M) ***
+[06/24 13:51:10     22s] % Begin Load routing data ... (date=06/24 13:51:10, mem=1303.7M)
+[06/24 13:51:10     22s] Reading routing file - /home/vlsi20/System_Verilog/Day15/Memory/Physical_Design/memory_routing.enc.dat/memory.route.gz.
+[06/24 13:51:10     22s] Reading Innovus routing data (Created by Innovus v21.15-s110_1 on Wed Jun 17 16:29:42 2026 Format: 20.1) ...
+[06/24 13:51:10     22s] *** Total 779 nets are successfully restored.
+[06/24 13:51:10     22s] *** Completed restoreRoute (cpu=0:00:00.0 real=0:00:00.0 mem=1360.6M) ***
+[06/24 13:51:10     22s] % End Load routing data ... (date=06/24 13:51:10, total cpu=0:00:00.0, real=0:00:00.0, peak res=1306.1M, current mem=1305.2M)
+[06/24 13:51:10     22s] TAT_INFO: restoreCongMap REAL = 1 : CPU = 0 : MEM = 0.
+[06/24 13:51:10     22s] Reading property file /home/vlsi20/System_Verilog/Day15/Memory/Physical_Design/memory_routing.enc.dat/memory.prop
+[06/24 13:51:10     22s] *** Completed restoreProperty (cpu=0:00:00.0 real=0:00:00.0 mem=1363.6M) ***
+[06/24 13:51:10     22s] Reading dirtyarea snapshot file /home/vlsi20/System_Verilog/Day15/Memory/Physical_Design/memory_routing.enc.dat/memory.db.da.gz (Create by Innovus v21.15-s110_1 on Wed Jun 17 16:29:42 2026, version: 4).
+[06/24 13:51:10     22s] Set Default Input Pin Transition as 0.1 ps.
+[06/24 13:51:11     22s] eee: readRCCornerMetaData, file read unsuccessful: /home/vlsi20/System_Verilog/Day15/Memory/Physical_Design/memory_routing.enc.dat/extraction/extractionMetaData.gz
+[06/24 13:51:11     22s] Extraction setup Started 
+[06/24 13:51:11     22s] 
+[06/24 13:51:11     22s] Trim Metal Layers:
+[06/24 13:51:11     22s] Initializing multi-corner RC extraction with 1 active RC Corners ...
+[06/24 13:51:11     22s] **WARN: (IMPEXT-6202):	In addition to the technology file, the capacitance table file is specified for all the RC corners. If the technology file  is already specified for all the RC corners, the capacitance table file is not required for preRoute and postRoute extraction. In a new session, the capacitance table files can be removed from the create_rc_corner command to enable the technology file to be used for preRoute and postRoute (effort level medium/high/signoff) extraction engines.
+[06/24 13:51:11     22s] Type 'man IMPEXT-6202' for more detail.
+[06/24 13:51:11     22s] Reading Capacitance Table File /home/vlsi20/System_Verilog/Day15/Memory/Physical_Design/memory_routing.enc.dat/libs/mmmc/gpdk090.lef.extended.CapTbl ...
+[06/24 13:51:11     22s] Cap table was created using Encounter 05.20-s112_1.
+[06/24 13:51:11     22s] Process name: gpdk090_9l.
+[06/24 13:51:11     22s] Importing multi-corner RC tables ... 
+[06/24 13:51:11     22s] Summary of Active RC-Corners : 
+[06/24 13:51:11     22s]  
+[06/24 13:51:11     22s]  Analysis View: worst_case
+[06/24 13:51:11     22s]     RC-Corner Name        : rc_corner
+[06/24 13:51:11     22s]     RC-Corner Index       : 0
+[06/24 13:51:11     22s]     RC-Corner Temperature : 125 Celsius
+[06/24 13:51:11     22s]     RC-Corner Cap Table   : '/home/vlsi20/System_Verilog/Day15/Memory/Physical_Design/memory_routing.enc.dat/libs/mmmc/gpdk090.lef.extended.CapTbl'
+[06/24 13:51:11     22s]     RC-Corner PreRoute Res Factor         : 1
+[06/24 13:51:11     22s]     RC-Corner PreRoute Cap Factor         : 1
+[06/24 13:51:11     22s]     RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+[06/24 13:51:11     22s]     RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+[06/24 13:51:11     22s]     RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+[06/24 13:51:11     22s]     RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+[06/24 13:51:11     22s]     RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+[06/24 13:51:11     22s]     RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+[06/24 13:51:11     22s]     RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel low)]
+[06/24 13:51:11     22s]     RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+[06/24 13:51:11     22s]     RC-Corner Technology file: '/home/vlsi20/System_Verilog/Day15/Memory/Physical_Design/memory_routing.enc.dat/libs/mmmc/rc_corner/gpdk090_9l.tch'
+[06/24 13:51:11     22s]  
+[06/24 13:51:11     22s]  Analysis View: best_case
+[06/24 13:51:11     22s]     RC-Corner Name        : rc_corner
+[06/24 13:51:11     22s]     RC-Corner Index       : 0
+[06/24 13:51:11     22s]     RC-Corner Temperature : 125 Celsius
+[06/24 13:51:11     22s]     RC-Corner Cap Table   : '/home/vlsi20/System_Verilog/Day15/Memory/Physical_Design/memory_routing.enc.dat/libs/mmmc/gpdk090.lef.extended.CapTbl'
+[06/24 13:51:11     22s]     RC-Corner PreRoute Res Factor         : 1
+[06/24 13:51:11     22s]     RC-Corner PreRoute Cap Factor         : 1
+[06/24 13:51:11     22s]     RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+[06/24 13:51:11     22s]     RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+[06/24 13:51:11     22s]     RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+[06/24 13:51:11     22s]     RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+[06/24 13:51:11     22s]     RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+[06/24 13:51:11     22s]     RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+[06/24 13:51:11     22s]     RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel low)]
+[06/24 13:51:11     22s]     RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+[06/24 13:51:11     22s]     RC-Corner Technology file: '/home/vlsi20/System_Verilog/Day15/Memory/Physical_Design/memory_routing.enc.dat/libs/mmmc/rc_corner/gpdk090_9l.tch'
+[06/24 13:51:11     22s] 
+[06/24 13:51:11     22s] Trim Metal Layers:
+[06/24 13:51:11     22s] LayerId::1 widthSet size::4
+[06/24 13:51:11     22s] LayerId::2 widthSet size::4
+[06/24 13:51:11     22s] LayerId::3 widthSet size::4
+[06/24 13:51:11     22s] LayerId::4 widthSet size::4
+[06/24 13:51:11     22s] LayerId::5 widthSet size::4
+[06/24 13:51:11     22s] LayerId::6 widthSet size::4
+[06/24 13:51:11     22s] LayerId::7 widthSet size::4
+[06/24 13:51:11     22s] LayerId::8 widthSet size::4
+[06/24 13:51:11     22s] LayerId::9 widthSet size::3
+[06/24 13:51:11     22s] Updating RC grid for preRoute extraction ...
+[06/24 13:51:11     22s] eee: pegSigSF::1.070000
+[06/24 13:51:11     22s] Initializing multi-corner capacitance tables ... 
+[06/24 13:51:11     22s] Initializing multi-corner resistance tables ...
+[06/24 13:51:11     22s] eee: l::1 avDens::0.099091 usedTrk::267.546397 availTrk::2700.000000 sigTrk::267.546397
+[06/24 13:51:11     22s] eee: l::2 avDens::0.165851 usedTrk::432.871187 availTrk::2610.000000 sigTrk::432.871187
+[06/24 13:51:11     22s] eee: l::3 avDens::0.140136 usedTrk::378.367569 availTrk::2700.000000 sigTrk::378.367569
+[06/24 13:51:11     22s] eee: l::4 avDens::0.030456 usedTrk::68.527088 availTrk::2250.000000 sigTrk::68.527088
+[06/24 13:51:11     22s] eee: l::5 avDens::0.017064 usedTrk::15.357605 availTrk::900.000000 sigTrk::15.357605
+[06/24 13:51:11     22s] eee: l::6 avDens::0.000247 usedTrk::0.022222 availTrk::90.000000 sigTrk::0.022222
+[06/24 13:51:11     22s] eee: l::7 avDens::0.014370 usedTrk::6.466379 availTrk::450.000000 sigTrk::6.466379
+[06/24 13:51:11     22s] eee: l::8 avDens::0.245235 usedTrk::264.854331 availTrk::1080.000000 sigTrk::264.854331
+[06/24 13:51:11     22s] eee: l::9 avDens::0.252409 usedTrk::272.602013 availTrk::1080.000000 sigTrk::272.602013
+[06/24 13:51:11     22s] {RT rc_corner 0 9 9 {8 0} 1}
+[06/24 13:51:11     22s] eee: LAM: n=40 LLS=2-3 HLS=3-5 rDens=0.292332 uaWl=1.000000 uaWlH=0.089504 aWlH=0.000000 lMod=0 pMax=0.809700 pMod=83 wcR=0.700000 newSi=0.001600 wHLS=1.750000 siPrev=0 viaL=0.000000
+[06/24 13:51:11     22s] Start generating vias ..
+[06/24 13:51:11     22s] #create default rule from bind_ndr_rule rule=0x7fd17d4b9450 0x7fd1662d8ff0
+[06/24 13:51:11     22s] ### import design signature (1): route=1 fixed_route=1 flt_obj=0 vio=1905142130 swire=1 shield_wire=1 net_attr=1 dirty_area=0 del_dirty_area=0 cell=0 placement=0 pin_access=1 inst_pattern=1
+[06/24 13:51:11     22s] #Skip building auto via since it is not turned on.
+[06/24 13:51:11     22s] Extracting standard cell pins and blockage ...... 
+[06/24 13:51:11     22s] Pin and blockage extraction finished
+[06/24 13:51:11     22s] Via generation completed.
+[06/24 13:51:11     22s] % Begin Load power constraints ... (date=06/24 13:51:11, mem=1321.1M)
+[06/24 13:51:11     22s] % End Load power constraints ... (date=06/24 13:51:11, total cpu=0:00:00.0, real=0:00:00.0, peak res=1328.1M, current mem=1328.1M)
+[06/24 13:51:11     22s] % Begin load AAE data ... (date=06/24 13:51:11, mem=1344.5M)
+[06/24 13:51:11     23s] AAE DB initialization (MEM=1421.1 CPU=0:00:00.0 REAL=0:00:00.0) 
+[06/24 13:51:12     23s] % End load AAE data ... (date=06/24 13:51:11, total cpu=0:00:00.6, real=0:00:01.0, peak res=1351.1M, current mem=1351.1M)
+[06/24 13:51:12     23s] Restoring CCOpt config...
+[06/24 13:51:12     23s] 
+[06/24 13:51:12     23s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign Begin ...
+[06/24 13:51:12     23s] Summary for sequential cells identification: 
+[06/24 13:51:12     23s]   Identified SBFF number: 112
+[06/24 13:51:12     23s]   Identified MBFF number: 0
+[06/24 13:51:12     23s]   Identified SB Latch number: 0
+[06/24 13:51:12     23s]   Identified MB Latch number: 0
+[06/24 13:51:12     23s]   Not identified SBFF number: 8
+[06/24 13:51:12     23s]   Not identified MBFF number: 0
+[06/24 13:51:12     23s]   Not identified SB Latch number: 0
+[06/24 13:51:12     23s]   Not identified MB Latch number: 0
+[06/24 13:51:12     23s]   Number of sequential cells which are not FFs: 32
+[06/24 13:51:12     23s]  Visiting view : worst_case
+[06/24 13:51:12     23s]    : PowerDomain = none : Weighted F : unweighted  = 12.10 (1.000) with rcCorner = 0
+[06/24 13:51:12     23s]    : PowerDomain = none : Weighted F : unweighted  = 11.00 (1.000) with rcCorner = -1
+[06/24 13:51:12     23s]  Visiting view : best_case
+[06/24 13:51:12     23s]    : PowerDomain = none : Weighted F : unweighted  = 36.00 (1.000) with rcCorner = 0
+[06/24 13:51:12     23s]    : PowerDomain = none : Weighted F : unweighted  = 33.00 (1.000) with rcCorner = -1
+[06/24 13:51:12     23s] 
+[06/24 13:51:12     23s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign End ...
+[06/24 13:51:12     23s]   Extracting original clock gating for clk...
+[06/24 13:51:12     23s]     clock_tree clk contains 384 sinks and 0 clock gates.
+[06/24 13:51:12     23s]   Extracting original clock gating for clk done.
+[06/24 13:51:12     23s]   The skew group clk/sdc was created. It contains 384 sinks and 1 sources.
+[06/24 13:51:12     23s] Restoring CCOpt config done.
+[06/24 13:51:12     23s] 
+[06/24 13:51:12     23s] TimeStamp Deleting Cell Server Begin ...
+[06/24 13:51:12     23s] 
+[06/24 13:51:12     23s] TimeStamp Deleting Cell Server End ...
+[06/24 13:51:12     23s] 
+[06/24 13:51:12     23s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign Begin ...
+[06/24 13:51:12     23s] Summary for sequential cells identification: 
+[06/24 13:51:12     23s]   Identified SBFF number: 112
+[06/24 13:51:12     23s]   Identified MBFF number: 0
+[06/24 13:51:12     23s]   Identified SB Latch number: 0
+[06/24 13:51:12     23s]   Identified MB Latch number: 0
+[06/24 13:51:12     23s]   Not identified SBFF number: 8
+[06/24 13:51:12     23s]   Not identified MBFF number: 0
+[06/24 13:51:12     23s]   Not identified SB Latch number: 0
+[06/24 13:51:12     23s]   Not identified MB Latch number: 0
+[06/24 13:51:12     23s]   Number of sequential cells which are not FFs: 32
+[06/24 13:51:12     23s] Total number of combinational cells: 317
+[06/24 13:51:12     23s] Total number of sequential cells: 152
+[06/24 13:51:12     23s] Total number of tristate cells: 10
+[06/24 13:51:12     23s] Total number of level shifter cells: 0
+[06/24 13:51:12     23s] Total number of power gating cells: 0
+[06/24 13:51:12     23s] Total number of isolation cells: 0
+[06/24 13:51:12     23s] Total number of power switch cells: 0
+[06/24 13:51:12     23s] Total number of pulse generator cells: 0
+[06/24 13:51:12     23s] Total number of always on buffers: 0
+[06/24 13:51:12     23s] Total number of retention cells: 0
+[06/24 13:51:12     23s] List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+[06/24 13:51:12     23s] Total number of usable buffers: 16
+[06/24 13:51:12     23s] List of unusable buffers:
+[06/24 13:51:12     23s] Total number of unusable buffers: 0
+[06/24 13:51:12     23s] List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX3 CLKINVX4 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+[06/24 13:51:12     23s] Total number of usable inverters: 19
+[06/24 13:51:12     23s] List of unusable inverters:
+[06/24 13:51:12     23s] Total number of unusable inverters: 0
+[06/24 13:51:12     23s] List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+[06/24 13:51:12     23s] Total number of identified usable delay cells: 8
+[06/24 13:51:12     23s] List of identified unusable delay cells:
+[06/24 13:51:12     23s] Total number of identified unusable delay cells: 0
+[06/24 13:51:12     23s] 
+[06/24 13:51:12     23s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign End ...
+[06/24 13:51:12     23s] 
+[06/24 13:51:12     23s] TimeStamp Deleting Cell Server Begin ...
+[06/24 13:51:12     23s] 
+[06/24 13:51:12     23s] TimeStamp Deleting Cell Server End ...
+[06/24 13:51:12     23s] **WARN: (IMPCTE-107):	The following globals have been obsoleted since version . They will be removed in the next release. 
+[06/24 13:51:12     23s] timing_enable_separate_device_slew_effect_sensitivities
+[06/24 13:51:12     23s] #% End load design ... (date=06/24 13:51:12, total cpu=0:00:03.8, real=0:00:05.0, peak res=1375.1M, current mem=1356.9M)
+[06/24 13:51:12     23s] 
+[06/24 13:51:12     23s] *** Summary of all messages that are not suppressed in this session:
+[06/24 13:51:12     23s] Severity  ID               Count  Summary                                  
+[06/24 13:51:12     23s] WARNING   IMPLF-200            1  Pin '%s' in macro '%s' has no ANTENNAGAT...
+[06/24 13:51:12     23s] WARNING   IMPLF-105            2  The layer '%s' specified in SAMENET spac...
+[06/24 13:51:12     23s] WARNING   IMPFP-3961           4  The techSite '%s' has no related standar...
+[06/24 13:51:12     23s] WARNING   IMPEXT-6202          1  In addition to the technology file, the ...
+[06/24 13:51:12     23s] WARNING   IMPVL-159          958  Pin '%s' of cell '%s' is defined in LEF ...
+[06/24 13:51:12     23s] WARNING   IMPOPT-3602          1  The specified path group name %s is not ...
+[06/24 13:51:12     23s] WARNING   IMPCTE-107           1  The following globals have been obsolete...
+[06/24 13:51:12     23s] *** Message Summary: 968 warning(s), 0 error(s)
+[06/24 13:51:12     23s] 
+[06/24 13:51:12     23s] <CMD> setDrawView fplan
+[06/24 13:51:12     23s] <CMD> encMessage warning 1
+[06/24 13:51:12     23s] <CMD> encMessage debug 0
+[06/24 13:51:16     23s] <CMD> fit
+[06/24 13:51:22     24s] <CMD> setDrawView place
+[06/24 13:51:23     24s] <CMD> zoomBox -60.16750 1.65500 195.74000 126.65500
+[06/24 13:51:23     24s] <CMD> zoomBox -11.27200 19.88950 145.88750 96.65550
+[06/24 13:51:24     24s] <CMD> zoomBox -25.00500 14.76800 159.88900 105.08100
+[06/24 13:51:25     24s] <CMD> zoomBox -60.16850 1.65450 195.74000 126.65500
+[06/24 13:51:26     24s] <CMD> zoomBox -82.53000 -6.68550 218.53900 140.37450
+[06/24 13:51:56     26s] <CMD> reset_parasitics
+[06/24 13:51:56     26s] Reset Parastics called with the command reset_parasiticsPerforming RC Extraction ...
+[06/24 13:51:56     26s] <CMD> extractRC
+[06/24 13:51:56     26s] Extraction called for design 'memory' of instances=814 and nets=779 using extraction engine 'preRoute' .
+[06/24 13:51:56     26s] **WARN: (IMPEXT-3530):	The process node is not set. Use the command setDesignMode -process <process node> prior to extraction for maximum accuracy and optimal automatic threshold setting.
+[06/24 13:51:56     26s] Type 'man IMPEXT-3530' for more detail.
+[06/24 13:51:56     26s] PreRoute RC Extraction called for design memory.
+[06/24 13:51:56     26s] RC Extraction called in multi-corner(1) mode.
+[06/24 13:51:56     26s] RCMode: PreRoute
+[06/24 13:51:56     26s]       RC Corner Indexes            0   
+[06/24 13:51:56     26s] Capacitance Scaling Factor   : 1.00000 
+[06/24 13:51:56     26s] Resistance Scaling Factor    : 1.00000 
+[06/24 13:51:56     26s] Clock Cap. Scaling Factor    : 1.00000 
+[06/24 13:51:56     26s] Clock Res. Scaling Factor    : 1.00000 
+[06/24 13:51:56     26s] Shrink Factor                : 1.00000
+[06/24 13:51:56     26s] PreRoute extraction is honoring NDR/Shielding/ExtraSpace for clock nets.
+[06/24 13:51:56     26s] Using capacitance table file ...
+[06/24 13:51:56     26s] 
+[06/24 13:51:56     26s] Trim Metal Layers:
+[06/24 13:51:56     26s] LayerId::1 widthSet size::4
+[06/24 13:51:56     26s] LayerId::2 widthSet size::4
+[06/24 13:51:56     26s] LayerId::3 widthSet size::4
+[06/24 13:51:56     26s] LayerId::4 widthSet size::4
+[06/24 13:51:56     26s] LayerId::5 widthSet size::4
+[06/24 13:51:56     26s] LayerId::6 widthSet size::4
+[06/24 13:51:56     26s] LayerId::7 widthSet size::4
+[06/24 13:51:56     26s] LayerId::8 widthSet size::4
+[06/24 13:51:56     26s] LayerId::9 widthSet size::3
+[06/24 13:51:56     26s] Updating RC grid for preRoute extraction ...
+[06/24 13:51:56     26s] eee: pegSigSF::1.070000
+[06/24 13:51:56     26s] Initializing multi-corner capacitance tables ... 
+[06/24 13:51:56     26s] Initializing multi-corner resistance tables ...
+[06/24 13:51:56     26s] eee: l::1 avDens::0.099091 usedTrk::267.546397 availTrk::2700.000000 sigTrk::267.546397
+[06/24 13:51:56     26s] eee: l::2 avDens::0.165851 usedTrk::432.871187 availTrk::2610.000000 sigTrk::432.871187
+[06/24 13:51:56     26s] eee: l::3 avDens::0.140136 usedTrk::378.367569 availTrk::2700.000000 sigTrk::378.367569
+[06/24 13:51:56     26s] eee: l::4 avDens::0.030456 usedTrk::68.527088 availTrk::2250.000000 sigTrk::68.527088
+[06/24 13:51:56     26s] eee: l::5 avDens::0.017064 usedTrk::15.357605 availTrk::900.000000 sigTrk::15.357605
+[06/24 13:51:56     26s] eee: l::6 avDens::0.000247 usedTrk::0.022222 availTrk::90.000000 sigTrk::0.022222
+[06/24 13:51:56     26s] eee: l::7 avDens::0.014370 usedTrk::6.466379 availTrk::450.000000 sigTrk::6.466379
+[06/24 13:51:56     26s] eee: l::8 avDens::0.245235 usedTrk::264.854331 availTrk::1080.000000 sigTrk::264.854331
+[06/24 13:51:56     26s] eee: l::9 avDens::0.252409 usedTrk::272.602013 availTrk::1080.000000 sigTrk::272.602013
+[06/24 13:51:56     26s] {RT rc_corner 0 9 9 {8 0} 1}
+[06/24 13:51:56     26s] eee: LAM: n=40 LLS=2-3 HLS=3-5 rDens=0.292332 uaWl=1.000000 uaWlH=0.089504 aWlH=0.000000 lMod=0 pMax=0.809700 pMod=83 wcR=0.700000 newSi=0.001600 wHLS=1.750000 siPrev=0 viaL=0.000000
+[06/24 13:51:56     26s] PreRoute RC Extraction DONE (CPU Time: 0:00:00.0  Real Time: 0:00:00.0  MEM: 1634.133M)
+[06/24 13:51:56     26s] <CMD> rcOut -spef memory.spef -rc_corner rc_corner
+[06/24 13:52:00     27s] <CMD> all_hold_analysis_views 
+[06/24 13:52:00     27s] <CMD> all_setup_analysis_views 
+[06/24 13:52:09     27s] <CMD> write_sdf  -ideal_clock_network memory.sdf
+[06/24 13:52:09     27s] **WARN: (SDF-808):	The software is currently operating in a high performance mode which optimizes the handling of multiple timing arcs between input and output pin pairs. With the current settings, the SDF file generated will contain the same delay information for all of these arcs. To have the SDF recalculated with explicit pin pair data, you should use the option '-recompute_delay_calc'. This setting is recommended for generating SDF for functional  simulation applications.
+[06/24 13:52:09     27s] AAE_INFO: opIsDesignInPostRouteState() is 1
+[06/24 13:52:09     27s] #################################################################################
+[06/24 13:52:09     27s] # Design Stage: PostRoute
+[06/24 13:52:09     27s] # Design Name: memory
+[06/24 13:52:09     27s] # Design Mode: 90nm
+[06/24 13:52:09     27s] # Analysis Mode: MMMC Non-OCV 
+[06/24 13:52:09     27s] # Parasitics Mode: No SPEF/RCDB 
+[06/24 13:52:09     27s] # Signoff Settings: SI Off 
+[06/24 13:52:09     27s] #################################################################################
+[06/24 13:52:09     27s] Topological Sorting (REAL = 0:00:00.0, MEM = 1716.2M, InitMEM = 1715.2M)
+[06/24 13:52:09     27s] Start delay calculation (fullDC) (1 T). (MEM=1716.19)
+[06/24 13:52:09     27s] Start AAE Lib Loading. (MEM=1727.8)
+[06/24 13:52:09     27s] End AAE Lib Loading. (MEM=1765.95 CPU=0:00:00.0 Real=0:00:00.0)
+[06/24 13:52:09     27s] End AAE Lib Interpolated Model. (MEM=1765.95 CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[06/24 13:52:09     27s] Total number of fetched objects 777
+[06/24 13:52:09     28s] Total number of fetched objects 777
+[06/24 13:52:09     28s] End Timing Check Calculation. (CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[06/24 13:52:10     28s] End Timing Check Calculation. (CPU Time=0:00:00.0, Real Time=0:00:01.0)
+[06/24 13:52:10     28s] End delay calculation. (MEM=1882.94 CPU=0:00:00.3 REAL=0:00:01.0)
+[06/24 13:52:10     28s] End delay calculation (fullDC). (MEM=1882.94 CPU=0:00:00.4 REAL=0:00:01.0)
+[06/24 13:52:10     28s] *** CDM Built up (cpu=0:00:00.5  real=0:00:01.0  mem= 1882.9M) ***
+[06/24 13:52:21     29s] <CMD> getAnalysisMode -checkType -quiet
+[06/24 13:52:24     29s] <CMD> get_time_unit
+[06/24 13:52:24     29s] <CMD> report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -late > top.mtarpt
+[06/24 13:52:24     29s] AAE_INFO: opIsDesignInPostRouteState() is 1
+[06/24 13:52:24     29s] #################################################################################
+[06/24 13:52:24     29s] # Design Stage: PostRoute
+[06/24 13:52:24     29s] # Design Name: memory
+[06/24 13:52:24     29s] # Design Mode: 90nm
+[06/24 13:52:24     29s] # Analysis Mode: MMMC Non-OCV 
+[06/24 13:52:24     29s] # Parasitics Mode: No SPEF/RCDB 
+[06/24 13:52:24     29s] # Signoff Settings: SI Off 
+[06/24 13:52:24     29s] #################################################################################
+[06/24 13:52:24     29s] Calculate delays in BcWc mode...
+[06/24 13:52:24     29s] Topological Sorting (REAL = 0:00:00.0, MEM = 1863.3M, InitMEM = 1863.3M)
+[06/24 13:52:24     29s] Start delay calculation (fullDC) (1 T). (MEM=1863.33)
+[06/24 13:52:24     29s] End AAE Lib Interpolated Model. (MEM=1874.84 CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[06/24 13:52:25     29s] Total number of fetched objects 777
+[06/24 13:52:25     29s] End Timing Check Calculation. (CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[06/24 13:52:25     29s] End delay calculation. (MEM=1874.84 CPU=0:00:00.1 REAL=0:00:01.0)
+[06/24 13:52:25     29s] End delay calculation (fullDC). (MEM=1874.84 CPU=0:00:00.1 REAL=0:00:01.0)
+[06/24 13:52:25     29s] *** CDM Built up (cpu=0:00:00.2  real=0:00:01.0  mem= 1874.8M) ***
+[06/24 13:52:25     29s] <CMD> load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+[06/24 13:52:25     29s] Parsing file top.mtarpt...
+[06/24 13:53:17     33s] Loading  (memory)
+[06/24 13:53:17     33s] Traverse HInst (memory)
+[06/24 13:53:44     35s] <CMD> ctd_win -side none -id ctd_window
+[06/24 13:53:44     35s] Clock tree timing engine global stage delay update for max_corner:setup.late...
+[06/24 13:53:44     35s] End AAE Lib Interpolated Model. (MEM=1874.84 CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[06/24 13:53:44     35s] Clock tree timing engine global stage delay update for max_corner:setup.late done. (took cpu=0:00:00.0 real=0:00:00.0)
+[06/24 13:53:45     35s] Tech dependent Parameter, Build TLibAnalyzer for: cellAreaConsiderPadding
+[06/24 13:53:45     35s] 
+[06/24 13:53:45     35s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) Begin ...
+[06/24 13:53:45     35s] Summary for sequential cells identification: 
+[06/24 13:53:45     35s]   Identified SBFF number: 112
+[06/24 13:53:45     35s]   Identified MBFF number: 0
+[06/24 13:53:45     35s]   Identified SB Latch number: 0
+[06/24 13:53:45     35s]   Identified MB Latch number: 0
+[06/24 13:53:45     35s]   Not identified SBFF number: 8
+[06/24 13:53:45     35s]   Not identified MBFF number: 0
+[06/24 13:53:45     35s]   Not identified SB Latch number: 0
+[06/24 13:53:45     35s]   Not identified MB Latch number: 0
+[06/24 13:53:45     35s]   Number of sequential cells which are not FFs: 32
+[06/24 13:53:45     35s]  Visiting view : worst_case
+[06/24 13:53:45     35s]    : PowerDomain = none : Weighted F : unweighted  = 12.10 (1.000) with rcCorner = 0
+[06/24 13:53:45     35s]    : PowerDomain = none : Weighted F : unweighted  = 11.00 (1.000) with rcCorner = -1
+[06/24 13:53:45     35s]  Visiting view : best_case
+[06/24 13:53:45     35s]    : PowerDomain = none : Weighted F : unweighted  = 36.00 (1.000) with rcCorner = 0
+[06/24 13:53:45     35s]    : PowerDomain = none : Weighted F : unweighted  = 33.00 (1.000) with rcCorner = -1
+[06/24 13:53:45     35s] TLC MultiMap info (StdDelay):
+[06/24 13:53:45     35s]   : min_corner + slow + 1 + no RcCorner := 33ps
+[06/24 13:53:45     35s]   : max_corner + fast + 1 + no RcCorner := 11ps
+[06/24 13:53:45     35s]   : min_corner + slow + 1 + rc_corner := 36ps
+[06/24 13:53:45     35s]   : max_corner + fast + 1 + rc_corner := 12.1ps
+[06/24 13:53:45     35s]  Setting StdDelay to: 12.1ps
+[06/24 13:53:45     35s] 
+[06/24 13:53:45     35s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) End ...
+[06/24 13:54:25     38s] <CMD> getAnalysisMode -checkType -quiet
+[06/24 13:54:29     38s] <CMD> get_time_unit
+[06/24 13:54:29     38s] <CMD> report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -early > top.mtarpt
+[06/24 13:54:29     38s] AAE_INFO: opIsDesignInPostRouteState() is 1
+[06/24 13:54:29     38s] #################################################################################
+[06/24 13:54:29     38s] # Design Stage: PostRoute
+[06/24 13:54:29     38s] # Design Name: memory
+[06/24 13:54:29     38s] # Design Mode: 90nm
+[06/24 13:54:29     38s] # Analysis Mode: MMMC Non-OCV 
+[06/24 13:54:29     38s] # Parasitics Mode: No SPEF/RCDB 
+[06/24 13:54:29     38s] # Signoff Settings: SI Off 
+[06/24 13:54:29     38s] #################################################################################
+[06/24 13:54:29     38s] Calculate delays in BcWc mode...
+[06/24 13:54:29     38s] Topological Sorting (REAL = 0:00:00.0, MEM = 1914.4M, InitMEM = 1914.4M)
+[06/24 13:54:29     38s] Start delay calculation (fullDC) (1 T). (MEM=1914.35)
+[06/24 13:54:29     38s] End AAE Lib Interpolated Model. (MEM=1925.87 CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[06/24 13:54:29     39s] Total number of fetched objects 777
+[06/24 13:54:29     39s] End Timing Check Calculation. (CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[06/24 13:54:29     39s] End delay calculation. (MEM=1967.56 CPU=0:00:00.1 REAL=0:00:00.0)
+[06/24 13:54:29     39s] End delay calculation (fullDC). (MEM=1967.56 CPU=0:00:00.2 REAL=0:00:00.0)
+[06/24 13:54:29     39s] *** CDM Built up (cpu=0:00:00.2  real=0:00:00.0  mem= 1967.6M) ***
+[06/24 13:54:29     39s] <CMD> load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+[06/24 13:54:29     39s] Parsing file top.mtarpt...
+[06/24 13:55:18     43s] <CMD> zoomBox -44.02350 31.94600 173.49950 138.19700
+[06/24 13:55:19     43s] <CMD> zoomBox -28.98500 47.03300 155.91000 137.34650
+[06/24 13:55:19     43s] <CMD> zoomBox -16.28450 60.37350 140.87600 137.14000
+[06/24 13:55:20     43s] <CMD> zoomBox 3.68600 81.35150 117.23500 136.81550
+[06/24 13:55:20     43s] <CMD> zoomBox 23.75050 102.42700 93.48400 136.48900
+[06/24 13:55:20     43s] <CMD> zoomBox 32.61150 111.73500 82.99450 136.34500
+[06/24 13:55:21     43s] <CMD> zoomBox 41.51350 121.08600 72.45700 136.20050
+[06/24 13:55:22     43s] <CMD> zoomBox 45.44550 125.21600 67.80250 136.13650
+[06/24 13:55:22     44s] <CMD> zoomBox 50.62550 128.75700 62.29600 134.45750
+[06/24 13:55:23     44s] <CMD> zoomBox 52.19550 129.83000 60.62750 133.94850
+[06/24 13:55:24     44s] <CMD> zoomBox 50.62550 128.75700 62.29600 134.45750
+[06/24 13:55:25     44s] <CMD> zoomBox 52.13700 130.11950 60.56900 134.23800
+[06/24 13:55:25     44s] <CMD> zoomBox 52.72650 130.65150 59.89400 134.15250
+[06/24 13:55:26     44s] <CMD> panPage -1 0
+[06/24 13:55:26     44s] <CMD> panPage -1 0
+[06/24 13:55:28     44s] <CMD> panPage -1 0
+[06/24 13:55:28     44s] <CMD> panPage -1 0
+[06/24 13:55:28     44s] <CMD> panPage -1 0
+[06/24 13:55:29     44s] <CMD> panPage -1 0
+[06/24 13:55:30     44s] <CMD> panPage -1 0
+[06/24 13:55:31     44s] <CMD> panPage -1 0
+[06/24 13:55:31     44s] <CMD> panPage -1 0
+[06/24 13:55:31     44s] <CMD> panPage -1 0
+[06/24 13:55:32     44s] <CMD> panPage -1 0
+[06/24 13:55:32     44s] <CMD> panPage -1 0
+[06/24 13:55:33     44s] <CMD> panPage -1 0
+[06/24 13:55:33     44s] <CMD> panPage -1 0
+[06/24 13:55:33     44s] <CMD> panPage -1 0
+[06/24 13:55:34     44s] <CMD> panPage -1 0
+[06/24 13:55:34     44s] <CMD> panPage -1 0
+[06/24 13:55:34     44s] <CMD> panPage -1 0
+[06/24 13:55:34     44s] <CMD> panPage -1 0
+[06/24 13:55:35     45s] <CMD> panPage -1 0
+[06/24 13:55:35     45s] <CMD> panPage -1 0
+[06/24 13:55:35     45s] <CMD> panPage -1 0
+[06/24 13:55:35     45s] <CMD> panPage -1 0
+[06/24 13:55:35     45s] <CMD> panPage -1 0
+[06/24 13:55:36     45s] <CMD> panPage -1 0
+[06/24 13:55:37     45s] <CMD> panPage 1 0
+[06/24 13:55:37     45s] <CMD> panPage 1 0
+[06/24 13:55:37     45s] <CMD> panPage 1 0
+[06/24 13:55:38     45s] <CMD> panPage 1 0
+[06/24 13:55:38     45s] <CMD> panPage 1 0
+[06/24 13:55:38     45s] <CMD> panPage 1 0
+[06/24 13:55:38     45s] <CMD> panPage 1 0
+[06/24 13:55:38     45s] <CMD> panPage 1 0
+[06/24 13:55:38     45s] <CMD> panPage 1 0
+[06/24 13:55:38     45s] <CMD> panPage 1 0
+[06/24 13:55:38     45s] <CMD> panPage 1 0
+[06/24 13:55:38     45s] <CMD> panPage 1 0
+[06/24 13:55:38     45s] <CMD> panPage 1 0
+[06/24 13:55:38     45s] <CMD> panPage 1 0
+[06/24 13:55:38     45s] <CMD> panPage 1 0
+[06/24 13:55:38     45s] <CMD> panPage 1 0
+[06/24 13:55:38     45s] <CMD> panPage 1 0
+[06/24 13:55:38     45s] <CMD> panPage 1 0
+[06/24 13:55:38     45s] <CMD> panPage 1 0
+[06/24 13:55:38     45s] <CMD> panPage 1 0
+[06/24 13:55:38     45s] <CMD> panPage 1 0
+[06/24 13:55:38     45s] <CMD> panPage 1 0
+[06/24 13:55:38     45s] <CMD> panPage 1 0
+[06/24 13:55:39     45s] <CMD> panPage 1 0
+[06/24 13:55:39     45s] <CMD> panPage 1 0
+[06/24 13:55:39     45s] <CMD> panPage 1 0
+[06/24 13:55:39     45s] <CMD> panPage 1 0
+[06/24 13:55:39     45s] <CMD> panPage 1 0
+[06/24 13:55:39     45s] <CMD> panPage 1 0
+[06/24 13:55:39     45s] <CMD> panPage 1 0
+[06/24 13:55:39     45s] <CMD> panPage 1 0
+[06/24 13:55:40     45s] <CMD> panPage 1 0
+[06/24 13:55:40     45s] <CMD> panPage 1 0
+[06/24 13:55:41     45s] <CMD> panPage 1 0
+[06/24 13:55:41     45s] <CMD> panPage 1 0
+[06/24 13:55:41     45s] <CMD> panPage 1 0
+[06/24 13:55:42     45s] <CMD> panPage 1 0
+[06/24 13:55:43     45s] <CMD> panPage 1 0
+[06/24 13:55:44     45s] <CMD> panPage 1 0
+[06/24 13:55:44     45s] <CMD> panPage 1 0
+[06/24 13:55:45     45s] <CMD> panPage 1 0
+[06/24 13:55:45     45s] <CMD> panPage 1 0
+[06/24 13:55:46     45s] <CMD> panPage 1 0
+[06/24 13:55:46     45s] <CMD> panPage 1 0
+[06/24 13:55:46     45s] <CMD> panPage 1 0
+[06/24 13:55:47     45s] <CMD> panPage 1 0
+[06/24 13:55:47     46s] <CMD> panPage 1 0
+[06/24 13:55:47     46s] <CMD> panPage 1 0
+[06/24 13:55:47     46s] <CMD> panPage 1 0
+[06/24 13:55:47     46s] <CMD> panPage 1 0
+[06/24 13:55:48     46s] <CMD> panPage 1 0
+[06/24 13:55:48     46s] <CMD> panPage 1 0
+[06/24 13:55:48     46s] <CMD> panPage 1 0
+[06/24 13:55:48     46s] <CMD> panPage 1 0
+[06/24 13:55:49     46s] <CMD> panPage 1 0
+[06/24 13:55:49     46s] <CMD> panPage 1 0
+[06/24 13:55:49     46s] <CMD> panPage 1 0
+[06/24 13:55:49     46s] <CMD> panPage 1 0
+[06/24 13:55:49     46s] <CMD> panPage 1 0
+[06/24 13:55:50     46s] <CMD> panPage 1 0
+[06/24 13:55:50     46s] <CMD> panPage 1 0
+[06/24 13:55:50     46s] <CMD> panPage 1 0
+[06/24 13:55:51     46s] <CMD> panPage 0 -1
+[06/24 13:55:51     46s] <CMD> panPage 0 -1
+[06/24 13:55:52     46s] <CMD> panPage 0 -1
+[06/24 13:55:52     46s] <CMD> panPage 0 -1
+[06/24 13:55:52     46s] <CMD> panPage 0 -1
+[06/24 13:55:52     46s] <CMD> panPage 0 -1
+[06/24 13:55:52     46s] <CMD> panPage 0 -1
+[06/24 13:55:53     46s] <CMD> panPage 0 -1
+[06/24 13:55:53     46s] <CMD> panPage 0 -1
+[06/24 13:55:53     46s] <CMD> panPage 0 -1
+[06/24 13:55:53     46s] <CMD> panPage 0 -1
+[06/24 13:55:53     46s] <CMD> panPage 0 -1
+[06/24 13:55:54     46s] <CMD> panPage 0 -1
+[06/24 13:55:54     46s] <CMD> panPage 0 -1
+[06/24 13:55:54     46s] <CMD> panPage 0 -1
+[06/24 13:55:54     46s] <CMD> panPage 0 -1
+[06/24 13:55:54     46s] <CMD> panPage 0 -1
+[06/24 13:55:54     46s] <CMD> panPage 0 -1
+[06/24 13:55:55     46s] <CMD> panPage 0 1
+[06/24 13:55:56     46s] <CMD> panPage 0 1
+[06/24 13:55:56     46s] <CMD> panPage 0 1
+[06/24 13:55:57     46s] <CMD> panPage 0 -1
+[06/24 13:55:57     46s] <CMD> panPage 0 -1
+[06/24 13:55:57     46s] <CMD> panPage 0 -1
+[06/24 13:55:57     46s] <CMD> panPage 0 -1
+[06/24 13:55:58     46s] <CMD> panPage 0 -1
+[06/24 13:55:58     46s] <CMD> panPage 0 -1
+[06/24 13:55:58     46s] <CMD> panPage 0 -1
+[06/24 13:55:58     46s] <CMD> panPage 0 -1
+[06/24 13:55:59     47s] <CMD> panPage 0 -1
+[06/24 13:55:59     47s] <CMD> panPage 0 -1
+[06/24 13:55:59     47s] <CMD> panPage 0 -1
+[06/24 13:56:00     47s] <CMD> panPage 0 -1
+[06/24 13:56:00     47s] <CMD> panPage 0 -1
+[06/24 13:56:00     47s] <CMD> panPage 0 -1
+[06/24 13:56:00     47s] <CMD> panPage 0 -1
+[06/24 13:56:01     47s] <CMD> panPage 0 -1
+[06/24 13:56:01     47s] <CMD> panPage 0 -1
+[06/24 13:56:01     47s] <CMD> panPage 0 -1
+[06/24 13:56:02     47s] <CMD> panPage 0 -1
+[06/24 13:56:02     47s] <CMD> panPage 0 -1
+[06/24 13:56:03     47s] <CMD> panPage 0 -1
+[06/24 13:56:03     47s] <CMD> panPage 0 -1
+[06/24 13:56:04     47s] <CMD> panPage 0 -1
+[06/24 13:56:04     47s] <CMD> panPage 0 -1
+[06/24 13:56:05     47s] <CMD> panPage 0 -1
+[06/24 13:56:05     47s] <CMD> panPage 0 -1
+[06/24 13:56:10     47s] <CMD> zoomBox 132.79600 88.03300 138.88850 91.00900
+[06/24 13:56:11     47s] <CMD> zoomBox 133.22200 88.41750 138.40050 90.94700
+[06/24 13:56:14     48s] <CMD> panPage 0 -1
+[06/24 13:56:14     48s] <CMD> panPage 0 -1
+[06/24 13:56:14     48s] <CMD> panPage 0 -1
+[06/24 13:56:15     48s] <CMD> panPage 0 -1
+[06/24 13:56:15     48s] <CMD> panPage 0 -1
+[06/24 13:56:16     48s] <CMD> panPage 0 -1
+[06/24 13:56:18     48s] <CMD> panPage 0 -1
+[06/24 13:56:18     48s] <CMD> panPage 0 -1
+[06/24 13:56:18     48s] <CMD> panPage 0 -1
+[06/24 13:56:20     48s] <CMD> panPage 0 -1
+[06/24 13:56:21     48s] <CMD> panPage 0 -1
+[06/24 13:56:22     48s] <CMD> panPage 0 1
+[06/24 13:56:22     48s] <CMD> panPage 0 1
+[06/24 13:56:23     48s] <CMD> panPage 0 -1
+[06/24 13:56:24     48s] <CMD> panPage 0 -1
+[06/24 13:56:24     48s] <CMD> panPage 0 -1
+[06/24 13:56:24     48s] <CMD> panPage 0 -1
+[06/24 13:56:24     48s] <CMD> panPage 0 -1
+[06/24 13:56:24     48s] <CMD> panPage 0 -1
+[06/24 13:56:25     48s] <CMD> panPage 0 -1
+[06/24 13:56:25     48s] <CMD> panPage 0 -1
+[06/24 13:56:25     48s] <CMD> panPage 0 -1
+[06/24 13:56:25     48s] <CMD> panPage 0 -1
+[06/24 13:56:25     48s] <CMD> panPage 0 -1
+[06/24 13:56:26     48s] <CMD> panPage 0 -1
+[06/24 13:56:26     49s] <CMD> panPage 0 -1
+[06/24 13:56:28     49s] <CMD> zoomBox 134.15350 72.56000 137.33400 74.11350
+[06/24 13:56:28     49s] <CMD> zoomBox 134.37600 72.76050 137.07950 74.08100
+[06/24 13:56:29     49s] <CMD> panPage 0 -1
+[06/24 13:56:29     49s] <CMD> panPage 0 -1
+[06/24 13:56:30     49s] <CMD> panPage 0 -1
+[06/24 13:56:30     49s] <CMD> panPage 0 -1
+[06/24 13:56:30     49s] <CMD> panPage 0 -1
+[06/24 13:56:30     49s] <CMD> panPage 0 -1
+[06/24 13:56:30     49s] <CMD> panPage 0 -1
+[06/24 13:56:31     49s] <CMD> panPage 0 -1
+[06/24 13:56:31     49s] <CMD> panPage 0 -1
+[06/24 13:56:31     49s] <CMD> panPage 0 -1
+[06/24 13:56:31     49s] <CMD> panPage 0 -1
+[06/24 13:56:32     49s] <CMD> panPage 0 -1
+[06/24 13:56:32     49s] <CMD> panPage 0 -1
+[06/24 13:56:33     49s] <CMD> panPage 0 -1
+[06/24 13:56:34     49s] <CMD> panPage 0 -1
+[06/24 13:56:34     49s] <CMD> panPage 0 -1
+[06/24 13:56:34     49s] <CMD> panPage 0 -1
+[06/24 13:56:34     49s] <CMD> panPage 0 -1
+[06/24 13:56:35     49s] <CMD> panPage 0 -1
+[06/24 13:56:35     49s] <CMD> panPage 0 -1
+[06/24 13:56:35     49s] <CMD> panPage 0 -1
+[06/24 13:56:35     49s] <CMD> panPage 0 -1
+[06/24 13:56:36     49s] <CMD> panPage 0 -1
+[06/24 13:56:36     49s] <CMD> panPage 0 -1
+[06/24 13:56:37     49s] <CMD> panPage 0 -1
+[06/24 13:56:37     49s] <CMD> panPage 0 -1
+[06/24 13:56:37     49s] <CMD> panPage 0 -1
+[06/24 13:56:37     50s] <CMD> panPage 0 -1
+[06/24 13:56:38     50s] <CMD> panPage 0 -1
+[06/24 13:56:38     50s] <CMD> panPage 0 -1
+[06/24 13:56:38     50s] <CMD> panPage 0 -1
+[06/24 13:56:38     50s] <CMD> panPage 0 -1
+[06/24 13:56:38     50s] <CMD> panPage 0 -1
+[06/24 13:56:39     50s] <CMD> panPage 0 -1
+[06/24 13:56:39     50s] <CMD> panPage 0 -1
+[06/24 13:56:39     50s] <CMD> panPage 0 -1
+[06/24 13:56:40     50s] <CMD> panPage 0 -1
+[06/24 13:56:40     50s] <CMD> panPage 0 -1
+[06/24 13:56:40     50s] <CMD> panPage 0 -1
+[06/24 13:56:40     50s] <CMD> panPage 0 -1
+[06/24 13:56:40     50s] <CMD> panPage 0 -1
+[06/24 13:56:40     50s] <CMD> panPage 0 -1
+[06/24 13:56:40     50s] <CMD> panPage 0 -1
+[06/24 13:56:40     50s] <CMD> panPage 0 -1
+[06/24 13:56:40     50s] <CMD> panPage 0 -1
+[06/24 13:56:40     50s] <CMD> panPage 0 -1
+[06/24 13:56:41     50s] <CMD> panPage 0 1
+[06/24 13:56:41     50s] <CMD> panPage 0 1
+[06/24 13:56:42     50s] <CMD> panPage 0 1
+[06/24 13:56:42     50s] <CMD> panPage 0 1
+[06/24 13:56:42     50s] <CMD> panPage 0 1
+[06/24 13:56:43     50s] <CMD> panPage 0 1
+[06/24 13:56:43     50s] <CMD> panPage 0 1
+[06/24 13:56:43     50s] <CMD> panPage 0 1
+[06/24 13:56:44     50s] <CMD> panPage 0 -1
+[06/24 13:56:45     50s] <CMD> panPage 0 -1
+[06/24 13:56:45     50s] <CMD> panPage 0 -1
+[06/24 13:56:45     50s] <CMD> panPage 0 -1
+[06/24 13:56:45     50s] <CMD> panPage 0 -1
+[06/24 13:56:45     50s] <CMD> panPage 0 -1
+[06/24 13:56:45     50s] <CMD> panPage 0 -1
+[06/24 13:56:45     50s] <CMD> panPage 0 -1
+[06/24 13:56:45     50s] <CMD> panPage 0 -1
+[06/24 13:56:45     50s] <CMD> panPage 0 -1
+[06/24 13:56:45     50s] <CMD> panPage 0 -1
+[06/24 13:56:45     50s] <CMD> panPage 0 -1
+[06/24 13:56:46     50s] <CMD> panPage 0 -1
+[06/24 13:56:46     50s] <CMD> panPage 0 -1
+[06/24 13:56:46     50s] <CMD> panPage 0 -1
+[06/24 13:56:46     50s] <CMD> panPage 0 -1
+[06/24 13:56:47     50s] <CMD> panPage 0 -1
+[06/24 13:56:47     50s] <CMD> panPage 0 -1
+[06/24 13:56:47     50s] <CMD> panPage 0 -1
+[06/24 13:56:47     50s] <CMD> panPage 0 -1
+[06/24 13:56:48     50s] <CMD> panPage 0 -1
+[06/24 13:56:48     50s] <CMD> panPage 0 -1
+[06/24 13:56:49     50s] <CMD> panPage 0 -1
+[06/24 13:56:49     51s] <CMD> panPage 0 -1
+[06/24 13:56:49     51s] <CMD> panPage 0 -1
+[06/24 13:56:49     51s] <CMD> panPage 0 -1
+[06/24 13:56:49     51s] <CMD> panPage 0 -1
+[06/24 13:56:50     51s] <CMD> panPage 0 -1
+[06/24 13:56:50     51s] <CMD> panPage 0 -1
+[06/24 13:56:50     51s] <CMD> panPage 0 -1
+[06/24 13:56:50     51s] <CMD> panPage 0 -1
+[06/24 13:56:51     51s] <CMD> panPage 0 -1
+[06/24 13:56:51     51s] <CMD> panPage 0 -1
+[06/24 13:56:51     51s] <CMD> panPage 0 -1
+[06/24 13:56:52     51s] <CMD> panPage 0 -1
+[06/24 13:56:52     51s] <CMD> panPage 0 -1
+[06/24 13:56:52     51s] <CMD> panPage 0 -1
+[06/24 13:56:52     51s] <CMD> panPage 0 -1
+[06/24 13:56:53     51s] <CMD> panPage 0 -1
+[06/24 13:56:53     51s] <CMD> panPage 0 -1
+[06/24 13:56:53     51s] <CMD> panPage 0 -1
+[06/24 13:56:53     51s] <CMD> panPage 0 -1
+[06/24 13:56:53     51s] <CMD> panPage 0 -1
+[06/24 13:56:53     51s] <CMD> panPage 0 -1
+[06/24 13:56:53     51s] <CMD> panPage 0 -1
+[06/24 13:56:53     51s] <CMD> panPage 0 1
+[06/24 13:56:53     51s] <CMD> panPage 0 1
+[06/24 13:56:54     51s] <CMD> panPage 0 1
+[06/24 13:56:54     51s] <CMD> panPage 0 1
+[06/24 13:56:54     51s] <CMD> panPage 0 1
+[06/24 13:56:54     51s] <CMD> panPage 0 1
+[06/24 13:56:55     51s] <CMD> panPage 0 -1
+[06/24 13:56:55     51s] <CMD> panPage 0 -1
+[06/24 13:56:56     51s] <CMD> panPage 0 -1
+[06/24 13:56:56     51s] <CMD> panPage 0 -1
+[06/24 13:56:56     51s] <CMD> panPage 0 -1
+[06/24 13:56:56     51s] <CMD> panPage 0 -1
+[06/24 13:56:57     51s] <CMD> panPage 0 -1
+[06/24 13:56:57     51s] <CMD> panPage 0 -1
+[06/24 13:56:57     51s] <CMD> panPage 0 -1
+[06/24 13:56:57     51s] <CMD> panPage 0 -1
+[06/24 13:56:58     51s] <CMD> panPage 0 -1
+[06/24 13:56:58     51s] <CMD> panPage 0 -1
+[06/24 13:56:59     51s] <CMD> panPage 0 -1
+[06/24 13:56:59     51s] <CMD> panPage 0 -1
+[06/24 13:56:59     51s] <CMD> panPage 0 -1
+[06/24 13:56:59     51s] <CMD> panPage 0 -1
+[06/24 13:57:00     51s] <CMD> panPage 0 -1
+[06/24 13:57:00     51s] <CMD> panPage 0 -1
+[06/24 13:57:00     51s] <CMD> panPage 0 -1
+[06/24 13:57:00     51s] <CMD> panPage 0 -1
+[06/24 13:57:01     51s] <CMD> panPage 0 -1
+[06/24 13:57:01     51s] <CMD> panPage 0 -1
+[06/24 13:57:01     51s] <CMD> panPage 0 -1
+[06/24 13:57:02     52s] <CMD> panPage 0 -1
+[06/24 13:57:03     52s] <CMD> panPage 0 -1
+[06/24 13:57:03     52s] <CMD> panPage 0 -1
+[06/24 13:57:04     52s] <CMD> panPage 0 -1
+[06/24 13:57:05     52s] <CMD> panPage 0 -1
+[06/24 13:57:05     52s] <CMD> panPage 0 -1
+[06/24 13:57:05     52s] <CMD> panPage 0 -1
+[06/24 13:57:06     52s] <CMD> panPage 0 -1
+[06/24 13:57:06     52s] <CMD> panPage 0 -1
+[06/24 13:57:06     52s] <CMD> panPage 0 -1
+[06/24 13:57:06     52s] <CMD> panPage 0 -1
+[06/24 13:57:07     52s] <CMD> panPage 0 -1
+[06/24 13:57:07     52s] <CMD> panPage 0 -1
+[06/24 13:57:07     52s] <CMD> panPage 0 -1
+[06/24 13:57:07     52s] <CMD> panPage 0 -1
+[06/24 13:57:08     52s] <CMD> panPage 0 -1
+[06/24 13:57:08     52s] <CMD> panPage 0 -1
+[06/24 13:57:08     52s] <CMD> panPage 0 -1
+[06/24 13:57:09     52s] <CMD> panPage 0 -1
+[06/24 13:57:09     52s] <CMD> panPage 0 -1
+[06/24 13:57:09     52s] <CMD> panPage 0 -1
+[06/24 13:57:09     52s] <CMD> panPage 0 -1
+[06/24 13:57:10     52s] <CMD> panPage 0 -1
+[06/24 13:57:10     52s] <CMD> panPage 0 -1
+[06/24 13:57:10     52s] <CMD> panPage 0 -1
+[06/24 13:57:10     52s] <CMD> panPage 0 -1
+[06/24 13:57:11     52s] <CMD> panPage 0 -1
+[06/24 13:57:11     52s] <CMD> panPage 0 -1
+[06/24 13:57:11     52s] <CMD> panPage 0 -1
+[06/24 13:57:12     52s] <CMD> panPage 0 -1
+[06/24 13:57:12     52s] <CMD> panPage 0 -1
+[06/24 13:57:12     52s] <CMD> panPage 0 -1
+[06/24 13:57:12     52s] <CMD> panPage 0 -1
+[06/24 13:57:13     52s] <CMD> panPage 0 -1
+[06/24 13:57:14     52s] <CMD> panPage 0 -1
+[06/24 13:57:14     53s] <CMD> panPage 0 -1
+[06/24 13:57:15     53s] <CMD> panPage 0 -1
+[06/24 13:57:15     53s] <CMD> panPage 0 -1
+[06/24 13:57:15     53s] <CMD> panPage 0 -1
+[06/24 13:57:16     53s] <CMD> panPage 0 -1
+[06/24 13:57:16     53s] <CMD> panPage 0 -1
+[06/24 13:57:16     53s] <CMD> panPage 0 -1
+[06/24 13:57:17     53s] <CMD> panPage 0 -1
+[06/24 13:57:17     53s] <CMD> panPage 0 -1
+[06/24 13:57:17     53s] <CMD> panPage 0 -1
+[06/24 13:57:18     53s] <CMD> panPage 0 -1
+[06/24 13:57:18     53s] <CMD> panPage 0 -1
+[06/24 13:57:18     53s] <CMD> panPage 0 -1
+[06/24 13:57:18     53s] <CMD> panPage 0 -1
+[06/24 13:57:18     53s] <CMD> panPage 0 -1
+[06/24 13:57:18     53s] <CMD> panPage 0 -1
+[06/24 13:57:19     53s] <CMD> panPage 0 -1
+[06/24 13:57:19     53s] <CMD> panPage 0 -1
+[06/24 13:57:19     53s] <CMD> panPage 0 -1
+[06/24 13:57:19     53s] <CMD> panPage 0 -1
+[06/24 13:57:19     53s] <CMD> panPage 0 -1
+[06/24 13:57:20     53s] <CMD> panPage 0 -1
+[06/24 13:57:20     53s] <CMD> panPage 0 -1
+[06/24 13:57:20     53s] <CMD> panPage 0 -1
+[06/24 13:57:20     53s] <CMD> panPage 0 -1
+[06/24 13:57:20     53s] <CMD> panPage 0 -1
+[06/24 13:57:20     53s] <CMD> panPage 0 -1
+[06/24 13:57:20     53s] <CMD> panPage 0 -1
+[06/24 13:57:20     53s] <CMD> panPage 0 -1
+[06/24 13:57:21     53s] <CMD> panPage 0 -1
+[06/24 13:57:21     53s] <CMD> panPage 0 -1
+[06/24 13:57:21     53s] <CMD> panPage 0 -1
+[06/24 13:57:22     53s] <CMD> panPage 0 -1
+[06/24 13:57:22     53s] <CMD> panPage 0 -1
+[06/24 13:57:22     53s] <CMD> panPage 0 -1
+[06/24 13:57:24     53s] <CMD> panPage 0 -1
+[06/24 13:57:25     53s] <CMD> panPage 0 -1
+[06/24 13:57:25     53s] <CMD> panPage 0 -1
+[06/24 13:57:25     53s] <CMD> panPage 0 -1
+[06/24 13:57:26     53s] <CMD> panPage 0 -1
+[06/24 13:57:26     53s] <CMD> panPage 0 -1
+[06/24 13:57:26     53s] <CMD> panPage 0 -1
+[06/24 13:57:26     53s] <CMD> panPage 0 -1
+[06/24 13:57:27     54s] <CMD> panPage 0 -1
+[06/24 13:57:27     54s] <CMD> panPage 0 -1
+[06/24 13:57:27     54s] <CMD> panPage 0 -1
+[06/24 13:57:27     54s] <CMD> panPage 0 -1
+[06/24 13:57:27     54s] <CMD> panPage 0 -1
+[06/24 13:57:27     54s] <CMD> panPage 0 -1
+[06/24 13:57:28     54s] <CMD> panPage 0 -1
+[06/24 13:57:28     54s] <CMD> panPage 0 -1
+[06/24 13:57:28     54s] <CMD> panPage 0 -1
+[06/24 13:57:29     54s] <CMD> panPage 0 1
+[06/24 13:57:30     54s] <CMD> panPage 0 1
+[06/24 13:57:30     54s] <CMD> panPage 0 1
+[06/24 13:57:30     54s] <CMD> panPage -1 0
+[06/24 13:57:31     54s] <CMD> panPage -1 0
+[06/24 13:57:31     54s] <CMD> panPage -1 0
+[06/24 13:57:32     54s] <CMD> panPage 0 1
+[06/24 13:57:32     54s] <CMD> panPage 0 1
+[06/24 13:57:32     54s] <CMD> panPage 0 1
+[06/24 13:57:33     54s] <CMD> panPage -1 0
+[06/24 13:57:33     54s] <CMD> panPage -1 0
+[06/24 13:57:33     54s] <CMD> panPage -1 0
+[06/24 13:57:33     54s] <CMD> panPage -1 0
+[06/24 13:57:34     54s] <CMD> panPage -1 0
+[06/24 13:57:34     54s] <CMD> panPage 0 -1
+[06/24 13:57:35     54s] <CMD> panPage 0 -1
+[06/24 13:57:35     54s] <CMD> panPage 0 -1
+[06/24 13:57:35     54s] <CMD> panPage 0 -1
+[06/24 13:57:36     54s] <CMD> panPage -1 0
+[06/24 13:57:36     54s] <CMD> panPage -1 0
+[06/24 13:57:36     54s] <CMD> panPage -1 0
+[06/24 13:57:36     54s] <CMD> panPage -1 0
+[06/24 13:57:37     54s] <CMD> panPage -1 0
+[06/24 13:57:37     54s] <CMD> panPage -1 0
+[06/24 13:57:37     54s] <CMD> panPage -1 0
+[06/24 13:57:37     54s] <CMD> panPage -1 0
+[06/24 13:57:37     54s] <CMD> panPage -1 0
+[06/24 13:57:37     54s] <CMD> panPage -1 0
+[06/24 13:57:38     54s] <CMD> panPage -1 0
+[06/24 13:57:38     54s] <CMD> panPage -1 0
+[06/24 13:57:38     54s] <CMD> panPage -1 0
+[06/24 13:57:38     54s] <CMD> panPage -1 0
+[06/24 13:57:38     54s] <CMD> panPage -1 0
+[06/24 13:57:38     55s] <CMD> panPage -1 0
+[06/24 13:57:38     55s] <CMD> panPage -1 0
+[06/24 13:57:39     55s] <CMD> panPage -1 0
+[06/24 13:57:39     55s] <CMD> panPage -1 0
+[06/24 13:57:39     55s] <CMD> panPage -1 0
+[06/24 13:57:40     55s] <CMD> panPage -1 0
+[06/24 13:57:40     55s] <CMD> panPage -1 0
+[06/24 13:57:40     55s] <CMD> panPage -1 0
+[06/24 13:57:40     55s] <CMD> panPage -1 0
+[06/24 13:57:40     55s] <CMD> panPage -1 0
+[06/24 13:57:40     55s] <CMD> panPage -1 0
+[06/24 13:57:40     55s] <CMD> panPage -1 0
+[06/24 13:57:40     55s] <CMD> panPage -1 0
+[06/24 13:57:40     55s] <CMD> panPage -1 0
+[06/24 13:57:40     55s] <CMD> panPage -1 0
+[06/24 13:57:40     55s] <CMD> panPage -1 0
+[06/24 13:57:40     55s] <CMD> panPage -1 0
+[06/24 13:57:41     55s] <CMD> panPage -1 0
+[06/24 13:57:41     55s] <CMD> panPage -1 0
+[06/24 13:57:41     55s] <CMD> panPage -1 0
+[06/24 13:57:42     55s] <CMD> panPage -1 0
+[06/24 13:57:42     55s] <CMD> panPage -1 0
+[06/24 13:57:43     55s] <CMD> panPage -1 0
+[06/24 13:57:43     55s] <CMD> panPage -1 0
+[06/24 13:57:44     55s] <CMD> panPage -1 0
+[06/24 13:57:44     55s] <CMD> panPage -1 0
+[06/24 13:57:44     55s] <CMD> panPage -1 0
+[06/24 13:57:45     55s] <CMD> panPage -1 0
+[06/24 13:57:45     55s] <CMD> panPage -1 0
+[06/24 13:57:45     55s] <CMD> panPage -1 0
+[06/24 13:57:46     55s] <CMD> panPage -1 0
+[06/24 13:57:46     55s] <CMD> panPage -1 0
+[06/24 13:57:47     55s] <CMD> panPage -1 0
+[06/24 13:57:47     55s] <CMD> panPage -1 0
+[06/24 13:57:47     55s] <CMD> panPage -1 0
+[06/24 13:57:47     55s] <CMD> panPage -1 0
+[06/24 13:57:48     55s] <CMD> panPage -1 0
+[06/24 13:57:48     55s] <CMD> panPage -1 0
+[06/24 13:57:49     55s] <CMD> panPage -1 0
+[06/24 13:57:49     55s] <CMD> panPage -1 0
+[06/24 13:57:49     55s] <CMD> panPage -1 0
+[06/24 13:57:50     56s] <CMD> panPage -1 0
+[06/24 13:57:50     56s] <CMD> panPage -1 0
+[06/24 13:57:50     56s] <CMD> panPage -1 0
+[06/24 13:57:51     56s] <CMD> panPage -1 0
+[06/24 13:57:51     56s] <CMD> panPage -1 0
+[06/24 13:57:52     56s] <CMD> panPage -1 0
+[06/24 13:57:55     56s] <CMD> panPage -1 0
+[06/24 13:57:55     56s] <CMD> panPage -1 0
+[06/24 13:57:55     56s] <CMD> panPage -1 0
+[06/24 13:57:55     56s] <CMD> panPage -1 0
+[06/24 13:57:55     56s] <CMD> panPage -1 0
+[06/24 13:57:56     56s] <CMD> panPage -1 0
+[06/24 13:57:56     56s] <CMD> panPage -1 0
+[06/24 13:57:56     56s] <CMD> panPage -1 0
+[06/24 13:57:57     56s] <CMD> panPage -1 0
+[06/24 13:57:57     56s] <CMD> panPage -1 0
+[06/24 13:57:58     56s] <CMD> panPage -1 0
+[06/24 13:57:58     56s] <CMD> panPage -1 0
+[06/24 13:57:58     56s] <CMD> panPage -1 0
+[06/24 13:57:58     56s] <CMD> panPage -1 0
+[06/24 13:58:02     57s] <CMD> selectObject IO_Pin clk
+[06/24 13:58:04     57s] <CMD> panPage -1 0
+[06/24 13:58:04     57s] <CMD> panPage -1 0
+[06/24 13:58:05     57s] <CMD> panPage -1 0
+[06/24 13:58:05     57s] <CMD> panPage -1 0
+[06/24 13:58:05     57s] <CMD> panPage -1 0
+[06/24 13:58:05     57s] <CMD> panPage -1 0
+[06/24 13:58:06     57s] <CMD> panPage -1 0
+[06/24 13:58:06     57s] <CMD> panPage -1 0
+[06/24 13:58:06     57s] <CMD> panPage -1 0
+[06/24 13:58:06     57s] <CMD> panPage -1 0
+[06/24 13:58:07     57s] <CMD> panPage -1 0
+[06/24 13:58:07     57s] <CMD> panPage -1 0
+[06/24 13:58:07     57s] <CMD> panPage -1 0
+[06/24 13:58:07     57s] <CMD> panPage -1 0
+[06/24 13:58:07     57s] <CMD> panPage -1 0
+[06/24 13:58:08     57s] <CMD> panPage -1 0
+[06/24 13:58:08     57s] <CMD> panPage -1 0
+[06/24 13:58:08     57s] <CMD> panPage -1 0
+[06/24 13:58:08     57s] <CMD> panPage -1 0
+[06/24 13:58:08     57s] <CMD> panPage -1 0
+[06/24 13:58:08     57s] <CMD> panPage -1 0
+[06/24 13:58:08     57s] <CMD> panPage -1 0
+[06/24 13:58:09     57s] <CMD> panPage 0 -1
+[06/24 13:58:09     57s] <CMD> panPage 0 -1
+[06/24 13:58:10     57s] <CMD> panPage 0 1
+[06/24 13:58:10     57s] <CMD> panPage 0 1
+[06/24 13:58:10     57s] <CMD> panPage 1 0
+[06/24 13:58:11     57s] <CMD> panPage 1 0
+[06/24 13:58:12     58s] <CMD> panPage -1 0
+[06/24 13:58:12     58s] <CMD> panPage -1 0
+[06/24 13:58:12     58s] <CMD> panPage -1 0
+[06/24 13:58:13     58s] <CMD> panPage -1 0
+[06/24 13:58:13     58s] <CMD> panPage -1 0
+[06/24 13:58:13     58s] <CMD> panPage -1 0
+[06/24 13:58:14     58s] <CMD> panPage -1 0
+[06/24 13:58:14     58s] <CMD> panPage -1 0
+[06/24 13:58:14     58s] <CMD> panPage -1 0
+[06/24 13:58:14     58s] <CMD> panPage -1 0
+[06/24 13:58:15     58s] <CMD> panPage -1 0
+[06/24 13:58:15     58s] <CMD> panPage -1 0
+[06/24 13:58:15     58s] <CMD> panPage -1 0
+[06/24 13:58:15     58s] <CMD> panPage -1 0
+[06/24 13:58:16     58s] <CMD> panPage -1 0
+[06/24 13:58:16     58s] <CMD> panPage -1 0
+[06/24 13:58:16     58s] <CMD> panPage -1 0
+[06/24 13:58:16     58s] <CMD> panPage -1 0
+[06/24 13:58:17     58s] <CMD> panPage -1 0
+[06/24 13:58:17     58s] <CMD> panPage -1 0
+[06/24 13:58:17     58s] <CMD> panPage -1 0
+[06/24 13:58:17     58s] <CMD> panPage -1 0
+[06/24 13:58:17     58s] <CMD> panPage -1 0
+[06/24 13:58:18     58s] <CMD> panPage -1 0
+[06/24 13:58:18     58s] <CMD> panPage -1 0
+[06/24 13:58:18     58s] <CMD> panPage -1 0
+[06/24 13:58:18     58s] <CMD> panPage -1 0
+[06/24 13:58:18     58s] <CMD> panPage -1 0
+[06/24 13:58:18     58s] <CMD> panPage -1 0
+[06/24 13:58:19     58s] <CMD> panPage -1 0
+[06/24 13:58:20     58s] <CMD> panPage -1 0
+[06/24 13:58:20     58s] <CMD> panPage -1 0
+[06/24 13:58:20     58s] <CMD> panPage -1 0
+[06/24 13:58:20     58s] <CMD> panPage -1 0
+[06/24 13:58:21     58s] <CMD> panPage -1 0
+[06/24 13:58:21     58s] <CMD> panPage -1 0
+[06/24 13:58:21     58s] <CMD> panPage -1 0
+[06/24 13:58:21     58s] <CMD> panPage -1 0
+[06/24 13:58:22     59s] <CMD> panPage -1 0
+[06/24 13:58:22     59s] <CMD> panPage -1 0
+[06/24 13:58:22     59s] <CMD> panPage -1 0
+[06/24 13:58:22     59s] <CMD> panPage -1 0
+[06/24 13:58:22     59s] <CMD> panPage -1 0
+[06/24 13:58:23     59s] <CMD> panPage -1 0
+[06/24 13:58:23     59s] <CMD> panPage -1 0
+[06/24 13:58:23     59s] <CMD> panPage -1 0
+[06/24 13:58:23     59s] <CMD> panPage -1 0
+[06/24 13:58:23     59s] <CMD> panPage -1 0
+[06/24 13:58:23     59s] <CMD> panPage -1 0
+[06/24 13:58:24     59s] <CMD> panPage -1 0
+[06/24 13:58:24     59s] <CMD> panPage -1 0
+[06/24 13:58:24     59s] <CMD> panPage -1 0
+[06/24 13:58:25     59s] <CMD> panPage -1 0
+[06/24 13:58:25     59s] <CMD> panPage -1 0
+[06/24 13:58:25     59s] <CMD> panPage -1 0
+[06/24 13:58:25     59s] <CMD> panPage -1 0
+[06/24 13:58:25     59s] <CMD> panPage -1 0
+[06/24 13:58:25     59s] <CMD> panPage -1 0
+[06/24 13:58:25     59s] <CMD> panPage -1 0
+[06/24 13:58:25     59s] <CMD> panPage -1 0
+[06/24 13:58:25     59s] <CMD> panPage -1 0
+[06/24 13:58:25     59s] <CMD> panPage -1 0
+[06/24 13:58:25     59s] <CMD> panPage -1 0
+[06/24 13:58:25     59s] <CMD> panPage -1 0
+[06/24 13:58:26     59s] <CMD> panPage -1 0
+[06/24 13:58:26     59s] <CMD> panPage -1 0
+[06/24 13:58:26     59s] <CMD> fit
+[06/24 13:58:30     59s] <CMD> deselectAll
+[06/24 13:58:34     60s] <CMD> zoomBox -48.50100 -5.00550 169.02050 101.24500
+[06/24 13:58:35     60s] <CMD> zoomBox -64.13750 -5.77800 191.77250 119.22350
+[06/24 13:58:35     60s] <CMD> zoomBox -129.63000 -9.01100 287.07750 194.53350
+[06/24 13:58:35     60s] <CMD> zoomBox -64.13850 -5.77850 191.77250 119.22350
+[06/24 13:58:36     60s] <CMD> zoomBox -48.50400 -5.00700 169.02100 101.24500
+[06/24 13:58:36     60s] <CMD> zoomBox -35.21450 -4.35150 149.68200 85.96300
+[06/24 13:58:37     60s] <CMD> zoomBox 0.78100 -2.57450 97.29900 44.57050
+[06/24 13:58:37     60s] <CMD> zoomBox 6.67750 -2.28350 88.71800 37.79000
+[06/24 13:58:38     60s] <CMD> zoomBox 11.68950 -2.03600 81.42400 32.02650
+[06/24 13:58:38     60s] <CMD> zoomBox 19.57050 -1.64700 69.95450 22.96350
+[06/24 13:58:38     60s] <CMD> zoomBox 22.64850 -1.49500 65.47500 19.42400
+[06/24 13:58:39     60s] <CMD> zoomBox 32.35200 -1.01650 51.35450 8.26550
+[06/24 13:58:40     60s] <CMD> zoomBox 34.49950 -0.91050 48.22950 5.79600
+[06/24 13:58:40     60s] <CMD> zoomBox 36.05150 -0.83400 45.97150 4.01150
+[06/24 13:58:40     60s] <CMD> zoomBox 36.65750 -0.80400 45.08950 3.31450
+[06/24 13:58:41     60s] <CMD> zoomBox 38.29900 -0.72350 42.70100 1.42650
+[06/24 13:58:41     60s] <CMD> zoomBox 38.56800 -0.71000 42.30950 1.11750
+[06/24 13:58:42     61s] <CMD> panPage -1 0
+[06/24 13:58:43     61s] <CMD> panPage -1 0
+[06/24 13:58:43     61s] <CMD> panPage -1 0
+[06/24 13:58:43     61s] <CMD> panPage -1 0
+[06/24 13:58:44     61s] <CMD> panPage -1 0
+[06/24 13:58:44     61s] <CMD> panPage -1 0
+[06/24 13:58:44     61s] <CMD> panPage -1 0
+[06/24 13:58:44     61s] <CMD> panPage -1 0
+[06/24 13:58:44     61s] <CMD> panPage -1 0
+[06/24 13:58:44     61s] <CMD> panPage -1 0
+[06/24 13:58:44     61s] <CMD> panPage -1 0
+[06/24 13:58:45     61s] <CMD> panPage -1 0
+[06/24 13:58:46     61s] <CMD> panPage 1 0
+[06/24 13:58:46     61s] <CMD> panPage 1 0
+[06/24 13:58:46     61s] <CMD> panPage 1 0
+[06/24 13:58:47     61s] <CMD> panPage 1 0
+[06/24 13:58:47     61s] <CMD> panPage 1 0
+[06/24 13:58:47     61s] <CMD> panPage 1 0
+[06/24 13:58:47     61s] <CMD> panPage 1 0
+[06/24 13:58:47     61s] <CMD> panPage 1 0
+[06/24 13:58:47     61s] <CMD> panPage 1 0
+[06/24 13:58:47     61s] <CMD> panPage 1 0
+[06/24 13:58:47     61s] <CMD> panPage 1 0
+[06/24 13:58:47     61s] <CMD> panPage 1 0
+[06/24 13:58:47     61s] <CMD> panPage 1 0
+[06/24 13:58:48     61s] <CMD> panPage 1 0
+[06/24 13:58:48     61s] <CMD> panPage 1 0
+[06/24 13:58:48     61s] <CMD> panPage 1 0
+[06/24 13:58:48     61s] <CMD> panPage 1 0
+[06/24 13:58:49     61s] <CMD> panPage 1 0
+[06/24 13:58:49     61s] <CMD> panPage 1 0
+[06/24 13:58:50     61s] <CMD> panPage 1 0
+[06/24 13:58:50     61s] <CMD> panPage 1 0
+[06/24 13:58:51     61s] <CMD> zoomBox 48.89900 -0.69900 52.07950 0.85450
+[06/24 13:58:52     61s] <CMD> zoomBox 49.09350 -0.68950 51.79700 0.63100
+[06/24 13:58:53     61s] <CMD> panPage 1 0
+[06/24 13:58:53     61s] <CMD> panPage 1 0
+[06/24 13:58:54     62s] <CMD> panPage 1 0
+[06/24 13:58:55     62s] <CMD> panPage 1 0
+[06/24 13:58:55     62s] <CMD> panPage 1 0
+[06/24 13:58:56     62s] <CMD> panPage 1 0
+[06/24 13:58:56     62s] <CMD> panPage 1 0
+[06/24 13:58:57     62s] <CMD> panPage 1 0
+[06/24 13:58:57     62s] <CMD> panPage 1 0
+[06/24 13:58:57     62s] <CMD> panPage 1 0
+[06/24 13:58:57     62s] <CMD> panPage 1 0
+[06/24 13:58:58     62s] <CMD> panPage 1 0
+[06/24 13:58:58     62s] <CMD> panPage 1 0
+[06/24 13:58:58     62s] <CMD> panPage 1 0
+[06/24 13:58:58     62s] <CMD> panPage 1 0
+[06/24 13:58:58     62s] <CMD> panPage 1 0
+[06/24 13:58:59     62s] <CMD> panPage 1 0
+[06/24 13:58:59     62s] <CMD> panPage 1 0
+[06/24 13:58:59     62s] <CMD> panPage 1 0
+[06/24 13:58:59     62s] <CMD> panPage 1 0
+[06/24 13:58:59     62s] <CMD> panPage 1 0
+[06/24 13:58:59     62s] <CMD> panPage 1 0
+[06/24 13:59:00     62s] <CMD> panPage -1 0
+[06/24 13:59:03     62s] <CMD> selectObject IO_Pin clk
+[06/24 13:59:04     62s] <CMD> fit
+[06/24 13:59:18     63s] <CMD> setLayerPreference node_layer -isVisible 0
+[06/24 13:59:29     64s] <CMD> deselectAll
+[06/24 13:59:35     64s] <CMD> setLayerPreference node_layer -isVisible 1
+[06/24 13:59:37     65s] <CMD> zoomBox -114.73100 -18.94800 239.46600 154.06250
+[06/24 13:59:38     65s] <CMD> zoomBox -55.15750 3.73950 200.75050 128.74000
+[06/24 13:59:38     65s] <CMD> zoomBox -31.89150 12.60000 185.63050 118.85050
+[06/24 13:59:39     65s] <CMD> fit
+[06/24 13:59:52     66s] 
+--------------------------------------------------------------------------------
+Exiting Innovus on Wed Jun 24 13:59:52 2026
+  Total CPU time:     0:01:08
+  Total real time:    0:09:16
+  Peak memory (main): 1669.37MB
+
+[06/24 13:59:52     66s] 
+[06/24 13:59:52     66s] *** Memory Usage v#1 (Current mem = 1939.297M, initial mem = 483.863M) ***
+[06/24 13:59:52     66s] 
+[06/24 13:59:52     66s] *** Summary of all messages that are not suppressed in this session:
+[06/24 13:59:52     66s] Severity  ID               Count  Summary                                  
+[06/24 13:59:52     66s] WARNING   IMPLF-200            1  Pin '%s' in macro '%s' has no ANTENNAGAT...
+[06/24 13:59:52     66s] WARNING   IMPLF-105            2  The layer '%s' specified in SAMENET spac...
+[06/24 13:59:52     66s] WARNING   IMPFP-3961           4  The techSite '%s' has no related standar...
+[06/24 13:59:52     66s] WARNING   IMPEXT-6202          1  In addition to the technology file, the ...
+[06/24 13:59:52     66s] WARNING   IMPEXT-3530          1  The process node is not set. Use the com...
+[06/24 13:59:52     66s] WARNING   IMPVL-159          958  Pin '%s' of cell '%s' is defined in LEF ...
+[06/24 13:59:52     66s] WARNING   IMPOPT-3602          1  The specified path group name %s is not ...
+[06/24 13:59:52     66s] WARNING   IMPCTE-107           1  The following globals have been obsolete...
+[06/24 13:59:52     66s] WARNING   SDF-808              1  The software is currently operating in a...
+[06/24 13:59:52     66s] *** Message Summary: 970 warning(s), 0 error(s)
+[06/24 13:59:52     66s] 
+[06/24 13:59:52     66s] --- Ending "Innovus" (totcpu=0:01:06, real=0:09:15, mem=1939.3M) ---

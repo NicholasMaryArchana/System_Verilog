@@ -1,0 +1,713 @@
+#######################################################
+#                                                     
+#  Innovus Command Logging File                     
+#  Created on Wed Jun 17 14:04:05 2026                
+#                                                     
+#######################################################
+
+#@(#)CDS: Innovus v21.15-s110_1 (64bit) 09/23/2022 13:08 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: NanoRoute 21.15-s110_1 NR220912-2004/21_15-UB (database version 18.20.592) {superthreading v2.17}
+#@(#)CDS: AAE 21.15-s039 (64bit) 09/23/2022 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: CTE 21.15-s038_1 () Sep 20 2022 11:42:13 ( )
+#@(#)CDS: SYNTECH 21.15-s012_1 () Sep  5 2022 10:25:51 ( )
+#@(#)CDS: CPE v21.15-s076
+#@(#)CDS: IQuantus/TQuantus 21.1.1-s867 (64bit) Sun Jun 26 22:12:54 PDT 2022 (Linux 3.10.0-693.el7.x86_64)
+
+set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+suppressMessage ENCEXT-2799
+getVersion
+getVersion
+getVersion
+win
+save_global Default.globals
+set init_gnd_net VSS
+set init_lef_file ../../../../../install/FOUNDRY/digital/90nm/dig/lef/gsclib090_translated.lef
+set init_verilog ../Synthesis/memory_netlist.v
+set init_pwr_net VDD
+init_design
+zoomBox 42.39000 24.01000 100.74250 81.71750
+zoomBox 2.77850 -10.21250 134.29100 119.84700
+zoomBox -41.96350 -48.86700 172.18400 162.91400
+zoomBox -86.49700 -87.34200 209.90100 205.78100
+zoomBox -45.75100 -61.13700 168.39700 150.64450
+zoomBox -16.31200 -42.20450 138.41050 110.80850
+zoomBox -29.83900 -50.90350 152.18800 129.11200
+zoomBox -45.75250 -61.13750 168.39700 150.64550
+getIoFlowFlag
+setIoFlowFlag 0
+floorPlan -coreMarginsBy die -site gsclib090site -r 1 0.7 8 8 8 8
+uiSetTool select
+getIoFlowFlag
+fit
+zoomBox 22.93450 38.38800 89.31800 104.03800
+zoomBox -6.80200 -7.13600 142.81150 140.82450
+zoomBox 18.74750 31.97900 96.84750 109.21600
+zoomBox 22.93300 38.38650 89.31800 104.03800
+zoomBox 1.21500 5.13750 128.38800 130.90550
+zoomBox -40.39050 -58.55750 203.23400 182.37500
+clearGlobalNets
+globalNetConnect VDD -type pgpin -pin VDD -instanceBasename * -hierarchicalInstance {}
+clearGlobalNets
+globalNetConnect VDD -type pgpin -pin VDD -instanceBasename * -hierarchicalInstance {}
+clearGlobalNets
+globalNetConnect VDD -type pgpin -pin VDD -instanceBasename * -hierarchicalInstance {}
+clearGlobalNets
+globalNetConnect VDD -type pgpin -pin VDD -instanceBasename * -hierarchicalInstance {}
+globalNetConnect VSS -type pgpin -pin VSS -instanceBasename * -hierarchicalInstance {}
+set sprCreateIeRingOffset 1.0
+set sprCreateIeRingThreshold 1.0
+set sprCreateIeRingJogDistance 1.0
+set sprCreateIeRingLayers {}
+set sprCreateIeRingOffset 1.0
+set sprCreateIeRingThreshold 1.0
+set sprCreateIeRingJogDistance 1.0
+set sprCreateIeRingLayers {}
+set sprCreateIeStripeWidth 10.0
+set sprCreateIeStripeThreshold 1.0
+set sprCreateIeStripeWidth 10.0
+set sprCreateIeStripeThreshold 1.0
+set sprCreateIeRingOffset 1.0
+set sprCreateIeRingThreshold 1.0
+set sprCreateIeRingJogDistance 1.0
+set sprCreateIeRingLayers {}
+set sprCreateIeStripeWidth 10.0
+set sprCreateIeStripeThreshold 1.0
+setAddRingMode -ring_target default -extend_over_row 0 -ignore_rows 0 -avoid_short 0 -skip_crossing_trunks none -stacked_via_top_layer Metal9 -stacked_via_bottom_layer Metal1 -via_using_exact_crossover_size 1 -orthogonal_only true -skip_via_on_pin {  standardcell } -skip_via_on_wire_shape {  noshape }
+addRing -nets {VDD VSS} -type core_rings -follow core -layer {top Metal9 bottom Metal9 left Metal8 right Metal8} -width {top 1.8 bottom 1.8 left 1.8 right 1.8} -spacing {top 0.5 bottom 0.5 left 0.5 right 0.5} -offset {top 1.8 bottom 1.8 left 1.8 right 1.8} -center 1 -threshold 0 -jog_distance 0 -snap_wire_center_to_grid None
+zoomBox -23.20900 -40.13050 152.80950 133.94300
+zoomBox -5.94750 -21.61800 102.15000 85.28500
+zoomBox -9.60100 -26.57150 117.57250 99.19700
+zoomBox -13.89950 -32.39900 135.71650 115.56400
+zoomBox -18.95650 -39.25500 157.06250 134.81900
+zoomBox -31.90550 -56.81100 211.72050 184.12300
+zoomBox -55.34200 -123.67350 281.85700 209.79950
+zoomBox -87.78000 -216.21700 378.93200 245.33800
+zoomBox -42.67450 -87.53250 243.94550 195.92050
+zoomBox -22.75350 -30.69950 184.32950 174.09550
+zoomBox -8.36100 10.36200 141.25700 158.32700
+zoomBox -22.75450 -30.70050 184.32950 174.09550
+zoomBox -15.14600 -12.05150 160.87550 162.02500
+zoomBox -8.67900 3.79950 140.93950 151.76500
+zoomBox -15.14650 -12.05200 160.87550 162.02500
+zoomBox -28.20750 -72.30950 308.99550 261.16750
+zoomBox -33.02950 -94.55600 363.68000 297.77000
+zoomBox -38.70250 -120.72850 428.01450 340.83150
+zoomBox -17.66450 -23.66600 189.42050 181.13100
+zoomBox -9.64450 13.33900 98.45600 120.24500
+zoomBox -5.45700 32.65650 50.97200 88.46200
+zoomBox -8.33050 19.40100 83.55500 110.27100
+zoomBox -9.64450 13.33900 98.45600 120.24500
+zoomBox -17.66650 -23.66750 189.42150 181.13200
+zoomBox -24.11200 -53.40350 262.51500 230.05650
+zoomBox -96.61600 -109.95650 452.47300 433.06500
+zoomBox -123.38350 -130.83550 522.60350 508.01350
+zoomBox -38.08550 -64.30350 299.12350 269.17950
+zoomBox -12.23650 -44.14100 231.39750 196.80100
+zoomBox 13.73300 -23.88450 163.35500 124.08400
+zoomBox -12.23800 -44.14250 231.39750 196.80100
+zoomBox -38.08800 -64.30550 299.12400 269.18050
+zoomBox -66.47250 -106.28550 400.25700 355.28700
+zoomBox -27.00350 -47.91150 259.62750 235.55250
+zoomBox -38.08850 -64.30650 299.12450 269.18050
+zoomBox -112.98500 -128.46950 353.74650 333.10450
+zoomBox -8.83900 -39.24950 277.79300 244.21550
+zoomBox -112.98550 -128.47050 353.74700 333.10450
+zoomBox -171.31450 -242.96800 588.68150 508.63050
+zoomBox -129.36800 -160.62800 419.72950 382.40200
+zoomBox -171.31500 -242.96800 588.68150 508.63050
+zoomBox -197.99000 -295.33100 696.12350 588.90300
+zoomBox -112.98700 -128.47200 353.74650 333.10400
+zoomBox -68.61450 -41.37100 175.02350 199.57500
+zoomBox -55.16750 -14.97450 120.86100 159.10900
+zoomBox -61.34600 -27.10250 145.74650 177.70150
+zoomBox -68.61450 -41.37100 175.02350 199.57500
+set sprCreateIeRingOffset 1.0
+set sprCreateIeRingThreshold 1.0
+set sprCreateIeRingJogDistance 1.0
+set sprCreateIeRingLayers {}
+set sprCreateIeRingOffset 1.0
+set sprCreateIeRingThreshold 1.0
+set sprCreateIeRingJogDistance 1.0
+set sprCreateIeRingLayers {}
+set sprCreateIeStripeWidth 10.0
+set sprCreateIeStripeThreshold 1.0
+set sprCreateIeStripeWidth 10.0
+set sprCreateIeStripeThreshold 1.0
+set sprCreateIeRingOffset 1.0
+set sprCreateIeRingThreshold 1.0
+set sprCreateIeRingJogDistance 1.0
+set sprCreateIeRingLayers {}
+set sprCreateIeStripeWidth 10.0
+set sprCreateIeStripeThreshold 1.0
+setAddStripeMode -ignore_block_check false -break_at none -route_over_rows_only false -rows_without_stripes_only false -extend_to_closest_target none -stop_at_last_wire_for_area false -partial_set_thru_domain false -ignore_nondefault_domains false -trim_antenna_back_to_shape none -spacing_type edge_to_edge -spacing_from_block 0 -stripe_min_length stripe_width -stacked_via_top_layer Metal9 -stacked_via_bottom_layer Metal1 -via_using_exact_crossover_size false -split_vias false -orthogonal_only true -allow_jog { padcore_ring  block_ring } -skip_via_on_pin {  standardcell } -skip_via_on_wire_shape {  noshape   }
+addStripe -nets {VDD VSS} -layer Metal1 -direction horizontal -width 1 -spacing 0.18 -number_of_sets 20 -start_from left -switch_layer_over_obs false -max_same_layer_jog_length 2 -padcore_ring_top_layer_limit Metal9 -padcore_ring_bottom_layer_limit Metal1 -block_ring_top_layer_limit Metal9 -block_ring_bottom_layer_limit Metal1 -use_wire_group 0 -snap_wire_center_to_grid None
+zoomBox -0.62750 -16.92200 126.55350 108.85350
+zoomBox -29.14450 -27.17750 146.88400 146.90600
+zoomBox -93.71500 -50.39800 192.91800 233.06800
+zoomBox -13.73050 -21.63400 135.89400 126.33700
+zoomBox 19.97550 -9.51300 111.86400 81.36000
+zoomBox 45.61650 -0.29200 93.58350 47.14500
+zoomBox 40.67500 -2.06900 97.10650 53.73900
+zoomBox 34.86150 -4.16000 101.25150 61.49650
+zoomBox 28.02200 -6.61950 106.12750 70.62300
+zoomBox 19.97500 -9.51350 111.86450 81.36050
+zoomBox 10.50850 -12.91800 118.61350 93.99250
+zoomBox -0.62900 -16.92300 126.55350 108.85400
+zoomBox 47.58000 -2.59100 104.01200 53.21750
+zoomBox 66.30800 3.76700 95.76650 32.90000
+zoomBox 71.98350 5.69350 93.26750 26.74250
+zoomBox 74.19950 6.44600 92.29150 24.33800
+zoomBox 58.45100 1.09900 99.22600 41.42350
+zoomBox 22.95700 -10.95150 114.85400 79.93000
+zoomBox -57.03700 -38.11200 150.07650 166.71300
+zoomBox -237.32250 -99.32300 229.45950 362.30100
+zoomBox -112.26700 -56.86400 174.39550 226.63100
+zoomBox -57.03750 -38.11250 150.07650 166.71300
+zoomBox -9.49800 -9.41250 117.69650 116.37650
+selectWire 4.3100 86.9650 131.7000 87.9650 1 VDD
+setDrawView fplan
+zoomBox 13.49600 23.05300 177.71450 103.26700
+zoomBox 17.36600 28.44550 156.95200 96.62750
+zoomBox -4.62050 -0.20200 262.78400 130.41400
+zoomBox -62.28600 -75.34250 540.37700 219.03350
+zoomBox -43.75850 -16.29550 326.35300 164.48850
+zoomBox -35.57600 9.78200 231.83000 140.39900
+zoomBox -43.75900 -16.29600 326.35300 164.48850
+setAddStripeMode -ignore_block_check false -break_at none -route_over_rows_only false -rows_without_stripes_only false -extend_to_closest_target none -stop_at_last_wire_for_area false -partial_set_thru_domain false -ignore_nondefault_domains false -trim_antenna_back_to_shape none -spacing_type edge_to_edge -spacing_from_block 0 -stripe_min_length stripe_width -stacked_via_top_layer Metal9 -stacked_via_bottom_layer Metal1 -via_using_exact_crossover_size false -split_vias false -orthogonal_only true -allow_jog { padcore_ring  block_ring } -skip_via_on_pin {  standardcell } -skip_via_on_wire_shape {  noshape   }
+addStripe -nets {VDD VSS} -layer Metal9 -direction horizontal -width 1 -spacing 0.4 -set_to_set_distance 100 -start_from bottom -switch_layer_over_obs false -max_same_layer_jog_length 2 -padcore_ring_top_layer_limit Metal9 -padcore_ring_bottom_layer_limit Metal1 -block_ring_top_layer_limit Metal9 -block_ring_bottom_layer_limit Metal1 -use_wire_group 0 -snap_wire_center_to_grid None
+zoomBox 13.89800 29.72400 207.09950 124.09500
+zoomBox -65.82300 -36.64950 369.60600 176.03950
+zoomBox 13.89700 29.72350 207.10000 124.09500
+zoomBox -26.05600 -3.54100 288.54250 150.12750
+zoomBox 23.43400 37.66400 187.65750 117.88050
+zoomBox -10.52700 9.38950 256.88450 140.00900
+zoomBox 23.43300 37.66400 187.65750 117.88100
+zoomBox 31.54000 44.41400 171.13100 112.59850
+zoomBox -26.05950 -3.54150 288.54450 150.12950
+zoomBox -44.33150 -18.75450 325.79100 162.03500
+zoomBox -2.35500 12.21500 224.94650 123.24250
+zoomBox -33.50700 -38.30900 401.93300 174.38550
+zoomBox -4.73150 1.72700 262.68350 132.34800
+zoomBox -33.50750 -38.30900 401.93300 174.38550
+zoomBox -62.15000 -78.15900 540.53600 216.22800
+zoomBox -4.73300 1.72650 262.68300 132.34800
+ui_view_box
+ui_view_box
+dbquery -area {-4.733 1.7265 262.683 132.348} -objType inst
+dbquery -area {-4.733 1.7265 262.683 132.348} -objType regular
+dbquery -area {-4.733 1.7265 262.683 132.348} -objType special
+selectWire 4.3100 86.9650 131.7000 87.9650 1 VDD
+deselectWire 4.3100 86.9650 131.7000 87.9650 1 VDD
+deselectWire 4.3100 86.9650 131.7000 87.9650 1 VDD
+selectWire 2.0100 129.8800 134.0000 131.6800 9 VSS
+deselectWire 2.0100 129.8800 134.0000 131.6800 9 VSS
+deselectWire 2.0100 129.8800 134.0000 131.6800 9 VSS
+selectWire 4.3100 127.5800 131.7000 129.3800 9 VDD
+deselectWire 4.3100 127.5800 131.7000 129.3800 9 VDD
+deselectWire 4.3100 127.5800 131.7000 129.3800 9 VDD
+selectWire 2.0100 129.8800 134.0000 131.6800 9 VSS
+deselectWire 2.0100 129.8800 134.0000 131.6800 9 VSS
+deselectWire 2.0100 129.8800 134.0000 131.6800 9 VSS
+selectWire 4.3100 127.5800 131.7000 129.3800 9 VDD
+deselectWire 4.3100 127.5800 131.7000 129.3800 9 VDD
+deselectWire 4.3100 127.5800 131.7000 129.3800 9 VDD
+selectWire 4.3100 56.6400 131.7000 57.6400 1 VDD
+zoomBox 8.02050 11.10450 235.32400 122.13300
+zoomBox 18.86000 19.07600 212.06900 113.45050
+zoomBox 8.01950 11.10400 235.32400 122.13300
+zoomBox -19.73900 -9.30800 294.87000 144.36550
+fit
+deselectAll
+gui_select -rect {-3.17100 126.47550 147.02650 5.64500}
+deleteSelectedFromFPlan
+setAddStripeMode -ignore_block_check false -break_at none -route_over_rows_only false -rows_without_stripes_only false -extend_to_closest_target none -stop_at_last_wire_for_area false -partial_set_thru_domain false -ignore_nondefault_domains false -trim_antenna_back_to_shape none -spacing_type edge_to_edge -spacing_from_block 0 -stripe_min_length stripe_width -stacked_via_top_layer Metal9 -stacked_via_bottom_layer Metal1 -via_using_exact_crossover_size false -split_vias false -orthogonal_only true -allow_jog { padcore_ring  block_ring } -skip_via_on_pin {  standardcell } -skip_via_on_wire_shape {  noshape   }
+addStripe -nets {VDD VSS} -layer Metal9 -direction horizontal -width 1 -spacing 0.4 -number_of_sets 20 -start_from bottom -switch_layer_over_obs false -max_same_layer_jog_length 2 -padcore_ring_top_layer_limit Metal9 -padcore_ring_bottom_layer_limit Metal1 -block_ring_top_layer_limit Metal9 -block_ring_bottom_layer_limit Metal1 -use_wire_group 0 -snap_wire_center_to_grid None
+setAddStripeMode -ignore_block_check false -break_at none -route_over_rows_only false -rows_without_stripes_only false -extend_to_closest_target none -stop_at_last_wire_for_area false -partial_set_thru_domain false -ignore_nondefault_domains false -trim_antenna_back_to_shape none -spacing_type edge_to_edge -spacing_from_block 0 -stripe_min_length stripe_width -stacked_via_top_layer Metal9 -stacked_via_bottom_layer Metal1 -via_using_exact_crossover_size false -split_vias false -orthogonal_only true -allow_jog { padcore_ring  block_ring } -skip_via_on_pin {  standardcell } -skip_via_on_wire_shape {  noshape   }
+addStripe -nets {VDD VSS} -layer Metal8 -direction vertical -width 1 -spacing 0.4 -number_of_sets 20 -start_from left -switch_layer_over_obs false -max_same_layer_jog_length 2 -padcore_ring_top_layer_limit Metal9 -padcore_ring_bottom_layer_limit Metal1 -block_ring_top_layer_limit Metal9 -block_ring_bottom_layer_limit Metal1 -use_wire_group 0 -snap_wire_center_to_grid None
+setSrouteMode -viaConnectToShape { noshape }
+sroute -connect { blockPin padPin padRing corePin floatingStripe } -layerChangeRange { Metal1(1) Metal9(9) } -blockPinTarget { nearestTarget } -padPinPortConnect { allPort oneGeom } -padPinTarget { nearestTarget } -corePinTarget { firstAfterRowEnd } -floatingStripeTarget { blockring padring ring stripe ringpin blockpin followpin } -allowJogging 1 -crossoverViaLayerRange { Metal1(1) Metal9(9) } -nets { VDD VSS } -allowLayerChange 1 -blockPin useLef -targetViaLayerRange { Metal1(1) Metal9(9) }
+setSrouteMode -viaConnectToShape { noshape }
+sroute -connect { blockPin padPin padRing corePin floatingStripe } -layerChangeRange { Metal1(1) Metal9(9) } -blockPinTarget { nearestTarget } -padPinPortConnect { allPort oneGeom } -padPinTarget { nearestTarget } -corePinTarget { firstAfterRowEnd } -floatingStripeTarget { blockring padring ring stripe ringpin blockpin followpin } -allowJogging 1 -crossoverViaLayerRange { Metal1(1) Metal9(9) } -nets { VDD VSS } -allowLayerChange 1 -blockPin useLef -targetViaLayerRange { Metal1(1) Metal9(9) }
+setLayerPreference Metal9 -isVisible 0
+setLayerPreference Via8 -isVisible 0
+setLayerPreference Metal8 -isVisible 0
+zoomBox -161.14950 -66.21400 415.60250 215.50550
+zoomBox -227.62300 -113.55350 570.65150 276.37050
+zoomBox -161.15050 -66.21500 415.60300 215.50550
+zoomBox -78.42550 -7.30150 222.64450 139.75900
+zoomBox -43.56550 17.52500 141.33050 107.83900
+zoomBox -17.04550 36.41150 79.47200 83.55650
+zoomBox -13.24050 39.27900 68.79950 79.35200
+setLayerPreference Metal8 -isVisible 1
+setLayerPreference Via8 -isVisible 1
+setLayerPreference Via8 -isVisible 0
+setLayerPreference Via8 -isVisible 1
+setLayerPreference Metal9 -isVisible 1
+addEndCap -preCap FILL1 -postCap FILL1 -prefix ENDCAP
+zoomBox -2.25650 42.88950 57.01800 71.84250
+zoomBox 8.77900 46.51650 45.18150 64.29750
+zoomBox 15.55650 48.74400 37.91250 59.66400
+zoomBox 2.03300 44.29900 52.41700 68.90950
+zoomBox -20.22900 36.98150 76.29250 84.12850
+zoomBox -78.61950 17.78900 138.91600 124.04600
+zoomBox -174.73250 -13.80350 241.99900 189.75250
+setLayerPreference Poly -isVisible 0
+setLayerPreference Poly -isVisible 1
+setLayerPreference node_layer -isVisible 0
+zoomBox -147.45800 1.97500 206.76450 174.99800
+zoomBox -87.81700 36.47700 129.71950 142.73450
+zoomBox -51.19050 57.66500 82.40500 122.92100
+zoomBox -28.69750 70.67750 53.34750 110.75300
+zoomBox -10.24350 78.18200 32.58550 99.10200
+zoomBox 0.34700 83.48550 19.35150 92.76850
+zoomBox 4.72300 85.84700 13.15600 89.96600
+zoomBox 5.24650 86.12900 12.41450 89.63050
+zoomBox 6.39100 86.74650 10.79400 88.89700
+zoomBox 7.26200 87.21600 9.56100 88.33900
+zoomBox 7.79100 87.50150 8.81200 88.00000
+zoomBox 7.99200 87.61000 8.52550 87.87050
+zoomBox 8.02500 87.62800 8.47850 87.84950
+zoomBox 8.12300 87.66350 8.32500 87.76200
+zoomBox 8.02300 87.62750 8.47900 87.85000
+zoomBox 7.79800 87.54650 8.82600 88.04850
+zoomBox 7.42850 87.41350 9.39750 88.37550
+zoomBox 6.45700 87.06500 10.89900 89.23450
+zoomBox 5.78750 86.82400 11.93600 89.82750
+zoomBox 3.57600 86.03150 15.35700 91.78600
+zoomBox -2.22050 83.95250 24.33150 96.92200
+zoomBox -15.28500 79.26650 44.55950 108.49800
+zoomBox -44.72900 68.70750 90.14700 134.58900
+zoomBox -93.19400 51.32600 165.18850 177.53500
+zoomBox -212.62950 40.08350 208.10350 245.59400
+zoomBox -267.25050 34.94150 227.72950 276.71900
+zoomBox -93.19450 51.32500 165.18850 177.53450
+gui_select -next -point {96.8895 69.2175}
+zoomBox -212.63150 40.08200 208.10400 245.59400
+zoomBox -61.88300 72.84550 124.80000 164.03250
+zoomBox -15.48650 82.92900 99.16100 138.92950
+uiSetTool copy
+zoomBox 30.50500 92.92500 73.74500 114.04600
+zoomBox -15.49000 82.92850 99.16150 138.93100
+zoomBox -108.07400 62.80550 150.32250 189.02150
+zoomBox -260.47000 29.68350 234.53700 271.47400
+zoomBox -603.71500 -38.15650 344.56450 425.03900
+zoomBox -326.62150 16.60800 255.74150 301.06850
+zoomBox -260.47200 29.68200 234.53700 271.47350
+zoomBox -496.00300 -16.86850 310.03650 376.84850
+zoomBox -730.44050 -63.20250 385.18550 481.73450
+setRouteMode -earlyGlobalHonorMsvRouteConstraint false -earlyGlobalRoutePartitionPinGuide true
+setEndCapMode -reset
+setEndCapMode -boundary_tap false
+setNanoRouteMode -quiet -droutePostRouteSpreadWire 1
+setNanoRouteMode -quiet -droutePostRouteWidenWireRule LEFDefaultRouteSpec_gpdk090
+setNanoRouteMode -quiet -timingEngine {}
+setUsefulSkewMode -noBoundary false -maxAllowedDelay 1
+setPlaceMode -reset
+setPlaceMode -congEffort auto -timingDriven 1 -clkGateAware 1 -powerDriven 0 -ignoreScan 1 -reorderScan 1 -ignoreSpare 0 -placeIOPins 1 -moduleAwareSpare 0 -preserveRouting 1 -rmAffectedRouting 0 -checkRoute 0 -swapEEQ 0
+setPlaceMode -fp false
+place_design
+fit
+zoomBox -16.44100 25.32150 168.45300 115.63450
+zoomBox -112.75600 -21.32300 241.44400 151.68900
+setDrawView place
+zoomBox -50.67750 12.87100 166.84650 119.12250
+zoomBox -23.26100 27.97250 133.90100 104.73950
+setLayerPreference node_layer -isVisible 1
+zoomBox -10.53500 34.06350 123.05300 99.31550
+zoomBox 0.28250 39.24100 113.83200 94.70500
+zoomBox -23.26150 27.97200 133.90100 104.73950
+zoomBox -38.23400 20.80600 146.66400 111.12100
+zoomBox -55.84850 12.37550 161.67850 118.62850
+zoomBox -76.57150 2.45700 179.34300 127.46050
+zoomBox -101.01850 -9.17800 200.05750 137.88500
+zoomBox -129.77950 -22.86650 224.42750 150.14900
+zoomBox -101.01900 -9.17850 200.05750 137.88500
+zoomBox -55.79200 12.34600 161.73600 118.59950
+zoomBox -78.08700 3.08500 177.82850 128.08900
+zoomBox -104.31650 -7.81000 196.76050 139.25350
+setLayerPreference node_layer -isVisible 0
+zoomBox -61.20450 3.13900 156.32350 109.39250
+zoomBox -7.55150 16.76500 106.00000 72.23000
+zoomBox 15.05800 22.50650 84.79350 56.56950
+zoomBox 25.04350 25.04250 75.42750 49.65300
+selectInst {mem_reg[6][22]}
+zoomBox 21.66700 22.29500 80.94250 51.24850
+zoomBox 1.05400 5.52200 114.60850 60.98850
+zoomBox -26.04100 -16.52600 158.86350 73.79200
+zoomBox -38.43200 -26.60900 179.10250 79.64750
+zoomBox -53.01050 -38.47150 202.91300 86.53650
+deselectAll
+selectInst {mem_reg[0][24]}
+deselectAll
+selectInst {mem_reg[2][7]}
+deselectAll
+selectInst {mem_reg[6][10]}
+deselectAll
+selectInst {mem_reg[7][22]}
+deselectAll
+selectInst {mem_reg[4][1]}
+deselectAll
+selectInst {mem_reg[2][1]}
+deselectAll
+selectInst {data_out_reg[23]}
+zoomBox -33.14500 -32.81200 184.39050 73.44500
+zoomBox -76.38350 -45.13050 224.70450 101.93850
+zoomBox -103.88000 -52.96400 250.34150 120.05850
+fit
+zoomBox -93.28950 -16.17900 260.90750 156.83150
+zoomBox -120.84250 -40.49000 369.39600 198.97100
+zoomBox -139.39500 -55.62850 437.35650 226.09100
+zoomBox -79.86700 -7.59450 221.20250 139.46550
+zoomBox -48.68550 17.26550 108.47500 94.03200
+zoomBox -35.54550 27.74150 60.97100 74.88600
+zoomBox -25.59450 35.20000 44.13900 69.26200
+deselectAll
+zoomBox -78.85750 -10.02950 138.66850 96.22300
+zoomBox -25.59600 35.19950 44.13850 69.26200
+zoomBox -13.58450 45.40050 22.81800 63.18150
+zoomBox -6.28650 51.59800 9.86550 59.48750
+zoomBox -3.04850 54.34700 4.11900 57.84800
+zoomBox -1.61250 55.56650 1.56950 57.12100
+zoomBox -1.06550 56.03150 0.59650 56.84350
+selectObject IO_Pin {data_in[23]}
+zoomBox -2.21150 55.58300 1.53500 57.41300
+zoomBox -3.50550 55.07600 2.59550 58.05600
+zoomBox -7.70900 53.42900 6.04150 60.14550
+zoomBox -14.62850 50.71950 11.71400 63.58650
+zoomBox -27.88500 45.52800 22.58050 70.17850
+fit
+deselectAll
+zoomBox 20.12250 44.58750 153.70800 109.83850
+zoomBox -106.53050 -46.91100 247.66950 126.10100
+zoomBox -6.32400 46.84050 150.83700 123.60700
+zoomBox -37.02200 18.12000 180.50150 124.37100
+fit
+zoomBox -23.44850 48.59100 161.44550 138.90400
+zoomBox -9.34400 61.78700 147.81600 138.55300
+zoomBox 21.49750 90.64150 118.01350 137.78550
+zoomBox 44.95950 112.59200 95.34150 137.20150
+zoomBox 60.20150 122.31100 86.50150 135.15750
+selectObject IO_Pin {data_in[4]}
+zoomBox 42.98700 111.69500 93.36900 136.30450
+zoomBox 12.60200 102.52300 126.15150 157.98700
+zoomBox -37.41200 87.42550 180.11300 193.67750
+zoomBox -168.59500 47.82650 321.65200 287.29200
+zoomBox -45.58200 90.05200 210.33000 215.05450
+deselectAll
+zoomBox -262.09200 13.58100 416.45450 345.02300
+zoomBox -697.90650 -140.34700 831.36500 606.63900
+zoomBox -209.95100 31.99700 366.81450 313.72300
+zoomBox -25.91850 96.99650 191.60850 203.24950
+zoomBox 43.48800 121.51050 125.53100 161.58500
+zoomBox 69.66550 130.75600 100.60900 145.87050
+selectObject IO_Pin {data_in[27]}
+zoomBox 41.96250 125.31350 124.01100 165.39100
+zoomBox -31.49150 110.88500 186.06100 217.15050
+zoomBox -226.24900 72.62900 350.58800 354.39000
+zoomBox -618.27950 -4.37750 681.76700 630.64150
+zoomBox -1501.81700 -177.93000 1428.16150 1253.24350
+deselectAll
+fit
+zoomBox -30.71350 47.98600 154.17950 138.29850
+zoomBox -7.82900 72.13050 125.75600 137.38150
+zoomBox 15.16100 96.38800 97.19950 136.46050
+zoomBox 32.65100 114.84150 75.47600 135.75950
+zoomBox 45.81850 126.87700 61.97050 134.76650
+zoomBox 51.00850 130.39300 57.10250 133.36950
+zoomBox 52.96650 131.71800 55.26550 132.84100
+zoomBox 51.00500 130.39100 57.10500 133.37050
+zoomBox 44.33150 125.87500 63.36300 135.17100
+zoomBox 23.51600 111.78800 82.88550 140.78750
+zoomBox 40.55800 123.32100 66.90100 136.18850
+zoomBox 42.59650 124.70100 64.98850 135.63850
+zoomBox 47.05500 127.71850 60.80650 134.43550
+zoomBox 49.02350 129.05100 58.95950 133.90450
+zoomBox 51.32150 131.33500 56.50900 133.86900
+zoomBox 51.69800 131.70900 56.10750 133.86300
+zoomBox 52.52100 132.52750 55.22950 133.85050
+zoomBox 52.71750 132.72300 55.02000 133.84750
+zoomBox 52.88450 132.88900 54.84200 133.84500
+zoomBox 52.71750 132.72300 55.02000 133.84750
+zoomBox 52.52100 132.52750 55.22950 133.85050
+zoomBox 52.88450 132.88900 54.84200 133.84500
+zoomBox 53.02600 133.03000 54.69050 133.84300
+zoomBox 53.33650 133.33850 54.35900 133.83800
+zoomBox 53.02400 133.02850 54.69150 133.84300
+zoomBox 52.88150 132.88650 54.84350 133.84500
+zoomBox 52.01150 132.02150 55.77150 133.85800
+zoomBox 49.72900 129.75350 58.20500 133.89350
+zoomBox 44.58450 124.64050 63.68950 133.97250
+zoomBox 45.55700 129.65700 54.03450 133.79800
+zoomBox 45.67350 130.25700 52.87950 133.77700
+zoomBox 45.98850 131.88300 49.75050 133.72050
+zoomBox 46.14000 132.15450 49.33800 133.71650
+zoomBox 46.37800 132.58100 48.68950 133.71000
+zoomBox 45.59850 131.18650 50.80900 133.73150
+zoomBox 43.28400 127.04600 57.10200 133.79550
+zoomBox 37.14950 116.06900 73.78850 133.96550
+zoomBox 24.80150 93.97250 107.37700 134.30700
+zoomBox 42.93500 94.82450 86.04000 115.87950
+zoomBox 50.27850 99.66650 76.75150 112.59750
+zoomBox 56.78000 103.95400 68.52700 109.69200
+zoomBox 45.78500 96.70400 82.43100 114.60400
+zoomBox 19.06100 79.08300 116.22900 126.54550
+zoomBox -71.87150 19.12600 231.23500 167.18100
+zoomBox -242.58000 -173.57400 561.09850 218.98950
+zoomBox -111.57400 -25.69100 307.95200 179.23000
+zoomBox -43.18850 51.50500 175.80750 158.47550
+zoomBox -7.49150 91.80150 106.82650 147.64100
+zoomBox 11.14350 112.83650 70.81800 141.98500
+zoomBox 20.91300 122.56350 52.06400 137.77950
+zoomBox 26.84850 128.47350 40.67100 135.22500
+zoomBox 29.48150 131.09500 35.61600 134.09150
+zoomBox 30.48500 132.09450 33.68800 133.65900
+zoomBox 30.90750 132.51600 32.87500 133.47700
+zoomBox 29.79250 131.40650 35.01300 133.95650
+zoomBox 29.47650 131.09250 35.61850 134.09250
+zoomBox 29.10500 130.72300 36.33100 134.25250
+zoomBox 30.14300 132.19100 33.91600 134.03400
+zoomBox 30.58050 132.80950 32.89800 133.94150
+zoomBox 30.68500 132.95700 32.65500 133.91950
+zoomBox 29.70400 131.57250 34.93050 134.12550
+zoomBox 27.73250 128.78650 39.51200 134.54050
+zoomBox 23.28800 122.50550 49.84000 135.47500
+zoomBox 33.59250 128.75200 45.37450 134.50700
+zoomBox 38.16450 131.52350 43.39300 134.07750
+zoomBox 39.90750 132.58050 42.63800 133.91400
+zoomBox 36.76100 130.67250 44.00100 134.20900
+zoomBox 33.58700 128.74850 45.37600 134.50700
+zoomBox 28.41850 125.61550 47.61550 134.99250
+zoomBox 25.66350 124.16500 48.24900 135.19700
+zoomBox 34.44150 128.78700 46.23150 134.54600
+zoomBox 39.77300 131.59500 45.00600 134.15100
+zoomBox 41.80650 132.66550 44.53900 134.00000
+zoomBox 42.86850 133.22450 44.29500 133.92150
+zoomBox 40.40700 131.92850 44.86000 134.10350
+zoomBox 37.09050 130.18200 45.62250 134.34950
+zoomBox 35.86600 129.53750 45.90400 134.44050
+zoomBox 32.73100 127.88650 46.62450 134.67300
+zoomBox 22.38500 122.43950 49.00150 135.44050
+zoomBox 2.56700 112.00450 53.55700 136.91100
+zoomBox -71.48450 75.94950 63.71550 141.98900
+zoomBox -53.65150 84.63200 61.26900 140.76600
+zoomBox 2.56600 112.00350 53.55800 136.91100
+zoomBox 27.51050 124.14750 50.13650 135.19950
+zoomBox 39.90250 130.18100 48.43650 134.34950
+zoomBox 44.57650 132.45600 47.79600 134.02850
+zoomBox 45.00100 132.66300 47.73750 133.99950
+zoomBox 39.90000 130.17900 48.43700 134.34900
+zoomBox 38.57450 129.53400 48.61850 134.44000
+zoomBox 33.02350 126.83100 49.38000 134.82050
+zoomBox 23.98500 122.43050 50.62000 135.44050
+zoomBox 14.98900 118.05050 51.85400 136.05750
+zoomBox 28.89650 125.68700 48.14050 135.08700
+zoomBox 36.15650 129.67350 46.20250 134.58050
+zoomBox 39.94650 131.75450 45.19050 134.31600
+zoomBox 41.92500 132.84050 44.66200 134.17750
+zoomBox 38.35450 130.88050 45.61500 134.42700
+zoomBox 31.16750 126.93500 47.53350 134.92900
+zoomBox 14.97200 118.04200 51.85750 136.05900
+zoomBox -3.32100 107.99800 56.74100 137.33600
+zoomBox -21.53000 98.00050 61.60200 138.60700
+zoomBox -46.73150 84.16350 68.33050 140.36650
+zoomBox 9.26900 111.94950 60.32350 136.88750
+zoomBox 30.61900 122.54300 57.27100 135.56150
+zoomBox 43.59000 128.97850 55.41700 134.75550
+zoomBox 49.34550 131.83450 54.59350 134.39800
+zoomBox 51.89900 133.10100 54.22850 134.23900
+zoomBox 47.57550 130.95700 54.84650 134.50850
+zoomBox 39.59950 126.99850 55.98750 135.00350
+zoomBox 47.91450 130.80600 55.18750 134.35850
+zoomBox 51.08450 132.25850 54.88150 134.11300
+zoomBox 50.43950 131.99950 54.90650 134.18150
+zoomBox 46.50100 130.41900 55.05900 134.59900
+zoomBox 38.95600 127.39050 55.35050 135.39850
+zoomBox 24.50300 121.58900 55.90900 136.92950
+zoomBox -3.18600 110.47450 56.97950 139.86300
+zoomBox -39.58350 95.86450 58.38700 143.71900
+zoomBox 6.19950 114.24000 57.34100 139.22050
+zoomBox 34.01250 125.40300 56.70550 136.48750
+zoomBox 44.61750 129.65900 56.46350 135.44550
+zoomBox 51.83050 132.55400 56.29950 134.73700
+zoomBox 54.55100 133.64600 56.23750 134.47000
+zoomBox 53.19950 133.40400 56.43300 134.98350
+zoomBox 49.68100 132.75450 56.97050 136.31500
+zoomBox 41.82300 131.23100 58.25450 139.25700
+zoomBox 24.19700 127.74850 61.23100 145.83800
+zoomBox -14.80150 119.45100 68.66400 160.22050
+zoomBox -78.99450 105.79250 80.89900 183.89400
+zoomBox -201.96850 79.62750 104.33800 229.24550
+getCTSMode -engine -quiet
+zoomBox -252.15850 70.53150 108.20200 246.55250
+zoomBox -381.03850 48.23150 117.73050 291.85950
+zoomBox -806.46850 -24.88400 149.01750 441.83150
+zoomBox -1365.70550 -120.99550 190.14400 638.97250
+zoomBox -536.92950 -85.22750 153.41000 251.97500
+zoomBox -169.19700 -69.21450 137.11150 80.40450
+zoomBox -129.58000 -57.00150 130.78250 70.17500
+zoomBox -22.27250 -23.91950 113.63900 42.46750
+zoomBox 32.56600 -10.11600 83.82500 14.92200
+zoomBox 45.45250 -6.41950 76.93200 8.95700
+selectObject IO_Pin {data_out[7]}
+zoomBox 26.13500 -12.17200 86.44100 17.28500
+zoomBox 19.00300 -14.29600 89.95150 20.35950
+zoomBox -24.53400 -27.26050 111.38150 39.12850
+zoomBox -107.93850 -52.09650 152.43450 75.08500
+zoomBox -174.95650 -72.05300 185.42200 103.97700
+deselectAll
+zoomBox -22.53100 -28.09750 113.38650 38.29250
+zoomBox 34.95700 -11.51950 86.21850 13.51950
+zoomBox 53.76850 -4.91650 76.51450 6.19400
+zoomBox 57.93200 -3.45500 74.36650 4.57250
+zoomBox 63.53350 -1.39750 69.73250 1.63050
+zoomBox 64.46500 -1.04900 68.94350 1.13850
+selectObject IO_Pin clk
+zoomBox 65.92450 -0.52400 67.61450 0.30150
+zoomBox 64.46350 -1.04950 68.94350 1.13900
+zoomBox 60.58900 -2.44350 72.47050 3.36000
+zoomBox 50.31850 -6.13950 81.82100 9.24800
+zoomBox 23.04600 -15.90250 106.57500 24.89800
+zoomBox -32.31850 -35.31900 155.93450 56.63500
+zoomBox -157.09650 -79.08000 267.18000 128.16150
+zoomBox -196.67900 -92.96200 302.47000 150.85150
+getCTSMode -engine -quiet
+getCTSMode -engine -quiet
+create_ccopt_clock_tree_spec
+ctd_win -side none -id ctd_window
+redirect -quiet {set honorDomain [getAnalysisMode -honorClockDomains]} > /dev/null
+timeDesign -postCTS -pathReports -drvReports -slackReports -numPaths 50 -prefix memory_postCTS -outDir timingReports
+getCTSMode -engine -quiet
+setOptMode -fixCap true -fixTran true -fixFanoutLoad false
+optDesign -postCTS
+setOptMode -fixCap true -fixTran true -fixFanoutLoad false
+optDesign -postCTS
+deselectAll
+zoomBox -419.25600 -180.42800 536.95850 286.64350
+zoomBox -239.57550 -109.81900 347.66050 177.02150
+zoomBox -102.88600 -56.10500 203.65600 93.62800
+zoomBox -7.31200 -49.01400 152.70550 29.14800
+zoomBox 6.05600 -42.31200 142.07150 24.12600
+zoomBox 23.87350 -30.73300 122.14600 17.26900
+zoomBox 30.83200 -26.21100 114.36400 14.59100
+zoomBox 57.40400 -12.02500 94.46850 6.07950
+zoomBox 67.53500 -6.61600 86.88300 2.83450
+zoomBox 71.80350 -4.33750 83.68700 1.46700
+zoomBox 73.68950 -3.33100 82.27550 0.86300
+selectObject IO_Pin {data_in[15]}
+zoomBox 76.19250 -1.58100 80.00250 0.28000
+zoomBox 73.68800 -3.33200 82.27600 0.86300
+zoomBox 68.04350 -7.27650 87.39900 2.17800
+zoomBox 58.75150 -13.77000 95.83200 4.34250
+zoomBox 40.95150 -26.21000 111.98800 8.48850
+zoomBox 6.85150 -50.04050 142.93750 16.43200
+zoomBox -58.47100 -95.69200 202.22850 31.64900
+zoomBox -183.60800 -183.14550 315.81100 60.80000
+zoomBox -58.47200 -95.69300 202.22850 31.64850
+zoomBox 17.55000 -42.56400 133.22550 13.93850
+zoomBox 40.94800 -26.21200 111.98700 8.48750
+zoomBox 61.66350 -11.73500 93.18500 3.66200
+zoomBox 69.56100 -6.21600 86.01650 1.82200
+zoomBox 73.68250 -3.33500 82.27400 0.86150
+zoomBox 75.83450 -1.83150 80.32100 0.36000
+deselectAll
+selectObject IO_Pin {data_in[7]}
+zoomBox 75.84150 -1.59150 79.65550 0.27150
+zoomBox 75.84800 -1.38750 79.09000 0.19600
+zoomBox 75.85800 -1.06650 78.20050 0.07750
+zoomBox 75.82450 -2.11450 81.10550 0.46500
+zoomBox 75.78650 -3.29800 84.38650 0.90250
+zoomBox 75.76950 -3.83950 85.88700 1.10250
+zoomBox 75.76950 -8.41100 98.57200 2.72700
+zoomBox 75.76950 -18.71350 127.16050 6.38900
+zoomBox 75.76950 -11.56700 107.33000 3.84900
+zoomBox 75.76900 -7.17850 95.15150 2.28900
+zoomBox 75.76800 -3.84000 85.88650 1.10250
+zoomBox 75.76750 -2.09750 81.05000 0.48300
+zoomBox 75.76700 -1.36300 79.01150 0.22200
+zoomBox 75.76550 -2.83000 83.08100 0.74350
+zoomBox 75.76350 -6.13600 92.25400 1.91900
+zoomBox 75.76250 -11.57850 107.35450 3.85300
+zoomBox 75.76250 -15.95150 119.48850 5.40700
+zoomBox 75.76150 -35.70950 174.31050 12.42750
+zoomBox 75.76000 -68.23100 264.55100 23.98550
+zoomBox 75.75950 -130.53250 437.42450 46.12600
+zoomBox 75.75800 -249.88250 768.59550 88.54000
+zoomBox 75.75800 -406.77100 1203.92800 144.29350
+fit
+zoomBox -156.05750 -29.50400 334.18250 209.95800
+zoomBox -44.21500 -24.61900 211.69500 100.38250
+zoomBox 23.73200 -21.65150 137.28100 33.81250
+zoomBox 38.77100 -20.99500 120.81050 19.07800
+zoomBox 49.63650 -20.52050 108.91050 8.43250
+zoomBox 57.48700 -20.17750 100.31250 0.74100
+zoomBox 49.15850 -24.68500 108.43300 4.26800
+deselectAll
+zoomBox 54.04500 -17.96150 96.87150 2.95750
+zoomBox 57.57550 -13.10350 88.51800 2.01050
+zoomBox 61.96950 -7.05800 78.12250 0.83200
+zoomBox 63.82150 -4.51000 73.74150 0.33550
+selectObject IO_Pin clk
+zoomBox 60.06100 -9.89100 82.42000 1.03050
+zoomBox 64.65300 -3.31950 71.82150 0.18200
+zoomBox 66.12500 -1.21300 68.42400 -0.09000
+zoomBox 66.51150 -0.66050 67.53200 -0.16200
+fit
+setNanoRouteMode -quiet -routeWithTimingDriven 1
+setNanoRouteMode -quiet -routeWithSiDriven 1
+setNanoRouteMode -quiet -routeTopRoutingLayer 9
+setNanoRouteMode -quiet -routeBottomRoutingLayer 1
+setNanoRouteMode -quiet -drouteEndIteration 1
+setNanoRouteMode -quiet -routeWithTimingDriven true
+setNanoRouteMode -quiet -routeWithSiDriven true
+routeDesign -globalDetail
+setLayerPreference node_layer -isVisible 1
+zoomBox -17.91600 6.28100 139.24400 83.04700
+zoomBox -7.33150 8.40500 126.25450 73.65600
+zoomBox 9.31250 11.74450 105.82850 58.88850
+zoomBox 1.66500 10.21000 115.21350 65.67350
+zoomBox -17.91650 6.28050 139.24400 83.04700
+zoomBox -45.01950 0.84250 172.50400 107.09350
+zoomBox -62.25500 -2.61650 193.65500 122.38500
+zoomBox -82.53250 -6.68550 218.53900 140.37550
+zoomBox -134.45300 -17.10400 282.25500 186.44050
+zoomBox -61.78050 22.49500 155.74450 128.74700
+zoomBox -7.70750 47.91750 74.33200 87.99050
+zoomBox 10.50650 56.48050 46.90850 74.26150
+zoomBox -13.48800 45.19950 83.03300 92.34600
+zoomBox -95.13200 6.81500 205.95400 153.88300
+zoomBox -141.28600 -14.88450 275.44300 188.67050
+setDrawView place
+setDrawView place
+setDrawView place
+ui_view_box
+ui_view_box
+dbquery -area {-141.286 -14.8845 275.443 188.6705} -objType inst
+dbquery -area {-141.286 -14.8845 275.443 188.6705} -objType regular
+dbquery -area {-141.286 -14.8845 275.443 188.6705} -objType special
+selectWire 88.3950 4.3100 89.3950 129.3800 8 VDD
+deselectWire 88.3950 4.3100 89.3950 129.3800 8 VDD
+deselectWire 88.3950 4.3100 89.3950 129.3800 8 VDD
+selectWire 88.3950 4.3100 89.3950 129.3800 8 VDD
+deselectWire 88.3950 4.3100 89.3950 129.3800 8 VDD
+deselectWire 88.3950 4.3100 89.3950 129.3800 8 VDD
+selectInst {mem_reg[0][2]}
+deselectInst {mem_reg[0][2]}
+deselectInst {mem_reg[0][2]}
+selectInst g18522__6260
+deselectInst g18522__6260
+deselectInst g18522__6260
+selectInst g18522__6260
+deselectInst g18522__6260
+deselectInst g18522__6260
+selectInst g18522__6260
+deselectInst g18522__6260
+deselectInst g18522__6260
+selectObject Wire n_196(197350,160230,197630,169790)
+deselectObject Wire n_196(197350,160230,197630,169790)
+deselectObject Wire n_196(197350,160230,197630,169790)
+selectInst g18489__9945
+deselectInst g18489__9945
+deselectInst g18489__9945
+selectInst g18489__9945
+saveDesign memory_routing.enc
+streamOut memory.gds -libName DesignLib -units 2000 -mode ALL

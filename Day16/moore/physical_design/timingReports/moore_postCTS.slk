@@ -1,0 +1,8 @@
+# Format: clock  timeReq  slackR/slackF  setupR/setupF  instName/pinName   # cycle(s)
+clk(R)->clk(R)	0.600    */0.258         */0.400         dout    1
+clk(R)->clk(R)	0.854    0.262/*         0.136/*         state_reg[1]/D    1
+clk(R)->clk(R)	0.858    0.325/*         0.132/*         dout_reg/D    1
+clk(R)->clk(R)	0.803    0.403/*         0.187/*         state_reg[0]/D    1
+clk(R)->clk(R)	1.037    0.489/*         -0.047/*        state_reg[1]/RN    1
+clk(R)->clk(R)	1.037    0.489/*         -0.047/*        dout_reg/RN    1
+clk(R)->clk(R)	1.037    0.489/*         -0.047/*        state_reg[0]/RN    1

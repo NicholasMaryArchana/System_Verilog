@@ -1,0 +1,1809 @@
+
+Cadence Tempus(TM) Timing Solution.
+Copyright 2024 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+Version:	v23.13-s084_1, built Fri Nov 22 17:27:06 PST 2024
+Options:	
+Date:		Mon Jun 22 14:07:38 2026
+Host:		cadence (x86_64 w/Linux 4.18.0-425.3.1.el8.x86_64) (8cores*16cpus*Intel(R) Core(TM) i7-10875H CPU @ 2.30GHz 16384KB)
+OS:		Red Hat Enterprise Linux 8.7 (Ootpa)
+
+License:
+		[14:07:38.094137] Configured Lic search path (23.02-s006): 5280@cadence
+
+		tpsxl	Tempus Timing Signoff Solution XL	23.1	checkout succeeded
+		16 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+**ERROR: (IMPOAX-8053):	Could not open shared library libtempusoax22.so : liboaPrivateCDS.so: cannot open shared object file: No such file or directory.
+**ERROR: (IMPOAX-8053):	Could not open shared library libcdsSkillPcell.so : /home/install/SSV231/tools.lnx86/ssv/bin/64bit/../../../lib/64bit/libcdsSkillPcell.so: undefined symbol: _ZTIN12OpenAccess_413oaFSComponentE.
+**ERROR: (IMPOAX-8033):	OpenAccess features will be disabled in this session.
+Change the soft stacksize limit to 0.2%RAM (63 mbytes). Set global soft_stack_size_limit to change the value.
+environment variable TMPDIR is '/tmp/ssv_tmpdir_33533_b0a293d8-bcf0-422a-9207-b8a1471f28f9_C7d6JQ'.
+<CMD> ::stop_gui -keepDgui
+Has not load the powerDB, will keep enalbed
+Has not load the powerDB, will keep enalbed
+<CMD> read_design -physical_data mealy_routing.enc.dat/ mealy_1001_1100
+# Tempus Timing Solution 23.13-s084_1
+# read_design
+#  -physical_data 1
+#  dir mealy_routing.enc.dat/ mealy_1001_1100
+Set Default Input Pin Transition as 0.1 ps.
+Loading design 'mealy_1001_1100' saved by 'Innovus' '21.15-s110_1' on 'Mon Jun 22 12:10:48 2026'.
+**ERROR: (IMPOAX-820):	The OpenAccess (OA) features are disabled in the current session of Tempus Timing Solution because the oax shared library could not be loaded properly. This could be because your installation was not properly configured. To enable OA features, exit the current session and re-launch Tempus Timing Solution either after fixing your installation by running the Configure Installation phase, or after setting the OA_HOME variable to point to a proper OA installation. Check the "OpenAccess Installation and Configuration Guide" manual for more information.
+
+**ERROR: (IMPOAX-850):	oaxCreateCdsLibArray command cannot be run as OpenAccess features are disabled in this session.
+#% Begin Load MMMC data ... (date=06/22 14:09:32, mem=1743.0M)
+**WARN: (UI-638):	The option '-cap_table' to the command 'create_rc_corner' is ignored since it is related to the RC extraction mode which Tempus does not support. Tempus only supports the signoff QRC extraction.
+Number of views requested 1 are allowed with the current licenses... continuing with set_analysis_view.
+#% End Load MMMC data ... (date=06/22 14:09:32, total cpu=0:00:00.0, real=0:00:00.0, peak res=1743.4M, current mem=1743.4M)
+rc_corner
+
+Loading LEF file /home/vlsi20/System_Verilog/Day18/fsm/mealy_routing.enc.dat/libs/lef/gsclib090_translated.lef ...
+**WARN: (IMPLF-105):	The layer 'Oxide' specified in SAMENET spacing
+rule is neither a routing layer nor a cut layer. The rule is ignored.
+**WARN: (IMPLF-105):	The layer 'Poly' specified in SAMENET spacing
+rule is neither a routing layer nor a cut layer. The rule is ignored.
+Set DBUPerIGU to M2 pitch 580.
+**WARN: (IMPLF-200):	Pin 'A' in macro 'ANTENNA' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+
+##  Check design process and node:  
+##  Both design process and tech node are not set.
+
+Loading view definition file from /home/vlsi20/System_Verilog/Day18/fsm/mealy_routing.enc.dat/viewDefinition.tcl
+Reading slow timing library '/home/install/FOUNDRY/digital/90nm/dig/lib/slow.lib' ...
+Read 479 cells in library 'slow' 
+Reading fast timing library '/home/install/FOUNDRY/digital/90nm/dig/lib/fast.lib' ...
+Read 479 cells in library 'fast' 
+*** End library_loading (cpu=0.02min, real=0.02min, mem=83.0M, fe_cpu=0.36min, fe_real=1.92min, fe_mem=1874.9M) ***
+#% Begin Load netlist data ... (date=06/22 14:09:33, mem=1811.2M)
+*** Begin netlist parsing (mem=1874.9M) ***
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR2XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR2XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR2X4' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR2X4' is defined in LEF but not in the timing library.
+**WARN: (EMS-62):	Message <IMPVL-159> has exceeded the default message display limit of 20.
+To avoid this warning, increase the display limit per unique message by
+using the set_message -limit <number> command.
+The message limit can be removed by using the set_message -no_limit command.
+Note that setting a very large number using the set_message -limit command
+or removing the message limit using the set_message -no_limit command can
+significantly increase the log file size.
+To suppress a message, use the set_message -suppress command.
+Reading verilogBinary netlist '/home/vlsi20/System_Verilog/Day18/fsm/mealy_routing.enc.dat/mealy_1001_1100.v.bin'
+
+*** Memory Usage v#3 (Current mem = 2078.883M, initial mem = 843.133M) ***
+*** End netlist parsing (cpu=0:00:00.0, real=0:00:00.0, mem=2078.9M) ***
+#% End Load netlist data ... (date=06/22 14:09:34, total cpu=0:00:00.4, real=0:00:01.0, peak res=1928.0M, current mem=1920.0M)
+Top level cell is mealy_1001_1100.
+Has not load the powerDB, will keep enalbed
+Has not load the powerDB, will keep enalbed
+Building hierarchical netlist for Cell mealy_1001_1100 ...
+***** UseNewTieNetMode *****.
+*** Netlist is unique.
+** info: there are 967 modules.
+** info: there are 24 stdCell insts.
+** info: there are 24 stdCell insts with at least one signal pin.
+
+*** Memory Usage v#3 (Current mem = 2554.930M, initial mem = 843.133M) ***
+*info: set bottom ioPad orient R0
+**WARN: (IMPFP-3961):	The techSite 'pad' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+**WARN: (IMPFP-3961):	The techSite 'corner' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Horizontal Layer M1 offset = 290 (derived)
+Vertical Layer M2 offset = 290 (derived)
+Start create_tracks
+Generated pitch 0.29 in Metal8 is different from 0.87 defined in technology file in unpreferred direction.
+Set Default Input Pin Transition as 0.1 ps.
+Has not load the powerDB, will keep enalbed
+Has not load the powerDB, will keep enalbed
+Has not load the powerDB, will keep enalbed
+Has not load the powerDB, will keep enalbed
+Has not load the powerDB, will keep enalbed
+Has not load the powerDB, will keep enalbed
+Loading preference file /home/vlsi20/System_Verilog/Day18/fsm/mealy_routing.enc.dat/gui.pref.tcl ...
+**WARN: (UI-156):	preference name 'MinFPModuleSize' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'MinFlightLineWidth' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'MaxFlightLineNetTerms' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'LevelFlight' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'DirectionSink' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'DirectionSource' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'ShowNumberBlockConnection' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'StrecthRestriction' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'StretchRectilinear' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'MoveRestriction' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'DisplayRelFPlan' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'LegalizeMacro' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'DisplayFPlanFlightLine' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'DisplayPinName' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'ExclusiveFlight' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'ShowToUnplace' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'FlightLineInMove' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'ShowConnectionInOutNumber' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'ConnectionColorType' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'OnlyBundleNetFlight' is not supported in Tempus Timing Solution.
+**WARN: (EMS-27):	Message (UI-156) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+**WARN: (IMPEXT-7000):	The option '-engine preRoute' for setExtractRCMode is ignored because only Quantus QRC extraction mode, that is, '-engine postRoute -effortLevel signoff' is supported in Tempus Timing Solution. To avoid this message, remove this option from your scripts.
+Has not load the powerDB, will keep enalbed
+Has not load the powerDB, will keep enalbed
+addRing command will ignore shorts while creating rings.
+addRing command will disallow rings to go over rows.
+addRing command will consider rows while creating rings.
+The ring targets are set to core/block ring wires.
+addStripe will allow jog to connect padcore ring and block ring.
+
+Stripes will not extend to closest target.
+When breaking rings, the power planner will consider the existence of blocks.
+addStripe will break automatically at non-default domains when generating global stripes over the core area or default domain.
+The entire stripe set will break at the domain if one of the nets is not in the domain.
+Stripes will not be created over regions without power planning wires.
+Offset for stripe breaking is set to 0.
+Stripes will stop at the boundary of the specified area.
+The power planner will set stripe antenna targets to none (no trimming allowed).
+Change floorplan default-technical-site to 'gsclib090site'.
+/dev/null
+Total number of combinational cells: 317
+Total number of sequential cells: 152
+Total number of tristate cells: 10
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+Total number of physical cells: 0
+List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+Total number of usable buffers: 16
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX3 CLKINVX4 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+Total number of usable inverters: 19
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+Total number of identified usable delay cells: 8
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+Reading floorplan file - /home/vlsi20/System_Verilog/Day18/fsm/mealy_routing.enc.dat/mealy_1001_1100.fp.gz (mem = 2807.2M).
+#% Begin Load floorplan data ... (date=06/22 14:09:35, mem=2490.6M)
+*info: reset 32 existing net BottomPreferredLayer and AvoidDetour
+Deleting old partition specification.
+Set FPlanBox to (0 0 75400 63800)
+**WARN: (IMPFP-3961):	The techSite 'pad' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+**WARN: (IMPFP-3961):	The techSite 'corner' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+ ... processed partition successfully.
+Reading binary special route file /home/vlsi20/System_Verilog/Day18/fsm/mealy_routing.enc.dat/mealy_1001_1100.fp.spr.gz (Created by Innovus v21.15-s110_1 on Mon Jun 22 12:10:47 2026, version: 1)
+Convert 0 swires and 0 svias from compressed groups
+41 swires and 148 svias were compressed
+27 swires and 14 svias were decompressed from small or sparse groups
+Ending "Read special route file" (total cpu=0:00:00.0, real=0:00:00.0, peak res=2492.6M, current mem=2492.6M)
+Extracting standard cell pins and blockage ...... 
+Pin and blockage extraction finished
+#% End Load floorplan data ... (date=06/22 14:09:35, total cpu=0:00:00.1, real=0:00:00.0, peak res=2504.9M, current mem=2504.9M)
+#% Begin Load SymbolTable ... (date=06/22 14:09:35, mem=2504.9M)
+#% End Load SymbolTable ... (date=06/22 14:09:35, total cpu=0:00:00.0, real=0:00:00.0, peak res=2504.9M, current mem=2504.9M)
+Loading place ...
+#% Begin Load placement data ... (date=06/22 14:09:35, mem=2504.9M)
+Reading placement file - /home/vlsi20/System_Verilog/Day18/fsm/mealy_routing.enc.dat/mealy_1001_1100.place.gz.
+** Reading stdCellPlacement_binary (Created by Innovus v21.15-s110_1 on Mon Jun 22 12:10:47 2026, version# 2) ...
+Read Views for adaptive view pruning ...
+Read 0 views from Binary DB for adaptive view pruning
+*** applyConnectGlobalNets disabled.
+*** Completed restorePlace (cpu=0:00:00.0 real=0:00:00.0 mem=2824.2M) ***
+Has not load the powerDB, will keep enalbed
+Has not load the powerDB, will keep enalbed
+Total net length = 3.173e+02 (1.540e+02 1.633e+02) (ext = 1.009e+02)
+#% End Load placement data ... (date=06/22 14:09:35, total cpu=0:00:00.0, real=0:00:00.0, peak res=2508.3M, current mem=2506.3M)
+Reading PG file /home/vlsi20/System_Verilog/Day18/fsm/mealy_routing.enc.dat/mealy_1001_1100.pg.gz, version#2, (Created by Innovus v21.15-s110_1 on       Mon Jun 22 12:10:47 2026)
+*** Completed restorePGFile (cpu=0:00:00.0 real=0:00:00.0 mem=2840.2M) ***
+#% Begin Load routing data ... (date=06/22 14:09:35, mem=2506.7M)
+Reading routing file - /home/vlsi20/System_Verilog/Day18/fsm/mealy_routing.enc.dat/mealy_1001_1100.route.gz.
+Reading Innovus routing data (Created by Innovus v21.15-s110_1 on Mon Jun 22 12:10:47 2026 Format: 20.1) ...
+*** Total 32 nets are successfully restored.
+*** Completed restoreRoute (cpu=0:00:00.0 real=0:00:00.0 mem=2840.2M) ***
+Has not load the powerDB, will keep enalbed
+Has not load the powerDB, will keep enalbed
+#% End Load routing data ... (date=06/22 14:09:35, total cpu=0:00:00.0, real=0:00:00.0, peak res=2507.4M, current mem=2507.4M)
+Reading property file /home/vlsi20/System_Verilog/Day18/fsm/mealy_routing.enc.dat/mealy_1001_1100.prop
+*** Completed restoreProperty (cpu=0:00:00.0 real=0:00:00.0 mem=2840.2M) ***
+Set Default Input Pin Transition as 0.1 ps.
+Extraction setup Started for TopCell mealy_1001_1100 
+Summary of Active RC-Corners : 
+ 
+ Analysis View: worst_case
+    RC-Corner Name        : rc_corner
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 125 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PostRoute Res Factor        : 1
+    RC-Corner PostRoute Cap Factor        : 1
+    RC-Corner PostRoute XCap Factor       : 1
+    RC-Corner Technology file: '/home/vlsi20/System_Verilog/Day18/fsm/mealy_routing.enc.dat/libs/mmmc/rc_corner/gpdk090_9l.tch'
+ 
+ Analysis View: best_case
+    RC-Corner Name        : rc_corner
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 125 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PostRoute Res Factor        : 1
+    RC-Corner PostRoute Cap Factor        : 1
+    RC-Corner PostRoute XCap Factor       : 1
+    RC-Corner Technology file: '/home/vlsi20/System_Verilog/Day18/fsm/mealy_routing.enc.dat/libs/mmmc/rc_corner/gpdk090_9l.tch'
+Initializing multi-corner resistance tables ...
+Loading rc congestion map /home/vlsi20/System_Verilog/Day18/fsm/mealy_routing.enc.dat/mealy_1001_1100.congmap.gz ...
+min_corner max_delay
+#% Begin Load power constraints ... (date=06/22 14:09:36, mem=2511.8M)
+'set_default_switching_activity' finished successfully.
+#% End Load power constraints ... (date=06/22 14:09:36, total cpu=0:00:00.0, real=0:00:00.0, peak res=2518.5M, current mem=2518.5M)
+**WARN: (TCLCMD-1263):	The -frame parameter is obsolete and will be removed from the software in a future release. To ensure compatibility with future releases, remove this parameter from your scripts.
+min_corner max_delay
+#% Begin load AAE data ... (date=06/22 14:09:36, mem=2541.7M)
+AAE DB initialization (MEM=2552.226562 CPU=0:00:00.0 REAL=0:00:00.0) 
+#% End load AAE data ... (date=06/22 14:09:36, total cpu=0:00:00.4, real=0:00:00.0, peak res=2554.2M, current mem=2554.2M)
+Restoring CCOpt config...
+  Extracting original clock gating for clk...
+    clock_tree clk contains 6 sinks and 0 clock gates.
+  Extracting original clock gating for clk done.
+  The skew group clk/sdc was created. It contains 6 sinks and 1 sources.
+Restoring CCOpt config done.
+**WARN: (IMPCTE-107):	The following globals have been obsoleted since version (null). They will be removed in the next release. 
+timing_enable_separate_device_slew_effect_sensitivities
+Ending "read_design" (total cpu=0:00:04.7, real=0:00:06.0, peak res=2572.2M, current mem=2405.8M)
+Loading  (mealy_1001_1100)
+Traverse HInst (mealy_1001_1100)
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+**WARN: (IMPSYC-3133):	The unloadTimingCon command is not supported in the MMMC environment.
+          To modify the active set of constraints you can use one of the following means:
+          - Use the set_analysis_view command to change the set of active views.
+          - Use the update_analysis_view command to change the constraint mode associated with an active view.
+          - Use the update_constraint_mode command to change the set of SDC files pointed to be active modes.
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+**WARN: (IMPSYC-3133):	The unloadTimingCon command is not supported in the MMMC environment.
+          To modify the active set of constraints you can use one of the following means:
+          - Use the set_analysis_view command to change the set of active views.
+          - Use the update_analysis_view command to change the constraint mode associated with an active view.
+          - Use the update_constraint_mode command to change the set of SDC files pointed to be active modes.
+<CMD> read_spef mealy_1001_1100.spef
+Used active corner rc_corner for reading SPEF file as option '-rc_corner <cornerName>' is not specified in MMMC mode.
+
+SPEF files for RC Corner rc_corner:
+Top-level spef file 'mealy_1001_1100.spef'.
+Start spef parsing (MEM=3061.63).
+SPEF file mealy_1001_1100.spef.
+Number of Resistors     : 334
+Number of Ground Caps   : 247
+Number of Coupling Caps : 0
+
+End spef parsing (MEM=3095.63 CPU=0:00:00.0 REAL=0:00:00.0).
+3 nets are missing in SPEF file. The names of these nets are saved in ./rc_corner.missing_nets.rpt.
+<CMD> all_setup_analysis_views
+<CMD> read_sdf mealy_1001_1100.sdf
+**WARN: (TCLCMD-1234):	In multi-mode, multi-corner analysis mode, you should include the -view option with the read_sdf command to annotate the SDF file to specific view(s). Without the -view option, the SDF file will only be annotated to the current default view.
+<CMD> get_eco_opt_mode -optimization_failure_tracking_file -quiet
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -late > top.btarpt
+AAE_INFO: opIsDesignInPostRouteState() is 0
+#################################################################################
+# Design Name: mealy_1001_1100
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Start delay calculation (fullDC) (1 T). (MEM=2639.11)
+/dev/null
+End delay calculation. (MEM=2753.86 CPU=0:00:00.1 REAL=0:00:00.0)
+Begin loading slews from CTE ...
+Loading slews from CTE completed...
+End delay calculation (fullDC). (MEM=2750.55 CPU=0:00:00.1 REAL=0:00:00.0)
+Has not load the powerDB, will keep enalbed
+Has not load the powerDB, will keep enalbed
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net {}
+#################################################################################
+# Design Name: mealy_1001_1100
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+**ERROR: (IMPOPT-560):	Net '' not found.
+**ERROR: (IMPSYT-7004):	Failed to execute add_repeater command.
+<CMD_INTERNAL> redraw
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net n_0
+#################################################################################
+# Design Name: mealy_1001_1100
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC0_n_0 (BUFX2) to drive load FE_RC_4_0/A0 
+Estimated cell power/ground rail width = 0.408 um
+*** Starting refinePlace (0:00:54.2 mem=4151.1M) ***
+Total net bbox length = 3.216e+02 (1.552e+02 1.665e+02) (ext = 6.699e+01)
+Max route layer is changed from 127 to 9 because there is no routing track above this layer
+Max route layer is changed from 127 to 9 because there is no routing track above this layer
+Max route layer is changed from 127 to 9 because there is no routing track above this layer
+Move report: Detail placement moves 1 insts, mean move: 7.54 um, max move: 7.54 um 
+	Max move on inst (FE_ECOC0_n_0): (13.92, 15.95) --> (21.46, 15.95)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4151.1MB
+Summary Report:
+Instances move: 1 (out of 25 movable)
+Instances flipped: 0
+Mean displacement: 7.54 um
+Max displacement: 7.54 um (Instance: FE_ECOC0_n_0) (13.92, 15.95) -> (21.46, 15.95)
+	Length: 6 sites, height: 1 rows, site name: gsclib090site, cell type: BUFX2
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 3.367e+02 (1.702e+02 1.665e+02) (ext = 6.699e+01)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4151.1MB
+*** Finished refinePlace (0:00:54.2 mem=4151.1M) ***
+<CMD_INTERNAL> redraw
+<CMD> add_repeater -cell BUFX2 -net n_0
+#################################################################################
+# Design Name: mealy_1001_1100
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC1_n_0 (BUFX2) to drive load FE_ECOC0_n_0/A 
+*** Starting refinePlace (0:00:54.2 mem=4186.2M) ***
+Total net bbox length = 3.376e+02 (1.708e+02 1.668e+02) (ext = 6.699e+01)
+Max route layer is changed from 127 to 9 because there is no routing track above this layer
+Max route layer is changed from 127 to 9 because there is no routing track above this layer
+Max route layer is changed from 127 to 9 because there is no routing track above this layer
+Move report: Detail placement moves 1 insts, mean move: 8.12 um, max move: 8.12 um 
+	Max move on inst (FE_ECOC1_n_0): (13.92, 15.95) --> (16.82, 21.17)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4170.2MB
+Summary Report:
+Instances move: 1 (out of 26 movable)
+Instances flipped: 0
+Mean displacement: 8.12 um
+Max displacement: 8.12 um (Instance: FE_ECOC1_n_0) (13.92, 15.95) -> (16.82, 21.17)
+	Length: 6 sites, height: 1 rows, site name: gsclib090site, cell type: BUFX2
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 3.474e+02 (1.708e+02 1.766e+02) (ext = 6.699e+01)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4170.2MB
+*** Finished refinePlace (0:00:54.3 mem=4170.2M) ***
+<CMD_INTERNAL> redraw
+<CMD> deselectAll
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net n_14
+#################################################################################
+# Design Name: mealy_1001_1100
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC2_n_14 (BUFX2) to drive load state_reg[0]/D 
+*** Starting refinePlace (0:01:08 mem=4194.2M) ***
+Total net bbox length = 3.524e+02 (1.714e+02 1.810e+02) (ext = 6.699e+01)
+Max route layer is changed from 127 to 9 because there is no routing track above this layer
+Max route layer is changed from 127 to 9 because there is no routing track above this layer
+Max route layer is changed from 127 to 9 because there is no routing track above this layer
+Move report: Detail placement moves 2 insts, mean move: 5.80 um, max move: 9.86 um 
+	Max move on inst (FE_ECOC1_n_0): (16.82, 21.17) --> (21.46, 15.95)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4170.2MB
+Summary Report:
+Instances move: 2 (out of 27 movable)
+Instances flipped: 0
+Mean displacement: 5.80 um
+Max displacement: 9.86 um (Instance: FE_ECOC1_n_0) (16.82, 21.17) -> (21.46, 15.95)
+	Length: 6 sites, height: 1 rows, site name: gsclib090site, cell type: BUFX2
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 3.460e+02 (1.749e+02 1.711e+02) (ext = 6.699e+01)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4170.2MB
+*** Finished refinePlace (0:01:08 mem=4170.2M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX3 -net n_7
+#################################################################################
+# Design Name: mealy_1001_1100
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC3_n_7 (BUFX3) to drive load FE_RC_10_0/A FE_RC_3_0/B0 g713__5526/A 
+*** Starting refinePlace (0:01:18 mem=4194.2M) ***
+Total net bbox length = 3.494e+02 (1.763e+02 1.731e+02) (ext = 6.699e+01)
+Max route layer is changed from 127 to 9 because there is no routing track above this layer
+Max route layer is changed from 127 to 9 because there is no routing track above this layer
+Max route layer is changed from 127 to 9 because there is no routing track above this layer
+Move report: Detail placement moves 4 insts, mean move: 3.33 um, max move: 8.99 um 
+	Max move on inst (FE_RC_3_0): (15.08, 18.56) --> (21.46, 15.95)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4170.2MB
+Summary Report:
+Instances move: 4 (out of 28 movable)
+Instances flipped: 0
+Mean displacement: 3.33 um
+Max displacement: 8.99 um (Instance: FE_RC_3_0) (15.08, 18.56) -> (21.46, 15.95)
+	Length: 6 sites, height: 1 rows, site name: gsclib090site, cell type: AOI21X1
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 3.816e+02 (2.016e+02 1.801e+02) (ext = 6.699e+01)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4170.2MB
+*** Finished refinePlace (0:01:18 mem=4170.2M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX3 -net n_7
+#################################################################################
+# Design Name: mealy_1001_1100
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC4_n_7 (BUFX3) to drive load FE_ECOC3_n_7/A 
+*** Starting refinePlace (0:01:20 mem=4194.2M) ***
+Total net bbox length = 3.834e+02 (2.030e+02 1.804e+02) (ext = 6.699e+01)
+Max route layer is changed from 127 to 9 because there is no routing track above this layer
+Max route layer is changed from 127 to 9 because there is no routing track above this layer
+Max route layer is changed from 127 to 9 because there is no routing track above this layer
+Move report: Detail placement moves 5 insts, mean move: 3.42 um, max move: 9.28 um 
+	Max move on inst (FE_ECOC3_n_7): (14.79, 18.56) --> (21.46, 15.95)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4170.2MB
+Summary Report:
+Instances move: 5 (out of 29 movable)
+Instances flipped: 0
+Mean displacement: 3.42 um
+Max displacement: 9.28 um (Instance: FE_ECOC3_n_7) (14.79, 18.56) -> (21.46, 15.95)
+	Length: 8 sites, height: 1 rows, site name: gsclib090site, cell type: BUFX3
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 4.074e+02 (2.236e+02 1.839e+02) (ext = 6.699e+01)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4170.2MB
+*** Finished refinePlace (0:01:20 mem=4170.2M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+**WARN: (IMPSYC-123):	No wire on net FE_ECON4_n_7.
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+**WARN: (IMPSYC-123):	No wire on net FE_ECON4_n_7.
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+**WARN: (IMPSYC-123):	No wire on net FE_ECON4_n_7.
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+**WARN: (IMPSYC-123):	No wire on net FE_ECON4_n_7.
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX3 -net din
+#################################################################################
+# Design Name: mealy_1001_1100
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC5_din (BUFX3) to drive load FE_RC_8_0/A FE_OFC2_din/A g712__8428/A g716__1705/A 
+*** Starting refinePlace (0:01:34 mem=4213.2M) ***
+Total net bbox length = 4.099e+02 (2.250e+02 1.849e+02) (ext = 6.003e+01)
+Max route layer is changed from 127 to 9 because there is no routing track above this layer
+Max route layer is changed from 127 to 9 because there is no routing track above this layer
+Max route layer is changed from 127 to 9 because there is no routing track above this layer
+Move report: Detail placement moves 4 insts, mean move: 7.25 um, max move: 16.82 um 
+	Max move on inst (FE_ECOC5_din): (0.14, 15.22) --> (12.47, 10.73)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4189.2MB
+Summary Report:
+Instances move: 4 (out of 30 movable)
+Instances flipped: 0
+Mean displacement: 7.25 um
+Max displacement: 16.82 um (Instance: FE_ECOC5_din) (0.145, 15.225) -> (12.47, 10.73)
+	Length: 8 sites, height: 1 rows, site name: gsclib090site, cell type: BUFX3
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 4.150e+02 (2.248e+02 1.902e+02) (ext = 7.482e+01)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4189.2MB
+*** Finished refinePlace (0:01:34 mem=4189.2M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX3 -net din
+#################################################################################
+# Design Name: mealy_1001_1100
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC6_din (BUFX3) to drive load FE_ECOC5_din/A 
+*** Starting refinePlace (0:01:36 mem=4213.2M) ***
+Total net bbox length = 4.182e+02 (2.262e+02 1.920e+02) (ext = 6.003e+01)
+Max route layer is changed from 127 to 9 because there is no routing track above this layer
+Max route layer is changed from 127 to 9 because there is no routing track above this layer
+Max route layer is changed from 127 to 9 because there is no routing track above this layer
+Move report: Detail placement moves 4 insts, mean move: 11.82 um, max move: 19.14 um 
+	Max move on inst (FE_ECOC6_din): (0.14, 15.22) --> (14.79, 10.73)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4189.2MB
+Summary Report:
+Instances move: 4 (out of 31 movable)
+Instances flipped: 0
+Mean displacement: 11.82 um
+Max displacement: 19.14 um (Instance: FE_ECOC6_din) (0.145, 15.225) -> (14.79, 10.73)
+	Length: 8 sites, height: 1 rows, site name: gsclib090site, cell type: BUFX3
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 4.228e+02 (2.221e+02 2.007e+02) (ext = 7.714e+01)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4189.2MB
+*** Finished refinePlace (0:01:36 mem=4189.2M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX3 -net FE_ECON6_din
+#################################################################################
+# Design Name: mealy_1001_1100
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC7_din (BUFX3) to drive load FE_ECOC5_din/A 
+*** Starting refinePlace (0:01:45 mem=4213.2M) ***
+Total net bbox length = 4.573e+02 (2.482e+02 2.091e+02) (ext = 7.714e+01)
+Max route layer is changed from 127 to 9 because there is no routing track above this layer
+Max route layer is changed from 127 to 9 because there is no routing track above this layer
+Max route layer is changed from 127 to 9 because there is no routing track above this layer
+**WARN: (IMPSP-2020):	Cannot find a legal location for instance 'FE_RC_3_0' (Cell AOI21X1).
+**ERROR: (IMPSP-2021):	Could not legalize <1> instances in the design. Check warning message IMPSP-270, IMPSP-452, IMPSP-2024, IMPSP-2039, IMPSP-2040, IMPSP-2042, or IMPSP-2020 in the log file for more details.Move report: Detail placement moves 5 insts, mean move: 12.44 um, max move: 19.00 um 
+	Max move on inst (FE_ECOC7_din): (0.14, 15.09) --> (14.79, 10.73)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4189.2MB
+Summary Report:
+Instances move: 5 (out of 32 movable)
+Instances flipped: 0
+Mean displacement: 12.44 um
+Max displacement: 19.00 um (Instance: FE_ECOC7_din) (0.145, 15.085) -> (14.79, 10.73)
+	Length: 8 sites, height: 1 rows, site name: gsclib090site, cell type: BUFX3
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 4.283e+02 (2.317e+02 1.966e+02) (ext = 7.743e+01)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4189.2MB
+*** Finished refinePlace (0:01:45 mem=4189.2M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX3 -net FE_ECON6_din
+#################################################################################
+# Design Name: mealy_1001_1100
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC8_din (BUFX3) to drive load FE_ECOC7_din/A 
+*** Starting refinePlace (0:01:47 mem=4213.2M) ***
+Total net bbox length = 4.588e+02 (2.624e+02 1.963e+02) (ext = 7.743e+01)
+Max route layer is changed from 127 to 9 because there is no routing track above this layer
+Max route layer is changed from 127 to 9 because there is no routing track above this layer
+Max route layer is changed from 127 to 9 because there is no routing track above this layer
+**WARN: (IMPSP-2020):	Cannot find a legal location for instance 'FE_ECOC1_n_0' (Cell BUFX2).
+**WARN: (IMPSP-2020):	Cannot find a legal location for instance 'FE_ECOC0_n_0' (Cell BUFX2).
+**ERROR: (IMPSP-2021):	Could not legalize <2> instances in the design. Check warning message IMPSP-270, IMPSP-452, IMPSP-2024, IMPSP-2039, IMPSP-2040, IMPSP-2042, or IMPSP-2020 in the log file for more details.Move report: Detail placement moves 6 insts, mean move: 12.06 um, max move: 25.23 um 
+	Max move on inst (FE_OFC0_rst): (27.55, 8.12) --> (15.37, 21.17)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4189.2MB
+Summary Report:
+Instances move: 6 (out of 33 movable)
+Instances flipped: 0
+Mean displacement: 12.06 um
+Max displacement: 25.23 um (Instance: FE_OFC0_rst) (27.55, 8.12) -> (15.37, 21.17)
+	Length: 5 sites, height: 1 rows, site name: gsclib090site, cell type: CLKINVX2
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 4.942e+02 (2.639e+02 2.303e+02) (ext = 1.090e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4189.2MB
+*** Finished refinePlace (0:01:47 mem=4189.2M) ***
+<CMD_INTERNAL> redraw
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX3 -net FE_RN_5_0
+#################################################################################
+# Design Name: mealy_1001_1100
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC9_FE_RN_5_0 (BUFX3) to drive load FE_RC_11_0/A0 
+*** Starting refinePlace (0:01:48 mem=4205.2M) ***
+Total net bbox length = 4.930e+02 (2.624e+02 2.306e+02) (ext = 1.090e+02)
+**ERROR: (IMPSP-2002):	Density too high (99.5%), stopping detail placement.
+Max route layer is changed from 127 to 9 because there is no routing track above this layer
+Max route layer is changed from 127 to 9 because there is no routing track above this layer
+Total net bbox length = 4.930e+02 (2.624e+02 2.306e+02) (ext = 1.090e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4205.2MB
+*** Finished refinePlace (0:01:48 mem=4205.2M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net {}
+**ERROR: (IMPOPT-560):	Net '' not found.
+**ERROR: (IMPSYT-7004):	Failed to execute add_repeater command.
+<CMD_INTERNAL> redraw
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net {state[1]}
+#################################################################################
+# Design Name: mealy_1001_1100
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC10_state_1 (BUFX2) to drive load FE_RC_6_0/A FE_DBTC1_state_1/A g711__4319/B g713__5526/C g716__1705/B 
+*** Starting refinePlace (0:01:52 mem=4205.2M) ***
+Total net bbox length = 4.942e+02 (2.633e+02 2.308e+02) (ext = 1.090e+02)
+**ERROR: (IMPSP-2002):	Density too high (100.9%), stopping detail placement.
+Max route layer is changed from 127 to 9 because there is no routing track above this layer
+Max route layer is changed from 127 to 9 because there is no routing track above this layer
+Total net bbox length = 4.942e+02 (2.633e+02 2.308e+02) (ext = 1.090e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4205.2MB
+*** Finished refinePlace (0:01:52 mem=4205.2M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net {state[1]}
+#################################################################################
+# Design Name: mealy_1001_1100
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC11_state_1 (BUFX2) to drive load FE_ECOC10_state_1/A 
+*** Starting refinePlace (0:01:53 mem=4205.2M) ***
+Total net bbox length = 4.950e+02 (2.639e+02 2.311e+02) (ext = 1.090e+02)
+**ERROR: (IMPSP-2002):	Density too high (102.3%), stopping detail placement.
+Max route layer is changed from 127 to 9 because there is no routing track above this layer
+Max route layer is changed from 127 to 9 because there is no routing track above this layer
+Total net bbox length = 4.950e+02 (2.639e+02 2.311e+02) (ext = 1.090e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4205.2MB
+*** Finished refinePlace (0:01:53 mem=4205.2M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net {state[0]}
+#################################################################################
+# Design Name: mealy_1001_1100
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC12_state_0 (BUFX2) to drive load FE_RC_6_0/B FE_DBTC0_state_0/A g713__5526/B 
+*** Starting refinePlace (0:01:54 mem=4205.2M) ***
+Total net bbox length = 4.985e+02 (2.651e+02 2.335e+02) (ext = 1.090e+02)
+**ERROR: (IMPSP-2002):	Density too high (103.7%), stopping detail placement.
+Max route layer is changed from 127 to 9 because there is no routing track above this layer
+Max route layer is changed from 127 to 9 because there is no routing track above this layer
+Total net bbox length = 4.985e+02 (2.651e+02 2.335e+02) (ext = 1.090e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4205.2MB
+*** Finished refinePlace (0:01:54 mem=4205.2M) ***
+<CMD_INTERNAL> redraw
+<CMD> add_repeater -cell BUFX2 -net {state[0]}
+#################################################################################
+# Design Name: mealy_1001_1100
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC13_state_0 (BUFX2) to drive load FE_ECOC12_state_0/A 
+*** Starting refinePlace (0:01:55 mem=4205.2M) ***
+Total net bbox length = 4.994e+02 (2.656e+02 2.337e+02) (ext = 1.090e+02)
+**ERROR: (IMPSP-2002):	Density too high (105.1%), stopping detail placement.
+Max route layer is changed from 127 to 9 because there is no routing track above this layer
+Max route layer is changed from 127 to 9 because there is no routing track above this layer
+Total net bbox length = 4.994e+02 (2.656e+02 2.337e+02) (ext = 1.090e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4205.2MB
+*** Finished refinePlace (0:01:55 mem=4205.2M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net n_15
+#################################################################################
+# Design Name: mealy_1001_1100
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC14_n_15 (BUFX2) to drive load dout_1101_reg/RN state_reg[1]/RN state_reg[0]/RN state_reg[2]/RN dout_1001_reg/RN dout_1100_reg/RN 
+*** Starting refinePlace (0:01:57 mem=4205.2M) ***
+Total net bbox length = 5.281e+02 (2.845e+02 2.436e+02) (ext = 1.090e+02)
+**ERROR: (IMPSP-2002):	Density too high (106.5%), stopping detail placement.
+Max route layer is changed from 127 to 9 because there is no routing track above this layer
+Max route layer is changed from 127 to 9 because there is no routing track above this layer
+Total net bbox length = 5.281e+02 (2.845e+02 2.436e+02) (ext = 1.090e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4205.2MB
+*** Finished refinePlace (0:01:57 mem=4205.2M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net n_15
+#################################################################################
+# Design Name: mealy_1001_1100
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC15_n_15 (BUFX2) to drive load FE_ECOC14_n_15/A 
+*** Starting refinePlace (0:01:58 mem=4205.2M) ***
+Total net bbox length = 5.290e+02 (2.851e+02 2.439e+02) (ext = 1.090e+02)
+**ERROR: (IMPSP-2002):	Density too high (107.9%), stopping detail placement.
+Max route layer is changed from 127 to 9 because there is no routing track above this layer
+Max route layer is changed from 127 to 9 because there is no routing track above this layer
+Total net bbox length = 5.290e+02 (2.851e+02 2.439e+02) (ext = 1.090e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4205.2MB
+*** Finished refinePlace (0:01:58 mem=4205.2M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net n_15
+#################################################################################
+# Design Name: mealy_1001_1100
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC16_n_15 (BUFX2) to drive load FE_ECOC15_n_15/A 
+*** Starting refinePlace (0:01:59 mem=4205.2M) ***
+Total net bbox length = 5.298e+02 (2.857e+02 2.442e+02) (ext = 1.090e+02)
+**ERROR: (IMPSP-2002):	Density too high (109.3%), stopping detail placement.
+Max route layer is changed from 127 to 9 because there is no routing track above this layer
+Max route layer is changed from 127 to 9 because there is no routing track above this layer
+Total net bbox length = 5.298e+02 (2.857e+02 2.442e+02) (ext = 1.090e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4205.2MB
+*** Finished refinePlace (0:01:59 mem=4205.2M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -late > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD> write_eco -format innovus -output hold.tcl
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -late > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -late > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> change_cell -inst FE_ECOC13_state_0 -cell BUFX4
+#################################################################################
+# Design Name: mealy_1001_1100
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Resize FE_ECOC13_state_0 (BUFX2) to BUFX4.
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -late > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+**WARN: (IMPSYC-123):	No wire on net FE_ECON8_din.
+**WARN: (IMPSYC-123):	No wire on net FE_ECON7_din.
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> change_cell -inst FE_ECOC6_din -cell BUFX4
+#################################################################################
+# Design Name: mealy_1001_1100
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Resize FE_ECOC6_din (BUFX3) to BUFX4.
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -late > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+**WARN: (IMPSYC-123):	No wire on net FE_ECON8_din.
+**WARN: (IMPSYC-123):	No wire on net FE_ECON7_din.
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> change_cell -inst FE_ECOC6_din -cell BUFX3
+#################################################################################
+# Design Name: mealy_1001_1100
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Resize FE_ECOC6_din (BUFX4) to BUFX3.
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -late > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+**WARN: (IMPSYC-123):	No wire on net FE_ECON8_din.
+**WARN: (IMPSYC-123):	No wire on net FE_ECON7_din.
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> change_cell -inst FE_ECOC14_n_15 -cell BUFX3
+#################################################################################
+# Design Name: mealy_1001_1100
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Resize FE_ECOC14_n_15 (BUFX2) to BUFX3.
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -late > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net FE_ECON15_n_15
+#################################################################################
+# Design Name: mealy_1001_1100
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC17_n_15 (BUFX2) to drive load FE_ECOC14_n_15/A 
+*** Starting refinePlace (0:04:34 mem=4205.2M) ***
+Total net bbox length = 5.316e+02 (2.871e+02 2.445e+02) (ext = 1.090e+02)
+**ERROR: (IMPSP-2002):	Density too high (111.8%), stopping detail placement.
+Max route layer is changed from 127 to 9 because there is no routing track above this layer
+Max route layer is changed from 127 to 9 because there is no routing track above this layer
+Total net bbox length = 5.316e+02 (2.871e+02 2.445e+02) (ext = 1.090e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 4205.2MB
+*** Finished refinePlace (0:04:34 mem=4205.2M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -late > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> change_cell -inst FE_ECOC14_n_15 -cell BUFX4
+#################################################################################
+# Design Name: mealy_1001_1100
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Resize FE_ECOC14_n_15 (BUFX3) to BUFX4.
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -late > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -late > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+**WARN: (IMPSYC-123):	No wire on net FE_ECON17_n_15.
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> change_cell -inst FE_ECOC14_n_15 -cell BUFX6
+#################################################################################
+# Design Name: mealy_1001_1100
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Resize FE_ECOC14_n_15 (BUFX4) to BUFX6.
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -late > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -late > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+**WARN: (IMPSYC-123):	No wire on net FE_ECON17_n_15.
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> change_cell -inst FE_ECOC16_n_15 -cell BUFX3
+#################################################################################
+# Design Name: mealy_1001_1100
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Resize FE_ECOC16_n_15 (BUFX2) to BUFX3.
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -late > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -late > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+**WARN: (IMPSYC-123):	No wire on net FE_ECON17_n_15.
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> change_cell -inst FE_ECOC16_n_15 -cell BUFX4
+#################################################################################
+# Design Name: mealy_1001_1100
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Resize FE_ECOC16_n_15 (BUFX3) to BUFX4.
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -late > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -late > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+**WARN: (IMPSYC-123):	No wire on net FE_ECON17_n_15.
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> change_cell -inst FE_ECOC16_n_15 -cell BUFX3
+#################################################################################
+# Design Name: mealy_1001_1100
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Resize FE_ECOC16_n_15 (BUFX4) to BUFX3.
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -late > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+**WARN: (IMPSYC-123):	No wire on net FE_ECON17_n_15.
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> change_cell -inst FE_ECOC15_n_15 -cell BUFX3
+#################################################################################
+# Design Name: mealy_1001_1100
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Resize FE_ECOC15_n_15 (BUFX2) to BUFX3.
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -late > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+**WARN: (IMPSYC-123):	No wire on net FE_ECON17_n_15.
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -late > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+**WARN: (IMPSYC-123):	No wire on net FE_ECON17_n_15.
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> change_cell -inst FE_ECOC17_n_15 -cell BUFX3
+#################################################################################
+# Design Name: mealy_1001_1100
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Resize FE_ECOC17_n_15 (BUFX2) to BUFX3.
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -late > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+**WARN: (IMPSYC-123):	No wire on net FE_ECON17_n_15.
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> change_cell -inst FE_ECOC17_n_15 -cell BUFX4
+#################################################################################
+# Design Name: mealy_1001_1100
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Resize FE_ECOC17_n_15 (BUFX3) to BUFX4.
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -late > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+**WARN: (IMPSYC-123):	No wire on net FE_ECON17_n_15.
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> change_cell -inst FE_ECOC17_n_15 -cell BUFX6
+#################################################################################
+# Design Name: mealy_1001_1100
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Resize FE_ECOC17_n_15 (BUFX4) to BUFX6.
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -late > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+**WARN: (IMPSYC-123):	No wire on net FE_ECON17_n_15.
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -late > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+**WARN: (IMPSYC-123):	No wire on net FE_ECON17_n_15.
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> change_cell -inst FE_ECOC17_n_15 -cell BUFX3
+#################################################################################
+# Design Name: mealy_1001_1100
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Resize FE_ECOC17_n_15 (BUFX6) to BUFX3.
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -late > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+**WARN: (IMPSYC-123):	No wire on net FE_ECON17_n_15.
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> change_cell -inst FE_ECOC15_n_15 -cell BUFX2
+#################################################################################
+# Design Name: mealy_1001_1100
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Resize FE_ECOC15_n_15 (BUFX3) to BUFX2.
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> change_cell -inst FE_RC_3_0 -cell AOI21X2
+#################################################################################
+# Design Name: mealy_1001_1100
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Resize FE_RC_3_0 (AOI21X1) to AOI21X2.
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -late > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+**WARN: (IMPSYC-123):	No wire on net FE_ECON17_n_15.
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> change_cell -inst FE_OFC0_rst -cell CLKINVX3
+#################################################################################
+# Design Name: mealy_1001_1100
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Resize FE_OFC0_rst (CLKINVX2) to CLKINVX3.
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -late > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+**WARN: (IMPSYC-123):	No wire on net FE_ECON17_n_15.
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD_INTERNAL> zoomBox 15.73100 9.17550 28.08850 21.66000
+<CMD_INTERNAL> zoomBox 7.16200 2.41100 35.01250 30.54750
+<CMD_INTERNAL> zoomBox -6.94350 -8.72450 46.40950 45.17650
+<CMD_INTERNAL> zoomBox -33.96450 -30.05700 68.24400 73.20150
+
+--------------------------------------------------------------------------------
+Exiting Tempus Timing Solution on Mon Jun 22 15:58:41 2026
+  Total CPU time:     0:05:11
+  Total real time:    1:51:05
+  Peak memory (main): 2979.71MB
+
+
+*** Memory Usage v#3 (Current mem = 4224.312M, initial mem = 843.133M) ***
+
+*** Summary of all messages that are not suppressed in this session:
+Severity  ID               Count  Summary                                  
+WARNING   IMPLF-200            1  Pin '%s' in macro '%s' has no ANTENNAGAT...
+WARNING   IMPLF-105            2  The layer '%s' specified in SAMENET spac...
+WARNING   IMPFP-3961           4  The techSite '%s' has no related standar...
+WARNING   IMPEXT-7000          1  The option '%s %s' for setExtractRCMode ...
+WARNING   UI-638               1  The %s to the command '%s' %s ignored si...
+WARNING   UI-156              72  preference name '%s' is not supported in...
+ERROR     IMPSYT-7004          4  %s                                       
+WARNING   IMPSYC-3133          2  The unloadTimingCon command is not suppo...
+WARNING   IMPSYC-123          24  No wire on net %s.                       
+WARNING   IMPVL-159          958  Pin '%s' of cell '%s' is defined in LEF ...
+ERROR     IMPSP-2002           9  Density too high (%.1f%%), stopping deta...
+ERROR     IMPSP-2021           2  Could not legalize <%d> instances in the...
+WARNING   IMPSP-2020           3  Cannot find a legal location for instanc...
+ERROR     IMPOPT-560           2  Net '%s' not found.                      
+ERROR     IMPOAX-820           1  The OpenAccess (OA) features are disable...
+ERROR     IMPOAX-850           1  %s command cannot be run as OpenAccess f...
+ERROR     IMPOAX-8033          1  OpenAccess features will be disabled in ...
+ERROR     IMPOAX-8053          2  Could not open shared library %s : %s.   
+WARNING   IMPCTE-107           1  The following globals have been obsolete...
+WARNING   TCLCMD-1234          1  In multi-mode, multi-corner analysis mod...
+WARNING   TCLCMD-1263          1  The -frame parameter is obsolete and wil...
+*** Message Summary: 1071 warning(s), 22 error(s)
+
+--- Ending "Tempus Timing Solution" (totcpu=0:05:11, real=1:51:03, mem=4224.3M) ---

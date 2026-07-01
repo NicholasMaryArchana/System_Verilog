@@ -1,0 +1,25 @@
+# Format: clock  timeReq  slackR/slackF  setupR/setupF  instName/pinName   # cycle(s)
+clk(R)->clk(R)	0.913    0.240/*         0.077/*         cout_reg[5]/D    1
+clk(R)->clk(R)	0.870    0.242/*         0.120/*         cout_reg[7]/RN    1
+clk(R)->clk(R)	0.870    0.242/*         0.120/*         cout_reg[3]/RN    1
+clk(R)->clk(R)	0.870    0.242/*         0.120/*         cout_reg[2]/RN    1
+clk(R)->clk(R)	0.870    0.242/*         0.120/*         cout_reg[0]/RN    1
+clk(R)->clk(R)	0.918    */0.250         */0.072         cout_reg[3]/D    1
+clk(R)->clk(R)	0.912    */0.254         */0.078         cout_reg[6]/D    1
+clk(R)->clk(R)	0.915    0.256/*         0.075/*         cout_reg[4]/D    1
+clk(R)->clk(R)	0.912    0.271/*         0.078/*         cout_reg[7]/D    1
+clk(R)->clk(R)	0.921    */0.306         */0.069         cout_reg[0]/D    1
+clk(R)->clk(R)	0.937    0.309/*         0.053/*         cout_reg[4]/RN    1
+clk(R)->clk(R)	0.937    0.309/*         0.053/*         cout_reg[5]/RN    1
+clk(R)->clk(R)	0.937    0.309/*         0.053/*         cout_reg[6]/RN    1
+clk(R)->clk(R)	0.937    0.309/*         0.053/*         cout_reg[1]/RN    1
+clk(R)->clk(R)	0.911    0.313/*         0.079/*         cout_reg[1]/D    1
+clk(R)->clk(R)	0.912    0.324/*         0.078/*         cout_reg[2]/D    1
+clk(R)->clk(R)	0.600    */0.483         */0.400         cout[5]    1
+clk(R)->clk(R)	0.600    */0.483         */0.400         cout[1]    1
+clk(R)->clk(R)	0.600    */0.483         */0.400         cout[4]    1
+clk(R)->clk(R)	0.600    */0.483         */0.400         cout[6]    1
+clk(R)->clk(R)	0.600    */0.492         */0.400         cout[0]    1
+clk(R)->clk(R)	0.600    */0.500         */0.400         cout[3]    1
+clk(R)->clk(R)	0.600    */0.500         */0.400         cout[2]    1
+clk(R)->clk(R)	0.600    */0.501         */0.400         cout[7]    1
